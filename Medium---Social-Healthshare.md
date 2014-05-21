@@ -1,1 +1,1 @@
-[[include:Medical-Data-Model]]
+[[include:Medical Data Model]]
