@@ -1,21 +1,26 @@
+Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the general [[idea|The idea]]
 
-# Introduction
-Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. It is an online platform where people with health problems can manage their personal medical record and share it with others in a social network like environment to learn about the options other people have explored. The consistent documentation of medical stories also enables one of Medium's core features: A recommender system that can guide people in their search for useful information on potential causes of their symptoms as well as effective therapy for their condition by systematically comparing their medical story with those of others. This system relies on the simple observation that what has worked for some, may very well work for others who are in some ways similar, what has explained the condition of one, may explain the condition of another.
-
-Medium understands every patient as an active agent in their medical story who consults doctors, undergoes clinical tests and therapy and as such gathers valuable information on his particular condition. This chronology of medical data is an invaluable source of information, not only for the owners themselves, but many others who are affected by similar symptoms. It bears the potential of saving them time, money and suffering if potential diagnosis and efficient treatment can be found more quickly. It is Medium's primary goal to find ways how to use this potential in order to increase collective health.
+This Wiki is a central space to communicate Medium's concepts and document it's 
 
 # What is the project's status
-The endeavour of turning the idea of Medium into reality has just begun. The first step was to create an online space where people can participate to develop the idea further, build data models, write code and finally release the first prototype.
+The endeavour of turning the idea of Medium into reality has just begun. The first step was to create an online space where people can participate to develop the idea further, build data models, write code and finally release the first prototype. This is what this github repository will be used for.
 
-# Important steps & Contributions
+# What is needed
+Medium can make use of virtually any support that somebody wants to give. From simple feedback in the projects issue list, code contributions, design suggestion, free licenses for interesting tools, hosting,
+to financial support. If you want to just raise an issue in the issue list. Here is a more specific list of possible contributions.
 
-+ Medical metamodel
-It will be necessary to capture various medical domains in a flexible data model that allows to maintain a professional medical record. This includes catalogues of symptoms, medication and other therapy, clinical tests, measures of similarity between symptoms and conditions etc. This requires strong support from the medical community.
-+ Patient data
-In order to make the recommendation algorithms work from the beginning a starting set of prototypical patient data will be needed.
-+ 
+
++ A nice logo
++ Javascript developers who want to code a full stack, data driven javascript application
++ Experts in the field of medicine
++ Co-Working space in Berlin
++ Support for crowd-funding campaign
++ Somebody who wants to manage the social media channels (facebook page, twitter) and write about health related topics
 
 # Organization
+
++ The issue list
+... is going to be used to allow everybody to participate in the development of the concepts, data models, ideas, philosophy etc. of Medium. Issue labels will be used to organize different types of issues into categories like todos, ideas, external resources, bugs and so on. 
 
 
 
