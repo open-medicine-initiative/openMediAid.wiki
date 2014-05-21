@@ -1,4 +1,4 @@
-Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the general [[idea|The idea]]
+Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the general [[idea|1 The idea]]
 
 This Wiki is a central space to communicate Medium's concepts and document it's 
 
