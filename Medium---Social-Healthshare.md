@@ -1,1 +1,1 @@
-Welcome to the medium wiki!
+[[include:Home]]
