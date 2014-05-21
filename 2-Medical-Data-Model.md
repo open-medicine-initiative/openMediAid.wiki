@@ -1,4 +1,7 @@
-For the applicability of machine learning algorithms the input data = users medical data must conform to a certain model that allows comparison of features. This thread collects first ideas on what the building blocks for the medical data model could look like.
+A flexible, yet sufficiently formal data model for all relevant medical data forms the cornerstone in Medium's system. Different medical domains will need to be formalized into canonical models and mapped to appropriate storage technologies. This page discusses the single domains that need to be captured, including concrete proposals of syntax and semantic as well as storage technology selection or algorithmic implications.
+
+# Technology
+Medical data models necessarily comprise quite complex entities with probably lots of attributes, nested structures and relationships. Thus, a document oriented persistent storage and/or graph database are most likely the best choices for storing such models. But this general assumption might prove to be wrong for concrete models, so that technology selection is a matter that has to be addressed separately for each model.
 
 Symptom:
 A symptom is a distinct identifiable condition described within a variable set of dimensions. Important dimensions are: Location in body, Quantity/Intensity, Quality (type of pain etc.)
