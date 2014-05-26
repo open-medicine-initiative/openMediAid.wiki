@@ -1,6 +1,6 @@
-Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the whole [[idea|1 The idea]].
+Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the whole [[idea|10 The idea]].
 
-In this wiki, markdown is used for text format. Check these resources for help: [[Cheatsheed|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]]
+In this wiki, markdown is used for text format. Check these resources for help: [[Cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]]
 
 # What is the project's status
 The endeavour of turning the idea of Medium into reality has just begun. The first step was to create an online space where people can participate to develop the idea further, build data models, write code and finally release the first prototype. This is what this github repository will be used for.
