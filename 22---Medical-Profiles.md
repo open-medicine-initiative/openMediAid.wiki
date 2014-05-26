@@ -16,13 +16,13 @@ Medium offers patients the opportunity to become themselves the managers of thei
 # Data quality
 Data quality will be a primary issue in running an open medical information platform where everybody can enter data and as such has an influence on the functions working with that data. To protect against fraud or data corruption it should be ensured that
 * a medical profile belongs to a real person and only one profile per person is available
-* there is a solid process for identifying and handling fake profiles
-* bots can be kept-out of the system
-* Meta annotations for profiles: profiles can be annotated by community and special moderators
+* there is a continuous review process
+ Similar to the intricate rights system used by stackoverflow.com, a system of control is established using different roles that a community member can fulfil
+* bots are be kept-out of the system
+* Meta annotations for profiles
 
 Other factors that influence data quality: 
 + Excellent guidance for data input process
 + Striving towards complete profiles
-+ Peer-Review
 + Flexible data model that can evolve with growing data and requirements
 
