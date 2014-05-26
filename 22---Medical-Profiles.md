@@ -1,19 +1,28 @@
-A medical profiles describes the medical history of a single person. It contains information on symptoms, clinical test results, therapy. Usually, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
+A medical profiles describe the medical history of a single person. It contains information on symptoms, clinical test results, therapy (see #5 ). Usually, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
 
-Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. An intuitive wizard will provide guidance for the data collection process
+Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. An intuitive wizard will provide guidance for the data collection process (see #4 ). 
 
 # The data pool
-+ contains medical profiles of real users as well as prototypical profiles designed by medical experts
++ contains medical profiles of real users as well as virtual profiles designed by medical experts
++ the basis for the recommender system
 
 ## Real users medical profiles
 
-## Managed (virtual) medical profiles
-+ marked and treated as such -> can be seen by anyone, will be highlighted in searches etc
-+ everybody can annotate and discuss
+## Virtual medical profiles
++ primary use case: blue print, identifying common cases of a specific disease. no information on treatment, medication etc. Only meant for diagnostic proposals
++ transparent use: marked and treated as such -> can be seen by anyone, will be highlighted in searches
++ collaboration: everybody can annotate and discuss
 
 # Data quality
+Data quality will be a primary issue in running an open medical information platform where everybody can enter data and as such has an influence on the functions working with that data. To protect against fraud or data corruption it should be ensured that
+* a medical profile belongs to a real person and only one profile per person is available
+* there is a solid process for identifying and handling fake profiles
+* bots can be kept-out of the system
+* Meta annotations for profiles: profiles can be annotated by community and special moderators
 
-+ Flexible data model that can evolve with growing data and requirements
+Other factors that influence data quality: 
 + Excellent guidance for data input process
 + Striving towards complete profiles
-+ Protection against manipulation from industry (fake profiles)
++ Peer-Review
++ Flexible data model that can evolve with growing data and requirements
+
