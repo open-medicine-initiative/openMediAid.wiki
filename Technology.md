@@ -33,6 +33,12 @@ This page collects thoughts and concepts about the technologies used to build th
 * https://github.com/mroderick/PubSubJS
 * https://github.com/hughfdjackson/immutable
 * https://github.com/swannodette/mori
+* http://amplifyjs.com/api/pubsub/
+* http://radio.uxder.com/index.html
+
+### JS Serverside
+* https://github.com/mental/webactors
+
 
 ### JSON
 * http://json-schema.org/
