@@ -39,6 +39,11 @@ This page collects thoughts and concepts about the technologies used to build th
 ### JS Serverside
 * https://github.com/mental/webactors
 
+### JS Libraries
+* trait.js
+  * http://howtonode.org/traitsjs
+  * http://static.googleusercontent.com/media/research.google.com/de//pubs/archive/37485.pdf
+  * http://soft.vub.ac.be/~tvcutsem/traitsjs/tutorial.html
 
 ### JSON
 * http://json-schema.org/
