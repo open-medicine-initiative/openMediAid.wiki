@@ -16,7 +16,8 @@ This page collects thoughts and concepts about the technologies used to build th
 * client communicates with server via REST-API
 * no session data should be maintained at server side to make load balancing very easy
 ** request must be self-contained (provide data necessary to complete the request, including auth token)
-* 
+
+
 
 ## Data
 
@@ -24,7 +25,14 @@ This page collects thoughts and concepts about the technologies used to build th
 + json is validated using json schema
 
 
-## JSON
+## References
+
+### JS Clientside
+* http://singlepageappbook.com/index.html
+* http://w2ui.com/web/home
+* https://github.com/mroderick/PubSubJS
+
+### JSON
 * http://json-schema.org/
 * http://www.jsonschema.net/
 * http://spacetelescope.github.io/understanding-json-schema/basics.html
