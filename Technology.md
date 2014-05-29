@@ -44,6 +44,10 @@ This page collects thoughts and concepts about the technologies used to build th
   * http://howtonode.org/traitsjs
   * http://static.googleusercontent.com/media/research.google.com/de//pubs/archive/37485.pdf
   * http://soft.vub.ac.be/~tvcutsem/traitsjs/tutorial.html
+* in-memory databases
+  * http://www.taffydb.com/
+  * http://lokijs.org/#/
+  * http://entrendipity.github.io/helios.js/
 
 ### JSON
 * http://json-schema.org/
