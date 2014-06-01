@@ -69,9 +69,17 @@ This page collects thoughts and concepts about the technologies used to build th
   * http://lokijs.org/#/
   * http://entrendipity.github.io/helios.js/
 
+### Gulp
+* http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
+* https://github.com/chevex/yargs
+
+### Node.js
+* http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever/
+
 ### NPM
 * http://howtonode.org/managing-module-dependencies
 * http://blog.nodejitsu.com/package-dependencies-done-right/
+* http://blog.nodejitsu.com/npm-cheatsheet/
 
 ### JSON
 * http://json-schema.org/
