@@ -1,45 +1,65 @@
 This page collects thoughts and concepts about the technologies used to build the data models, APIs, back- and frontend of the platform.
 
 
-## System architecture
+## Technologies
+* [virtually] all code (backend and frontend) written in Javascript
+* build management
 
-* polyglot data storage depending on requirements
-* backend is either a node.js cluster or clustered vertex instances
-* frontend is a web app designed mostly as single page app using lots of javascript
+  [[gulp.js|http://gulpjs.com/]] is used as the projects build system. Build scripts are standard Javascript such that just anythings is possible. Gulps stream-based approach promotes nodes philosophy of data flow handling and it makes the scripts very comprehensible. Instead of writing shell scripts for the repetitive tasks, gulp tasks will be used.
+* data exchange format clients and server is JSON
+  * JSON is validated using JSON schema
+* data models are mostly document oriented BUT polyglot data storage depending on requirements
+
+
+## General concepts
+* page rendering is done in client side
+* backend exposes webservices and REST API to the clients
+* a minimum amount (none at best) of session data should be maintained at server side to make load balancing very easy
+  * request must be self-contained (provide data necessary to complete the request, including auth token)
+
+### Webapp client
+
+* the frontend is a web app designed mostly as single page app using lots of Javascript
   * global and local app states designed for immutability
   * component based
   * knockout.js for data binding
-  * some form of controller (custom or framework) to manage single components
-  * eventing (pub/sub) for controller communication
+  * domain specific models encapsulate data and domain logic
+  * eventing (pub/sub) for component communication
   * controllers manage lifecycle of components, load data via ajax etc.
-* page rendering is done in client side
-* client communicates with server via REST-API
-* no session data should be maintained at server side to make load balancing very easy
-  * request must be self-contained (provide data necessary to complete the request, including auth token)
+* application context
+  * is a global object
+  * manages the global appstate (persistent trie)
+  * provides support for pub/sub eventing
+* domain specific models (DSM)
+  * either stateless or local, mutable state
+  * provide initializer (constructor) to initialize from given state
+  * provide semantically meaningful operations to operate on that state
+  * by convention provides *getters and setters* for public attributes of the state
+  * state is [optionally] observable (using knockout.js) (which works transparently because of getter/setter
+  * can be extended with
+    * synchronization of local state to global appstate and vice versa
+    * to be appcontext aware (have access to global, immutable app state)
+
+* UI-Components
+  * have an underlying DSM
+  * are connected to DSM via data-binding (knockout.js and custom bindings)
 
 
 
-## Data
-
-+ exchange format between clients and server is json
-+ json is validated using json schema
-
-
-## References
+## Tutorials, Libraries & External References
 
 ### JS Clientside
 * http://singlepageappbook.com/index.html
 * http://w2ui.com/web/home
+* http://radio.uxder.com/index.html
+
+
+### JS Libraries
+* https://github.com/mental/webactors
 * https://github.com/mroderick/PubSubJS
 * https://github.com/hughfdjackson/immutable
 * https://github.com/swannodette/mori
 * http://amplifyjs.com/api/pubsub/
-* http://radio.uxder.com/index.html
-
-### JS Serverside
-* https://github.com/mental/webactors
-
-### JS Libraries
 * trait.js
   * http://howtonode.org/traitsjs
   * http://static.googleusercontent.com/media/research.google.com/de//pubs/archive/37485.pdf
@@ -48,6 +68,10 @@ This page collects thoughts and concepts about the technologies used to build th
   * http://www.taffydb.com/
   * http://lokijs.org/#/
   * http://entrendipity.github.io/helios.js/
+
+### NPM
+* http://howtonode.org/managing-module-dependencies
+* http://blog.nodejitsu.com/package-dependencies-done-right/
 
 ### JSON
 * http://json-schema.org/
