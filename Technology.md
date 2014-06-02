@@ -1,8 +1,15 @@
 This page collects thoughts and concepts about the technologies used to build the data models, APIs, back- and frontend of the platform.
 
+## General
+* page rendering is done in client side
+* backend exposes webservices and REST API to the clients
+* a minimum amount (none at best) of session data should be maintained at server side to make load balancing very easy
+  * request must be self-contained (provide data necessary to complete the request, including auth token)
 
 ## Technologies
 * [virtually] all code (backend and frontend) written in Javascript
+* code is documented using jsdoc (and jsdoc website is built by build system)
+* code is unit tested with mocha
 * build management
 
   [[gulp.js|http://gulpjs.com/]] is used as the projects build system. Build scripts are standard Javascript such that just anythings is possible. Gulps stream-based approach promotes nodes philosophy of data flow handling and it makes the scripts very comprehensible. Instead of writing shell scripts for the repetitive tasks, gulp tasks will be used.
@@ -11,11 +18,7 @@ This page collects thoughts and concepts about the technologies used to build th
 * data models are mostly document oriented BUT polyglot data storage depending on requirements
 
 
-## General concepts
-* page rendering is done in client side
-* backend exposes webservices and REST API to the clients
-* a minimum amount (none at best) of session data should be maintained at server side to make load balancing very easy
-  * request must be self-contained (provide data necessary to complete the request, including auth token)
+
 
 ### Webapp client
 
@@ -72,6 +75,8 @@ This page collects thoughts and concepts about the technologies used to build th
 ### Gulp
 * http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
 * https://github.com/chevex/yargs
+* http://cameronspear.com/blog/handling-sync-tasks-with-gulp-js/
+* http://schickling.me/synchronous-tasks-gulp/
 
 ### Node.js
 * http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever/
