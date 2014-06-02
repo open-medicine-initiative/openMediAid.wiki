@@ -51,6 +51,8 @@ This page collects thoughts and concepts about the technologies used to build th
 
 ## Tutorials, Libraries & External References
 
+* https://github.com/terryweiss/docstrap
+
 ### JS Clientside
 * http://singlepageappbook.com/index.html
 * http://w2ui.com/web/home
@@ -71,6 +73,14 @@ This page collects thoughts and concepts about the technologies used to build th
   * http://www.taffydb.com/
   * http://lokijs.org/#/
   * http://entrendipity.github.io/helios.js/
+* knockout.js
+  * https://www.npmjs.org/package/knockout-combinators
+  * https://www.npmjs.org/package/knockout-popup-template
+  * https://www.npmjs.org/package/ko-stream
+  * https://github.com/sunesimonsen/knockout.autocomplete
+  * https://www.npmjs.org/package/knockout-template-helper
+  * https://www.npmjs.org/package/knockout-dragdrop
+  * https://www.npmjs.org/package/knockout-d3-line-graph
 
 ### Gulp
 * http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
