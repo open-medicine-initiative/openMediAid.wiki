@@ -10,6 +10,8 @@ This page collects thoughts and concepts about the technologies used to build th
 * [virtually] all code (backend and frontend) written in Javascript
 * code is documented using jsdoc (and jsdoc website is built by build system)
 * code is unit tested with mocha
+* [[koa | http://koajs.com/]] seems to be a very promising framework for the backend. It leverages
+ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/experiments-with-koa-and-javascript-generators/]]
 * build management
 
   [[gulp.js|http://gulpjs.com/]] is used as the projects build system. Build scripts are standard Javascript such that just anythings is possible. Gulps stream-based approach promotes nodes philosophy of data flow handling and it makes the scripts very comprehensible. Instead of writing shell scripts for the repetitive tasks, gulp tasks will be used.
@@ -81,6 +83,9 @@ This page collects thoughts and concepts about the technologies used to build th
   * https://www.npmjs.org/package/knockout-template-helper
   * https://www.npmjs.org/package/knockout-dragdrop
   * https://www.npmjs.org/package/knockout-d3-line-graph
+  * https://github.com/rniemeyer/knockout-delegatedEvents/
+  * http://www.knockmeout.net/2011/04/utility-functions-in-knockoutjs.html
+  * http://blog.stevensanderson.com/2013/12/03/knockout-projections-a-plugin-for-efficient-observable-array-transformations/
 
 ### Gulp
 * http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
