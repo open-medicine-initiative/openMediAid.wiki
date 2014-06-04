@@ -67,6 +67,7 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 * https://github.com/hughfdjackson/immutable
 * https://github.com/swannodette/mori
 * http://amplifyjs.com/api/pubsub/
+* https://github.com/eligrey/FileSaver.js
 * trait.js
   * http://howtonode.org/traitsjs
   * http://static.googleusercontent.com/media/research.google.com/de//pubs/archive/37485.pdf
