@@ -95,6 +95,7 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 
 ### Node.js
 * http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever/
+* https://github.com/substack/node-browserify
 
 ### NPM
 * http://howtonode.org/managing-module-dependencies
