@@ -108,3 +108,6 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 * http://json-schema.org/
 * http://www.jsonschema.net/
 * http://spacetelescope.github.io/understanding-json-schema/basics.html
+* https://groups.google.com/forum/#!topic/json-schema/9vBdgkBGlV4
+* https://github.com/daffl/jquery.dform
+* https://github.com/joshfire/jsonform/wiki
