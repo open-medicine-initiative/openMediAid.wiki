@@ -62,6 +62,7 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 
 
 ### JS Libraries
+* http://microjs.com/#
 * https://github.com/mental/webactors
 * https://github.com/mroderick/PubSubJS
 * https://github.com/hughfdjackson/immutable
