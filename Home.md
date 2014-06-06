@@ -1,4 +1,4 @@
-Medium combines various ideas from social web software to form a new type of medical information system that is free of charge, open source and entirely community driven. Read more about the whole [[idea|10 The idea]].
+Medium aims to combine various proven web-based medical services and ideas from social web software to create a modern, community-driven medical information system. It will use the power of collaborative web software to allow people to exchange their medical stories and to spread useful medical knowledge to those who may specifically benefit from it. Patients and medical experts will work together to create a platform where individual experiences and expertise are stored in semantic data models to make them accessible to people as well as algorithmic analysis . It will be free of charge, open source and built by the very community that wants to use it. Read more about the whole [[idea|10 Medium explained]].
 
 In this wiki, markdown is used for text format. Check these resources for help: [[Cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]]
 
