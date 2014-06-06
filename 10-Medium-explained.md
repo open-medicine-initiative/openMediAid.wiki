@@ -27,3 +27,8 @@ More general goals
 ## How Medium can be used
 
 As a patient with continuous health problems that remain unexplained and without effective treatment you can use Medium to find people with similar issues who have a working diagnosis for their condition. You can inform yourself about relevant clinical tests, as well as medical specialists which you should consult. 
+
+[TODO: patient with diagnosis]
+
+[TODO: doctor]
+
