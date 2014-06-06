@@ -18,8 +18,12 @@ More general goals
 * Help people to help themselves and each other
  
 
-Mediums primary services
+## Mediums primary services
 * personal medical profiles and recommender system with lots of useful statistics
 * information on public medical infrastructure (doctors, hospitals, medical science centers). location based lookup and *structured* user recommendations
 * information service on medication regarding effectiveness, side-effects, pharmacological interactions, alternatives combining official drug information, clinical studies and user experience
 * community built catalogue on symptoms, medical conditions and treatments
+
+## How Medium can be used
+
+As a patient with continuous health problems that remain unexplained and without effective treatment you can use Medium to find people with similar issues who have a working diagnosis for their condition. You can inform yourself about relevant clinical tests, as well as medical specialists which you should consult. 
