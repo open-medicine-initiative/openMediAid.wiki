@@ -7,25 +7,25 @@ Medium understands *every patient as an active agent* in their medical story who
 
 ## Mission statement
 > Make medical information accessible and searchable
+
 Medicine as a science of human's biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of evidence-based medicine suggests to use the same approach: base medical decision on available data. Unfortunately, much of the potentially useful data is not stored in structured models, such that algorithmic analysis is often very hard and information retrieval for non-experts is a tedious process. Medium aims to change this situation by doing what is already common practice in modern information system engineering: design *special purpose data models* that can evolve over time. It will make use of modern NoSql technologies like graph databases and document storage engines to *provide a powerful search interface for the users* and to build smart algorithms that can extract useful information from the data.
 
 > Continuously improve the quality of collected data
+
 Publicly available information in the field of medicine is mostly of average or poor quality. It is either incomplete, opinionated and rarely references empirical data. User forums are a frequently used source of information but discussions are many times emotional and of topic. Medical information is mixed with personal opinions and it is very difficult to verify the validity of certain statements or claims.
 Medium aims to improve this situation with expert reviews, community moderators and by making data verification easier through statistics
 
 > Use opportunities to learn from individual (success) stories as well as collective experiences of peer groups
-When somebody is facing a medical problem, that is finding a 
- 
 
-Problems [TODO] and solutions
-* Unstructured, badly accessible medical information -> semantically rich content models that can evolve over time
-* low quality of publicly available medical information -> peer review, moderation systems, statistical analysis
-* missed opportunities -> recommender system
+When somebody is facing a medical problem, that is finding a correct diagnosis or effective treatment options, it is very likely that there are people who already solved the problem. Even individual stories can help to guide others in their search. And with each case, evidence grows stronger.
+Medium will apply a proven technique to that problem: A recommender system that can analyse and compare individual medical stories, find information that can potentially be useful for some users and distribute that information to them.
 
 More general goals
-* Patient empowerment
-* More transparency regarding available medical services, treatment, medication, diseases
-* Help people to help themselves and each other
+> Patient empowerment: Help people to help themselves and each other
+
+Many patients experience a sense of powerlessness when the health system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and exposed role is counterproductive and it has been verified that it has a negative effect on the development of their health [Todo: reference some of the studies]. Instead, patients should be treated as a vital agent in the entire process
+
+> More transparency regarding available medical services, treatment, medication, diseases
  
 
 ## Mediums primary services
