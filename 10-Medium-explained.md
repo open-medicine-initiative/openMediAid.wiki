@@ -6,6 +6,16 @@ Medium understands *every patient as an active agent* in their medical story who
 
 
 ## Mission statement
+> Make medical information accessible and searchable
+Medicine as a science of human's biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of evidence-based medicine suggests to use the same approach: base medical decision on available data. Unfortunately, much of the potentially useful data is not stored in structured models, such that algorithmic analysis is often very hard and information retrieval for non-experts is a tedious process. Medium aims to change this situation by doing what is already common practice in modern information system engineering: design *special purpose data models* that can evolve over time. It will make use of modern NoSql technologies like graph databases and document storage engines to *provide a powerful search interface for the users* and to build smart algorithms that can extract useful information from the data.
+
+> Continuously improve the quality of collected data
+Publicly available information in the field of medicine is mostly of average or poor quality. It is either incomplete, opinionated and rarely references empirical data. User forums are a frequently used source of information but discussions are many times emotional and of topic. Medical information is mixed with personal opinions and it is very difficult to verify the validity of certain statements or claims.
+Medium aims to improve this situation with expert reviews, community moderators and by making data verification easier through statistics
+
+> Use opportunities to learn from individual (success) stories as well as collective experiences of peer groups
+When somebody is facing a medical problem, that is finding a 
+ 
 
 Problems [TODO] and solutions
 * Unstructured, badly accessible medical information -> semantically rich content models that can evolve over time
