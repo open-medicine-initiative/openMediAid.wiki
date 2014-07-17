@@ -1,13 +1,19 @@
+# How it works
+
 > Medium recombines ideas from social web software, online medical services and data mining into a crazily useful, community driven, open medicine platform. Its recommender system and rich data model will support many interesting features to help people learn about their medical conditions and share their experiences.
 
 Medium works as an online platform for patients and doctors alike. People with medical conditions can manage their personal medical record and share it with others in a social network like environment. Besides efficient management of their own medical data, the system will provide its users with many statistics about related patients, medication, clinical tests, therapy etc. 
 
-The collection of medical stories also enables one of Medium's core features: A *_recommender system_* that can guide people in their search for useful information on potential causes of their symptoms as well as effective therapy for their condition by systematically comparing their medical story with those of others. This system relies on the simple observation that what has worked for some, may very well work for others who are in some ways similar, what has explained the condition of one, may explain the condition of another.
+## Medical buddies
+Mediums analysis engine will identify people with similar medical conditions and establish internal relationships between them. This will lead to the formation of groups of what Medium refers to as "medical buddies", people who are very likely to learn and benefit from each others progress. 
 
-Medium understands *every patient as an active agent* in their medical story who consults doctors, undergoes clinical tests and therapy and as such gathers valuable information on his particular condition. This *chronology of medical data is an invaluable source of information*, not only for the owners themselves, but many others who are affected by similar symptoms. It bears the potential of saving them time, money and suffering if potential diagnosis and efficient treatment can be found more quickly. It is Medium's primary goal to find ways how to use this potential in order to increase collective health.
+## The recommender system
+Based on the medical records and the tracking information of the analysis engine a [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations.
 
 
-## How Medium can be used
+
+
+# How Medium can be used
 
 People with unexplained health issues are interested in all pieces of information that could help them to find a correct diagnosis. They can use Medium to find other people with similar issues who have a working diagnosis for their condition. They can inform themselves about relevant clinical tests, as well as medical specialists to consult. 
 
