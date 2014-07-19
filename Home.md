@@ -1,4 +1,4 @@
-# Social Healthshare
+# Crowd sourced health care
 Medium aims to apply the ideas from social web software and recommender systems to the field of medicine to make public health go social. It will use the concepts of social networks to allow people to exchange their medical stories and to spread useful medical knowledge to those who may specifically benefit from it. Patients and medical experts will work together to create a platform where individual experiences and expertise are stored in semantic data models to make them accessible to people as well as algorithmic analysis . It will be free of charge, open source and built by the very community that wants to use it. Read more about the whole [[idea|How it works]].
 
 
