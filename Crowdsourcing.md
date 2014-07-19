@@ -27,8 +27,11 @@ Crowdsourcing the process of solving difficult problems has successfully been do
 [TODO: Expand list of success stories].
 
 Further reading:
-http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
-https://medical-valley-innovation.de/
-http://goodcrowds.com/blog
-www.crowdsourcing.org
++ http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
++ https://medical-valley-innovation.de/
++ http://goodcrowds.com/blog
++ http://www.crowdsourcing.org
++ http://www.forbes.com/sites/matthewherper/2011/07/14/diagnosis-by-facebook-can-we-crowdsource-medicine/
++ http://social.eyeforpharma.com/epharma/can-we-crowdsource-medicine
++ http://crowdsourcing.typepad.com/cs/2008/08/can-we-crowds-1.html
 
