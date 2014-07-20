@@ -7,8 +7,9 @@ The creation, maintenance and future development of Medium is a crowdsourced pro
 > **Crowdsourcing is an online, distributed problem-solving and production model...** 
   
 > _(Daren C. Brabham, Crowdsourcing as a Model for Problem Solving)_
-
-***  
+  
+  
+    
 > **Crowdsourcing is a disciplined online process where people who have a common interest or affiliation (such as no-profit employees or followers ) collaborate in an organized and positive way towards accomplishing specific objectives.** 
   
 > _(Good Crowds, [Why Non-Profits Should Use Crowdsourcing](http://goodcrowds.com/wp-content/uploads/2013/11/Why-Non-Profits-Should-Use-Crowdsourcing.pdf))_
