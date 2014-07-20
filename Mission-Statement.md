@@ -1,5 +1,6 @@
 ## Mission statement
 > Make medical information accessible and searchable
+  
 Information is a key ingredient to empower people to solve their own problems, to help themselves and others. This is true for virtually any area be it technology, politics, education, natural sciences etc. 
 
 Medicine as a science of human's biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of evidence-based medicine suggests to use the same approach: base medical decision on available data. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval for non-experts is a tedious process.
