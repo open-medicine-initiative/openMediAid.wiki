@@ -18,7 +18,9 @@ Medium will apply simple machine learning techniques to that problem: A recommen
 Many patients experience a sense of powerlessness when the health system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and exposed role is counterproductive and it has been verified that it has a negative effect on the development of their health [Todo: reference some of the studies]. Instead, patients should be treated as a vital agent in the entire process
 
 > More transparency regarding available medical services, treatment, medication, diseases
- 
+
++ Building trust among people
++ Saving the health care system money
 
 ## Mediums primary services
 * personal medical profiles and recommender system with lots of useful statistics
