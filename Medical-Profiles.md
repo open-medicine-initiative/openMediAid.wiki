@@ -6,6 +6,9 @@ Medium offers patients the opportunity to become themselves the managers of thei
 + contains medical profiles of real users as well as virtual profiles designed by medical experts
 + the basis for the recommender system
 
+## Medical Buddies
+[TODO: WIP]
+
 ## Real users medical profiles
 
 ## Virtual medical profiles
