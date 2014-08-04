@@ -1,4 +1,4 @@
-A medical profiles describe the medical history of a single person. It contains information on symptoms, clinical test results, therapy (see #5 ). Usually, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
+A medical profile is what describes the medical story of a single patient. It contains information on symptoms, clinical test results, therapy (see #5 ) etc. Traditionally, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
 
 Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. An intuitive wizard will provide guidance for the data collection process (see #4 ). 
 
