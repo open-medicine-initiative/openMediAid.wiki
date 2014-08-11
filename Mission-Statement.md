@@ -26,9 +26,5 @@ Many patients experience a sense of powerlessness when the health system fails t
 + Building trust among people
 + Saving the health care system money
 
-## Mediums primary services
-* personal medical profiles and recommender system with lots of useful statistics
-* information on public medical infrastructure (doctors, hospitals, medical science centers). location based lookup and *structured* user recommendations
-* information service on medication regarding effectiveness, side-effects, pharmacological interactions, alternatives combining official drug information, clinical studies and user experience
-* community built catalogue on symptoms, medical conditions and treatments
+
 
