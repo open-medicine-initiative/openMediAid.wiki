@@ -2,26 +2,26 @@
 
 > Increase collective health by speeding up diagnostic process and identification of effective therapy
 
-When somebody is facing a medical problem like finding a correct diagnosis or effective treatment options, it is very likely that there are people who already solved the problem. Even individual stories can help to guide others in their search. And with each case, evidence grows stronger.
-Medium will apply simple machine learning techniques to that problem: A recommender system will analyse and compare individual medical stories, find information that can potentially be useful for certain users and distribute that information to them.
+When somebody is facing a medical problem like finding a correct diagnosis or effective treatment options, it is very likely that there are people who already solved the problem. Even individual stories can help to guide others in their search. And with each case, evidence grows stronger. Patients already organize themselves in many ways by building communities, talking about their experiences and sharing insights on their health problems. Many people have made great progress by simply following the advice and ideas of others who have already walked a bit of the path. These word-of-mouth recommendations provide are a vital success factor in public health.
+
+Medium will apply simple machine learning techniques to get the maximum out of this knowledge of the crowd: A [recommender system](Recommender-System) will analyse and compare individual medical stories, find information that can potentially be useful for other users and pro-actively distribute that information to them.
 
 > Safe the public health care system money and other resource
-WIP
+Modern health care services are expensive and the financial resources of the public health care system are very limited and definitely not enough to provide everybody with the full set of potentially helpful treatments. The small amount of time that medical experts are able to spend on the treatment of an individual patient is also a limiting factor in overall health care. One way to optimize resource utilization within that system is to activate the patients as a widely unused resource. Unnecessary consultations and many complications resulting from ill-defined treatments as well as useless clinical tests might be avoided.
 
 > Patient empowerment: Help people to help themselves and each other
 
-Many patients experience a sense of powerlessness when the health system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and exposed role is counterproductive and it has been verified that it has a negative effect on the development of their health [Todo: references].
-Instead, patients should be treated as a vital agent in the entire process
+Many patients experience a sense of powerlessness when the health care system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and dependent role is counterproductive and has a verifiable negative effect on the development on general well-being. Instead, patients should be treated as a vital agent in the entire process.
 
 > Increase transparency of medical information
   
 Information is a key ingredient to empower people to solve their own problems, to help themselves and others. This is true for virtually any area be it technology, politics, education, natural sciences etc. 
 
-Medicine as a science of human's biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of evidence-based medicine suggests to use the same approach: base medical decision on statistical data. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval for non-experts is a tedious process.
+Medicine as a science of human's biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of evidence-based medicine suggests to use the same approach: base medical decision on statistical data. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval is a tedious task.
 
 Medium aims to change this situation by doing what is already common practice in modern information system engineering: design *special purpose data models* that can evolve over time to integrate all the different types of information that emerge from the community. Recent advances in information technology have created many powerful tools to process large amounts of complex data. Medium will rely heavily on such tools to provide a *powerful search interface* for the users and to build *smart algorithms* that can extract useful information from this medical data.
 
-More transparency regarding available medical services, treatment, medication, diseases
+More transparency regarding available medical services, treatment, medication, diseases and COSTS
 
 > Focus on what helps and not what brings profit or has been already extensively researched
 The public health system is dominated by some major players from the pharma industry. This also has an influence and what medical areas are popular research topics which in turn defines what kind of treatments, methods [WIP]
