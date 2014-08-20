@@ -29,9 +29,8 @@ Medium aims to improve this situation with expert reviews, community moderators 
 
 
 > Focus on what helps and not what brings profit or has been already extensively researched
-The public health system is dominated by some major players from the pharma industry. This also has an influence and what medical areas are popular research topics which in turn defines what kind of treatments, methods [WIP]
 
-> Continuous improvement
+The public health system is dominated by some major players from the pharma industry. This also has an influence and what medical areas are popular research topics which in turn defines what kind of treatments, methods [WIP]
 
 
 
