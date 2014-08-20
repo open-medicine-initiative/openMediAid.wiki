@@ -1,7 +1,5 @@
 # How it works
 
-> Medium recombines ideas from social web software, online medical services and data mining into a crazily useful, community driven, open medicine platform. Its recommender system and rich data model will support many interesting features to help people learn about their medical conditions and share their experiences.
-
 Medium works as an online platform for patients and doctors alike. People with medical conditions can manage their personal medical record and share it with others in a social network like environment. Besides efficient management of their own medical data, the system will provide its users with many statistics about related patients, medication, clinical tests, therapy etc. 
 
 ## Medical buddies
