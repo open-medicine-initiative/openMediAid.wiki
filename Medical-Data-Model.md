@@ -1,10 +1,13 @@
-A flexible, yet sufficiently formal data model for all relevant medical data forms the cornerstone in Medium's system. Different medical domains will need to be formalized into canonical models and mapped to appropriate storage technologies. This page discusses the single domains that need to be captured, including concrete proposals of syntax and semantic as well as storage technology selection or algorithmic implications. The proposals are written in JSON which is the exchange format of choice.
+A flexible, yet sufficiently formal data model for all relevant medical data forms the cornerstone in Medium's system. Different medical domains will need to be formalized into canonical models and mapped to appropriate storage technologies. This page explains the single domains that need to be captured, including concrete proposals of syntax and semantic as well as storage technology selection or algorithmic implications. The proposals are written in JSON which is the exchange format of choice.
 
 ## Technology
-Medical data models necessarily comprise quite complex entities with probably lots of attributes, nested structures and relationships. Thus, a document oriented persistent storage and/or graph database are most likely the best choices for storing such models. But this general assumption might prove to be wrong for concrete models, so that technology selection is a matter that has to be addressed separately for each model.
+Medical data models necessarily comprise quite complex entities with probably lots of attributes, nested structures and relationships. A property graph is a very suitable model to capture this kind of data.
 
-## Catalogue of symptoms
+## Diagnostics
 A Symptom is the primary experience of a person with a medical condition, it is what they perceive is wrong with them and what eventually makes them consult medical experts. It is therefore vital to provide very good guidance in the process of identifying and describing symptoms.
+
+![Medical Property Graph](/wiki/images/medical-property-graph.png)
+
 
 ### Symptom
 A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling ...]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms. 
