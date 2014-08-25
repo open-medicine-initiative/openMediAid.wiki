@@ -25,22 +25,21 @@ The crowd is diverse and contains experts of many areas with different cultural 
 
 In the public discourse on crowdsourcing exists a predominant view that it is the new challenge for companies to make use of the crowd to increase their competitiveness. Many articles produce excited reports of success stories about crowdsourced product innovation. It is written between the lines that crowdsourcing is a successful way for companies to good solutions for low prizes and at low risks. Even the Wikipedia article about crowdsourcing neglects to mention itself as a first class example of a crowdsourced service. Instead, the focus should shift and crowdsourcing should be understood and advocated as THE primary model for people to develop and run public services and infrastructure and create social innovation as a common good. The solutions of crowdsourced processes should be given back to the crowd. Even better, the crowd itself should set crowdsourcing processes in motion in order to solve the problems of the masses.
 
-Crowdsourcing success
+## Crowdsourcing success
 Crowdsourcing the process of solving difficult problems has successfully been done many times. One of the most known success stories is the online encyclopdia "Wikipedia".
 + http://helpfromhome.org/
 + http://fold.it/portal/
 + http://www.osdd.net/
 
 ## Crowdsourced health care
-
-[TODO: Expand list of success stories].
-
-Further reading:
-+ http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
-+ https://medical-valley-innovation.de/
-+ http://goodcrowds.com/blog
-+ http://www.crowdsourcing.org
++ http://www.curetogether.com
 + http://www.forbes.com/sites/matthewherper/2011/07/14/diagnosis-by-facebook-can-we-crowdsource-medicine/
 + http://social.eyeforpharma.com/epharma/can-we-crowdsource-medicine
 + http://crowdsourcing.typepad.com/cs/2008/08/can-we-crowds-1.html
+
+Further reading:
++ http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
++ http://goodcrowds.com/blog
++ http://www.crowdsourcing.org
+
 
