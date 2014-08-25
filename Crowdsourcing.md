@@ -2,7 +2,7 @@ The creation, maintenance and future development of Medium is a crowd-sourced pr
 
 
 ## But what is crowdsourcing?
-[Crowdsourcing](http://en.wikipedia.org/wiki/Crowdsourcing) is a combination of the words *crowd* and *outsourcing*
+[Crowdsourcing](http://en.wikipedia.org/wiki/Crowdsourcing) is a combination of the words *crowd* and *outsourcing*. 
 The crowd is an organized group of people who share collective goals and have a set of possible actions to achieve those goals. It may emerge spontaneously and exist for an unknown amount of time. It is much like a fluid social organism that has no definitive shape because participation is open and people may join and leave the crowd while it exists. The crowd is also a continuous potential that always exists inherent to large groups of people.
 
 > **Crowdsourcing is an online, distributed problem-solving and production model...** 
