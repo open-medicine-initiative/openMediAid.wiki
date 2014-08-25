@@ -6,7 +6,7 @@ Medical data models necessarily comprise quite complex entities with probably lo
 ## Diagnostics
 A Symptom is the primary experience of a person with a medical condition, it is what they perceive is wrong with them and what eventually makes them consult medical experts. It is therefore vital to provide very good guidance in the process of identifying and describing symptoms.
 
-![Medical Property Graph](/wiki/images/mpg.png?raw=true)
+![Medical Property Graph](images/mpg.png)
 
 
 ### Symptom
