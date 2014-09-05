@@ -1,3 +1,5 @@
+
+
 ### Diagnosis
 + [Medical diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis)
 + [How a diagnosis works](http://www.dentalcomfortzone.com/story.php?aid=208)
@@ -5,6 +7,15 @@
 ### Evidence-based medicine
 + [EBM - Clinical practice guidelines](https://learn.amia.org/system/scidea/learning_resources/53/original/2B-1_Hoyt-Hersh__EBM__and_clinical_practice_guidelines.pdf)
 
+### Medical Decision Support System
+A software system that uses different algorithmic approaches to support medical decision making processes. Usually they are designed to be used by clinicians and other medical experts and developed as commercial software. A crowd-sourced, open MDSS instead is developed and maintained by a large group of volunteers and its target audience are medical professionals and laymen alike.
+
+> There is growing recognition that CDS, when well-designed and implemented, holds great potential to improve health care quality and possibly even increase efficiency and reduce health care costs. (Berner ES.[Clinical Decision Support Systems:State of the Art](http://healthit.ahrq.gov/sites/default/files/docs/page/09-0069-EF_1.pdf))
+
++ [Wikipedia:Clinical Decision Support System](http://en.wikipedia.org/wiki/Clinical_decision_support_system)
++ [Recommendations for the Ethical Development and Use of Medical Decision-Support Systems ](http://www.medscape.com/viewarticle/408143)
++ [Clinical Decision Support Systems for the Practice of Evidence-based Medicine](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC130063/)
++ [OpenClinical:Clinical decision support systems](http://www.openclinical.org/dss.html)
 
 ### Symptom
 A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling ...]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms.

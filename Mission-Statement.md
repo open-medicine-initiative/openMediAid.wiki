@@ -9,7 +9,7 @@ Medium provides a collaboration platform to collect individual medical stories i
 > Safe the public health care system money and other resource
 
 Modern health care services are expensive and the financial resources of the public health care system are very limited and definitely not enough to provide everybody with the full set of potentially helpful treatments. The small amount of time that medical experts are able to spend on the treatment of an individual patient is also a limiting factor in the quality of health care. 
-One way to optimise resource utilisation within that system is to activate the patients as a widely unused resource. Unnecessary consultations and many complications resulting from ill-defined treatments as well as useless clinical tests might be avoided.[TODO: this paragraph does not get to the point]
+One way to optimise resource utilisation within that system is to activate the patients as a widely unused resource. Unnecessary consultations and many complications resulting from ill-defined treatments as well as useless clinical tests might be avoided.[TODO: this paragraph does not get fully to the point]
 
 > Patient empowerment: Help people to help themselves and each other
 

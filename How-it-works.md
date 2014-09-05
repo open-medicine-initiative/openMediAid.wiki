@@ -25,5 +25,5 @@ People with unexplained health issues are interested in all pieces of informatio
 
 People with certain medical conditions are interested in all possible options that can be explored to improve their situation. They can use Medium to find people with the same diagnosis and get statistical information about what kind of treatment they use and how effective it is. They can expand their options by discovering what other patients like them have tried to treat their symptoms. And people are way more creative than just taking pills and relying on services provided by the public health system.
 
-## Doctors
-Doctors are interested in the experiences and expertise of their colleagues as well as statistical information about related groups of patients. They can use Medium to browse medical stories of interesting patients and use virtual patients to make use of the recommender system.
+## Clinicians
+Clinicians are interested in the experiences and expertise of their colleagues as well as statistical information about related groups of patients. They can use Medium to browse medical stories of interesting patients and use virtual patients to make use of the recommender system.
