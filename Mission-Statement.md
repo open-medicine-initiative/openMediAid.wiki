@@ -9,11 +9,11 @@ Medium provides a collaboration platform to collect individual medical stories i
 > Safe the public health care system money and other resource
 
 Modern health care services are expensive and the financial resources of the public health care system are very limited and definitely not enough to provide everybody with the full set of potentially helpful treatments. The small amount of time that medical experts are able to spend on the treatment of an individual patient is also a limiting factor in the quality of health care. 
-One way to optimise resource utilisation within that system is to activate the patients as a widely unused resource. Unnecessary consultations and many complications resulting from ill-defined treatments as well as useless clinical tests might be avoided.[TODO: this paragraph does not get fully to the point]
+One way to optimise resource utilisation within that system is to activate the patients as a widely unused resource. Unnecessary consultations and many complications resulting from ill-defined treatments as well as useless clinical tests might be avoided.
 
 > Patient empowerment: Help people to help themselves and each other
 
-Many patients experience a sense of powerlessness when the health care system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and dependent role is counterproductive and has a verifiable negative effect on the development on general well-being. Instead, patients should be treated as a vital agent in the entire process.[TODO: this paragraph is too short]
+Many patients experience a sense of powerlessness when the health care system fails to include them into the diagnostic or treatment process. They are often not well-informed about treatment options or given background information on their conditions or possible causes for their symptoms. This passive and dependent role is counterproductive and has a verifiable negative effect on the development on general well-being. Instead, patients should be treated as a vital agent in the entire process.
 
 > Increase transparency and availability of medical information
   
