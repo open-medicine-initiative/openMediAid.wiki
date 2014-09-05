@@ -8,7 +8,7 @@
 + [EBM - Clinical practice guidelines](https://learn.amia.org/system/scidea/learning_resources/53/original/2B-1_Hoyt-Hersh__EBM__and_clinical_practice_guidelines.pdf)
 
 ### Medical Decision Support System
-A software system that uses different algorithmic approaches to support medical decision making processes. Usually they are designed to be used by clinicians and other medical experts and developed as commercial software. A crowd-sourced, open MDSS instead is developed and maintained by a large group of volunteers and its target audience are medical professionals and laymen alike.
+A software system that uses different algorithmic approaches to support medical decision making processes. Medical Decision Support Systems (MDSS) are usually designed to be used by clinicians and other medical experts and developed as commercial software. A crowd-sourced, open MDSS instead is developed and maintained by a large group of volunteers and its target audience are medical professionals and laymen alike.
 
 > **There is growing recognition that CDS, when well-designed and implemented, holds great potential to improve health care quality and possibly even increase efficiency and reduce health care costs.**
 
