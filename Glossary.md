@@ -10,7 +10,9 @@
 ### Medical Decision Support System
 A software system that uses different algorithmic approaches to support medical decision making processes. Usually they are designed to be used by clinicians and other medical experts and developed as commercial software. A crowd-sourced, open MDSS instead is developed and maintained by a large group of volunteers and its target audience are medical professionals and laymen alike.
 
-> There is growing recognition that CDS, when well-designed and implemented, holds great potential to improve health care quality and possibly even increase efficiency and reduce health care costs. (Berner ES.[Clinical Decision Support Systems:State of the Art](http://healthit.ahrq.gov/sites/default/files/docs/page/09-0069-EF_1.pdf))
+> **There is growing recognition that CDS, when well-designed and implemented, holds great potential to improve health care quality and possibly even increase efficiency and reduce health care costs.**
+
+> (_Berner ES.[Clinical Decision Support Systems:State of the Art](http://healthit.ahrq.gov/sites/default/files/docs/page/09-0069-EF_1.pdf)_)
 
 + [Wikipedia:Clinical Decision Support System](http://en.wikipedia.org/wiki/Clinical_decision_support_system)
 + [Recommendations for the Ethical Development and Use of Medical Decision-Support Systems ](http://www.medscape.com/viewarticle/408143)
