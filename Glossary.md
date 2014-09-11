@@ -5,6 +5,7 @@
 + [How a diagnosis works](http://www.dentalcomfortzone.com/story.php?aid=208)
 
 ### Evidence-based medicine
+Medicine as a field of human biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of [evidence-based medicine](http://en.wikipedia.org/wiki/Evidence-based_medicine) suggests to use the same approach: base medical decision on statistical data. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval is a tedious task.
 + [EBM - Clinical practice guidelines](https://learn.amia.org/system/scidea/learning_resources/53/original/2B-1_Hoyt-Hersh__EBM__and_clinical_practice_guidelines.pdf)
 
 ### Medical Decision Support System
