@@ -53,7 +53,7 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 
 ## Tutorials, Libraries & External References
 
-* https://github.com/terryweiss/docstrap
+* JSDoc for source code documentation. See #28 
 
 ### JS Clientside
 * http://singlepageappbook.com/index.html
@@ -69,25 +69,10 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 * https://github.com/swannodette/mori
 * http://amplifyjs.com/api/pubsub/
 * https://github.com/eligrey/FileSaver.js
-* trait.js
-  * http://howtonode.org/traitsjs
-  * http://static.googleusercontent.com/media/research.google.com/de//pubs/archive/37485.pdf
-  * http://soft.vub.ac.be/~tvcutsem/traitsjs/tutorial.html
 * in-memory databases
   * http://www.taffydb.com/
   * http://lokijs.org/#/
   * http://entrendipity.github.io/helios.js/
-* knockout.js
-  * https://www.npmjs.org/package/knockout-combinators
-  * https://www.npmjs.org/package/knockout-popup-template
-  * https://www.npmjs.org/package/ko-stream
-  * https://github.com/sunesimonsen/knockout.autocomplete
-  * https://www.npmjs.org/package/knockout-template-helper
-  * https://www.npmjs.org/package/knockout-dragdrop
-  * https://www.npmjs.org/package/knockout-d3-line-graph
-  * https://github.com/rniemeyer/knockout-delegatedEvents/
-  * http://www.knockmeout.net/2011/04/utility-functions-in-knockoutjs.html
-  * http://blog.stevensanderson.com/2013/12/03/knockout-projections-a-plugin-for-efficient-observable-array-transformations/
 
 ### Gulp
 * http://blog.nodejitsu.com/npmawesome-9-gulp-plugins/
