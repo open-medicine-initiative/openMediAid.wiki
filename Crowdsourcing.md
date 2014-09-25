@@ -33,6 +33,8 @@ Crowdsourcing the process of solving difficult problems has successfully been do
 
 ## Crowdsourced health care
 + http://www.curetogether.com
++ http://curecrowd.com/
++ http://www.crowdmed.com
 + http://www.forbes.com/sites/matthewherper/2011/07/14/diagnosis-by-facebook-can-we-crowdsource-medicine/
 + http://social.eyeforpharma.com/epharma/can-we-crowdsource-medicine
 + http://crowdsourcing.typepad.com/cs/2008/08/can-we-crowds-1.html
