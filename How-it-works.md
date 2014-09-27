@@ -1,13 +1,12 @@
 #How it works
 
-As explained [here](https://github.com/bennidi/medium/wiki), Medium works by comparing medical records of patients in order to identify helpful information and make that information accessible to the appropriate recipients.
+As explained [here](https://github.com/bennidi/medium/wiki), Medium works by comparing medical profiles of patients in order to identify helpful information and make that information accessible to the appropriate recipients. This process requires a significantly large pool of available profiles to compare against. The data pool consists of (a) archetype profiles representing typical cases of medical conditions, defined and supervised by clinicians, (b) patient's medical records maintained by their owners and (c) virtual archetype profiles computed by clustering algorithms to represent average cases extracted from groups of similar patients .
 
-The type of information that can be extracted with data analysis are suggestions about (a) potential causes for a medical condition (b) clinical tests to be taken to fill in missing pieces of information (c) treatment options and their empirical effectiveness.
+The type of information that can be identified using profile analysis are suggestions about (a) potential causes for a medical condition (b) clinical tests to be taken to fill in missing pieces of information (c) treatment options and their empirical effectiveness.
 
 In order to extract this information from a given set of medical records the algorithms need an understanding of what two distinct records have in common. In other words, they need knowledge about how to calculate the similarity between the different features of those records. This knowledge exists in the form of distance metrics. Clever definition and continuous improvement of different kinds of distance metrics is a key success factor.
 
-
-
+When a new record enters the system, the data extraction process compares it with different subsets of the entire data pool, trying to find the most specific matches. Each match is qualified with a similarity rating (computed via distance metrics) to indicate how much both records have in common. The best matches are then selected for further analysis.
 
 
 > Suggestions = Speaking in probabilities
