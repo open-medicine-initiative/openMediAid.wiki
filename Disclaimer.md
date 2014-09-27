@@ -1,5 +1,6 @@
 Medium is not a diagnostic tool that can tell you with absolute what your condition is or what treatment will work for you. It is not meant to replace consultation of experts in medicine. Medium rather wants to increase the efficiency of the existing system and save money and resources. It is a source of information that can provide suggestions to support the diagnostic process and inform about all available treatment options in the context of professional health care.
 
 > Suggestions = Speaking in probabilities
+
 It is important to understand that the information provided by Medium are (almost) never a yes-or-no type of information but rather an expression of probabilities. Due to the enormous complexity of human biological processes, actually most of the applicable medical knowledge is statistical in nature.
 Assuming that all life forms ( at least on earth :) are essentially governed by processes of the cells they are made of and that those cells are essentially (complex) systems of proteins manufactured from blueprints (DNA/RNA). The only complete model of understanding the symptoms of a medical condition would be to consider all of the DNA and resulting protein availability in the entire body which is just too much data to collect and process.
