@@ -1,9 +1,18 @@
-# How it works
+#How it works
 
-Medium works as an online platform for patients and doctors alike. People with medical conditions can manage their personal medical record and share it with others in a social network like environment. Besides efficient management of their own medical data, the system will provide its users with many statistics about related patients, medication, clinical tests, therapy etc.
+As explained [here](https://github.com/bennidi/medium/wiki), Medium works by comparing medical records of patients in order to identify helpful information and make that information accessible to the appropriate recipients.
+
+The type of information that can be extracted with data analysis are suggestions about (a) potential causes for a medical condition (b) clinical tests to be taken to fill in missing pieces of information (c) treatment options and their empirical effectiveness.
+
+In order to extract this information from a given set of medical records the algorithms need an understanding of what two distinct records have in common. In other words, they need knowledge about how to calculate the similarity between the different features of those records. This knowledge exists in the form of distance metrics. Clever definition and continuous improvement of different kinds of distance metrics is a key success factor.
 
 
 
+
+
+> Suggestions = Speaking in probabilities
+It is important to understand that the extracted information are (almost) never a yes-or-no type of information but rather an expression of probabilities. Due to the enormous complexity of human biological processes, actually most of the applicable medical knowledge is statistical in nature.
+Assuming that all life forms (on earth :) are essentially governed by processes of the cells they are made of and that those cells are essentially just (complex) systems of proteins manufactured from blueprints (DNA/RNA). The only complete model of understanding the symptoms of a medical condition would be to consider all of the DNA and resulting protein availability in the entire body.
 
 ## The recommender system
 Based on the medical records and the tracking information of the analysis engine a [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations.
