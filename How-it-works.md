@@ -1,17 +1,24 @@
 #How it works
 
-As explained [here](https://github.com/bennidi/medium/wiki), Medium works by comparing medical profiles of patients in order to identify helpful information and make that information accessible to the appropriate recipients. This process requires a significantly large pool of available profiles to compare against. The data pool consists of (a) archetype profiles representing typical cases of medical conditions, defined and supervised by clinicians, (b) patient's medical records maintained by their owners and (c) virtual archetype profiles computed by clustering algorithms to represent average cases extracted from groups of similar patients .
+Medium works by comparing medical profiles of patients in order to identify helpful information and make that information accessible to the appropriate recipients. This process requires a significantly large pool of available profiles to compare against. The data pool consists of *(a) archetype profiles* representing typical cases of medical conditions, defined and supervised by clinicians, *(b) patient's medical records* maintained by their owners and *(c) clustered profiles*  representing average cases extracted from groups of similar patients by machine learning algorithms .
 
-The type of information that can be identified using profile analysis are suggestions about (a) potential causes for a medical condition (b) clinical tests to be taken to fill in missing pieces of information (c) treatment options and their empirical effectiveness.
+The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) clinical tests* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
 
 In order to extract this information from a given set of medical records the algorithms need an understanding of what two distinct records have in common. In other words, they need knowledge about how to calculate the similarity between the different features of those records. This knowledge exists in the form of distance metrics. Clever definition and continuous improvement of different kinds of distance metrics is a key success factor.
 
 When a new record enters the system, the data extraction process compares it with different subsets of the entire data pool, trying to find the most specific matches. Each match is qualified with a similarity rating (computed via distance metrics) to indicate how much both records have in common. The best matches are then selected for further analysis.
 
+Depending on their individual situation patients are interested in (a) the causes of their medical condition or (b) applicable treatments to improve their well-being.
 
-> Suggestions = Speaking in probabilities
-It is important to understand that the extracted information are (almost) never a yes-or-no type of information but rather an expression of probabilities. Due to the enormous complexity of human biological processes, actually most of the applicable medical knowledge is statistical in nature.
-Assuming that all life forms (on earth :) are essentially governed by processes of the cells they are made of and that those cells are essentially just (complex) systems of proteins manufactured from blueprints (DNA/RNA). The only complete model of understanding the symptoms of a medical condition would be to consider all of the DNA and resulting protein availability in the entire body.
+(a) Identifying potential causes of a medical condition
+To find potential diagnoses for a new medical record, only profiles with an established diagnosis are included in the comparison process and resulting set of matches. Depending on the set of matches there are multiple scenarios.
+
+The best possible scenario is to have a 100% match with an archetype profile and all other high ranking matches with individual patient profiles or clustered profiles sharing the same diagnosis as represented by the archetype profile. This is the strongest indication for the causes of a medical condition that one might get.
+Another, more likely scenario, is to have multiple high ranking matches sharing the same diagnosis and contra-indicating matches scoring very low.
+Another likely scenario is to have multiple matches with different diagnosis that rank almost equally. In that situation it might be possible for the system to determine what kind of additional information is needed to get more specific matches. The system might suggest diagnostic tests that could help to narrow down the set of matches (differential diagnostics) or require the patient to enter more data.
+
+
+
 
 ## The recommender system
 Based on the medical records and the tracking information of the analysis engine a [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations.
@@ -35,3 +42,4 @@ People with certain medical conditions are interested in all possible options th
 
 ## Clinicians
 Clinicians are interested in the experiences and expertise of their colleagues as well as statistical information about related groups of patients. They can use Medium to browse medical stories of interesting patients and use virtual patients to make use of the recommender system.
+
