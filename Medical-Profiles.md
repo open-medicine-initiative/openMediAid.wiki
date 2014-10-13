@@ -1,4 +1,10 @@
-A medical profile is what describes the medical story of a single patient. It contains information on symptoms, clinical test results, therapy (see #5 ) etc. Traditionally, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
+A medical profile is what describes the medical story of a single patient. It contains a chronology of
+
+| Type | Description | Examples |
+| ------------- |:-------------:|:-----:|
+|Symptoms|The identifiable signs that indicate a medical condition|high blood pressure, joint swelling, skin rash|
+|Clinical tests|The results of diagnostic procedures|X-Ray, insulin levels |
+|Treatments|Measures taken to treat symptoms or causes of a medical condition|medication intake, physiotherapy, yoga, diet change, nutrition supplements, surgery|
 
 # The data pool
 
