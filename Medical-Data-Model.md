@@ -52,7 +52,7 @@ attributes:[
  { id: 123211, name: pulsating pain },
  { id: 4323, name: intensity, value: low},
  { id: 43234, name: frequency, value: daily}
-}
+]
 ```
 
 Symptom chronologies

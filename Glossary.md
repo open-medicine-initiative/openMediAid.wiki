@@ -21,7 +21,7 @@ A software system that uses different algorithmic approaches to support medical 
 + [OpenClinical:Clinical decision support systems](http://www.openclinical.org/dss.html)
 
 ### Symptom
-A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling ...]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms.
+A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling, high blood pressure, low levels of blood sugar or insulin etc]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms.
 
 ### Syndrome
 A syndrome is a set of symptoms that typically appear together and thus are assumed to have a common cause, which may or may not be known or well understood. Understanding causes and effectors is part of a syndrome's etiology. Describing the usual course of disease is called (etio-)pathology. When the cause of a syndrome is understood, effective therapy can be developed. Identifying the corresponding syndrome from a set of symptoms is the goal of the diagnostic process.

@@ -1,6 +1,6 @@
 Medium - Social Healthshare
 ======
-> Medium is a [crowd-sourced](https://github.com/bennidi/medium/wiki/Crowdsourcing), open and free [Medical Decision Support System](https://github.com/bennidi/medium/wiki/Glossary#medical-decision-support-system) aiming to help patients find appropriate diagnoses and effective treatments more quickly. It uses modern database technologies and machine learning to record, filter and distribute patient experiences and medical advice. [Patients](http://github.com/bennidi/medium/wiki/How-it-works#patients) and [clinicians](http://github.com/bennidi/medium/wiki/How-it-works#clinicians) collaborate to take a further step towards [crowd-sourced health care](https://github.com/bennidi/medium/wiki/Crowdsourcing#crowdsourced-health-care).
+> Medium is a [crowd-sourced](https://github.com/bennidi/medium/wiki/Crowdsourcing), open and free [Medical Decision Support System](https://github.com/bennidi/medium/wiki/Glossary#medical-decision-support-system) aiming to help patients find appropriate diagnoses and effective treatments more quickly. It uses modern database technologies and machine learning to record, filter and distribute patient experiences and medical advice. [Patients](http://github.com/bennidi/medium/wiki/Medical-Profiles#patients) and [clinicians](http://github.com/bennidi/medium/wiki/Medical-Profiles#clinicians) collaborate to take a further step towards [crowd-sourced health care](https://github.com/bennidi/medium/wiki/Crowdsourcing#crowdsourced-health-care).
 
  The public health care system largely relies on a small group of experts, expensive medical infrastructure and profit-orientied companies to provide medical services to a continuously growing number of people. This results in competition among patients for the limited available resources and a decline in quality of individual care. Receiving appropriate medical attention and advice, finding diagnosis or treatment options can easily turn into a time consuming and exhausting process.
 
@@ -10,7 +10,8 @@ The idea for this tool is quite simple: people use a web-based application to an
 
 Users of Medium can run interactive searches on a collection of symptoms to receive suggestions on matching medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic measures. Registered users with similar [medical profiles](https://github.com/bennidi/medium/wiki/Medical-Profiles) are automatically connected to receive updates about the progress made by their [peers](https://github.com/bennidi/medium/wiki/Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network. It is also possible to store search requests as autonomous agents to receive updated results when other users add new information.
 
-Read more about our [mission statement](http://github.com/bennidi/medium/wiki/Mission-Statement), [how it works](http://github.com/bennidi/medium/wiki/How-it-works) and the [motivation and philosophy](http://github.com/bennidi/medium/Motivation-and-Philosophy) behind the project.
+Read more about our [how it works](http://github.com/bennidi/medium/wiki/How-it-works).
+You may also be interested in our [mission statement](http://github.com/bennidi/medium/wiki/Mission-Statement) and the [motivation and philosophy](http://github.com/bennidi/medium/Motivation-and-Philosophy) behind the project.
 
 
 

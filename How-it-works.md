@@ -1,9 +1,9 @@
-Medium offers patients the opportunity to manage their own medical profile to keep track of their symptoms and all relevant medical data. It then analyses those profiles in order to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
+Medium offers patients the opportunity to manage their own medical profile in order to keep track of their symptoms, treatments and other relevant medical data. It then analyses those profiles to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
 
 This process requires clear [models of medical knowledge](Medical-Data-Models) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
-* _(a) archetype profiles_ representing typical cases of medical conditions defined and supervised by <a name="clinicians"></a>clinicians
-* _(b) patient's medical records_ maintained by their <a name="patients"></a>owners and 
-* _(c) clustered profiles_  representing average cases extracted from groups of similar patients by machine learning algorithms .
+* (a) [archetype profiles](Medical-Profiles#archetype-profiles) representing typical cases of medical conditions defined and supervised by clinicians
+* (b) [patient's medical records](Medical-Profiles#patient-profiles) maintained by their owners and 
+* (c) [clustered profiles](Medical-Profiles#clustered-profiles) representing average cases extracted from groups of similar patients by machine learning algorithms .
 
 The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) medical examinations* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
 
