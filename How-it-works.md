@@ -1,6 +1,6 @@
 Medium offers patients the opportunity to manage their own medical profile in order to keep track of their symptoms, treatments and other relevant medical data. It then analyses those profiles to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
 
-This process requires clear [models of medical knowledge](Medical-Data-Models) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
+This process requires clear [models of medical knowledge](Medical-Data-Model) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
 * (a) [archetype profiles](Medical-Profiles#archetype-profiles) representing typical cases of medical conditions defined and supervised by clinicians
 * (b) [patient's medical records](Medical-Profiles#patient-profiles) maintained by their owners and 
 * (c) [clustered profiles](Medical-Profiles#clustered-profiles) representing average cases extracted from groups of similar patients by machine learning algorithms .
