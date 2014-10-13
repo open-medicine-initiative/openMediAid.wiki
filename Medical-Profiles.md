@@ -7,7 +7,9 @@ Medium offers patients the opportunity to become themselves the managers of thei
 + the basis for the recommender system
 
 ## Medical Buddies
-[TODO: WIP]
+Medium identifies people with similar medical conditions and establishes tracking relationships between them. This leads to the formation of groups of similar patients, called *medical buddies*<a name="medical-buddies"></a>: people who are very likely to learn and benefit from each others progress.
+ 
+ A [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations. 
 
 ## Real users medical profiles
 

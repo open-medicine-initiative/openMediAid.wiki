@@ -1,11 +1,10 @@
 > Speed up diagnostic processes and the identification of appropriate treatments
 
-Many cases of even common medical conditions take unreasonable amounts of time to be correctly diagnosed, mostly due to the various structural deficits of the public health care system. Patients often do not receive all relevant information about their condition and available treatments, thus leading to unnecessary delays when finding appropriate treatment.
+Many cases of even common medical conditions take unreasonable amounts of time to be correctly diagnosed. Patients often do not receive all relevant information about their condition and available treatments, thus leading to unnecessary delays when finding appropriate treatment.
 
 When somebody is facing a medical problem it is very likely that they are initially unaware of the solutions that other people with similar conditions have already found. This in turn explains the existence of different forms of communities in which patients talk about their experiences and share insights on their health issues. Many people have made significant progress simply by following the advice and ideas of others who have already walked a bit of the path. This success of word-of-mouth recommendations shows that even individual experiences can help guide others. Moreover, each reported medical story contributes to the empirical evidence which allows medical decisions to be taken more accurately.
 
 To maximize the benefit from this information exchange we obviously need to systematize the collection, classification and sharing of the individual cases. This is why Medium offers a collaborative platform to collect medical records in well formulated data models, generating useful statistical information and supplementing it with expert medical knowledge. An [automated system](Recommender-System) analyses and compares individual medical histories, identifies potentially useful information and pro-actively distributes that information to the appropriate users.
-
 
 > Save the public health care system money and other resource
 
