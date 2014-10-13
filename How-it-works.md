@@ -1,11 +1,11 @@
-Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. It then analyses those profiles in order to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
+Medium offers patients the opportunity to manage their own medical profile to keep track of their symptoms and all relevant medical data. It then analyses those profiles in order to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
 
-This process requires good [models of medical knowledge](Medical-Data-Models) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
+This process requires clear [models of medical knowledge](Medical-Data-Models) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
 * _(a) archetype profiles_ representing typical cases of medical conditions defined and supervised by <a name="clinicians"></a>clinicians
 * _(b) patient's medical records_ maintained by their <a name="patients"></a>owners and 
 * _(c) clustered profiles_  representing average cases extracted from groups of similar patients by machine learning algorithms .
 
-The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) clinical tests* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
+The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) medical examinations* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
 
 In order to extract this information from a given set of medical records the algorithms need an understanding of what two distinct records have in common. In other words, they need knowledge about how to calculate the similarity between the different features of those records. This knowledge exists in the form of distance metrics. Clever definition and continuous improvement of different kinds of distance metrics is a key success factor.
 
