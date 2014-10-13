@@ -1,6 +1,9 @@
-Medium analyses medical profiles of patients in order to extract helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
+Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. It then analyses those profiles in order to extract statistics and helpful information and make that information available to the public as well as automatically distribute it to appropriate recipients.
 
-This process requires a significantly large pool of available profiles to compare against. The data pool consists of *(a) archetype profiles* representing typical cases of medical conditions defined and supervised by <a name="clinicians"></a>clinicians, *(b) patient's medical records* maintained by their <a name="patients"></a>owners and *(c) clustered profiles*  representing average cases extracted from groups of similar patients by machine learning algorithms .
+This process requires good [models of medical knowledge](Medical-Data-Models) and a significantly large pool of available [medical profiles](Medical-Profiles). These are collaboratively created and maintained by patients as well as clinicians. The pool of medical profiles consists of 
+* _(a) archetype profiles_ representing typical cases of medical conditions defined and supervised by <a name="clinicians"></a>clinicians
+* _(b) patient's medical records_ maintained by their <a name="patients"></a>owners and 
+* _(c) clustered profiles_  representing average cases extracted from groups of similar patients by machine learning algorithms .
 
 The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) clinical tests* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
 
@@ -23,3 +26,6 @@ Another scenario is to have multiple matches with different diagnosis that rank 
 (b) Finding treatments to improve well-being
 
 With or without diagnosis, there are always measures available to improve a patient's well being - changes in diet, exercise and physiotherapy, pharmaceuticals or herbal medicine or even surgery. All of those are meant to alleviate or cure a persons symptoms. The choice between available treatments should be made according to evidence on their efficacy and risks. Overall treatments efficiency is measured as the average efficiency of all patients who have tried and rated the treatment. More specific treatment efficacy can be calculated for individual subgroups that have more in common with a particular case than the average of all patients. 
+
+# Interactivity
+[WIP]

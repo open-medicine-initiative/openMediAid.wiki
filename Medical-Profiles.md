@@ -1,9 +1,15 @@
 A medical profile is what describes the medical story of a single patient. It contains information on symptoms, clinical test results, therapy (see #5 ) etc. Traditionally, the medical record is managed by doctors and corresponding medical institutions. Hence, the data is not easily accessible and many times not available for structured/algorithmic analysis.
 
-Medium offers patients the opportunity to become themselves the managers of their medical profile to keep track of their symptoms and all relevant medical data. An intuitive wizard will provide guidance for the data collection process (see #4 ). 
-
 # The data pool
-+ contains medical profiles of real users as well as virtual profiles designed by medical experts
+## archetype profiles
+representing typical cases of medical conditions defined and supervised by <a name="clinicians"></a>clinicians
++ primary use case: blue print, identifying common cases of a specific disease. no information on treatment, medication etc. Only meant for diagnostic proposals
++ transparent use: marked and treated as such -> can be seen by anyone, will be highlighted in searches
++ collaboration: everybody can annotate and discuss
+## patient's medical records
+maintained by their <a name="patients"></a>owners and 
+## clustered profiles
+representing average cases extracted from groups of similar patients by machine learning algorithms 
 + the basis for the recommender system
 
 ## Medical Buddies
@@ -11,12 +17,6 @@ Medium identifies people with similar medical conditions and establishes trackin
  
  A [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations. 
 
-## Real users medical profiles
-
-## Virtual medical profiles
-+ primary use case: blue print, identifying common cases of a specific disease. no information on treatment, medication etc. Only meant for diagnostic proposals
-+ transparent use: marked and treated as such -> can be seen by anyone, will be highlighted in searches
-+ collaboration: everybody can annotate and discuss
 
 # Data quality
 Data quality will be a primary issue in running an open medical information platform where everybody can enter data and as such has an influence on the functions working with that data. To protect against fraud or data corruption it should be ensured that
