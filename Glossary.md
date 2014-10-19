@@ -3,7 +3,7 @@
 + [How a diagnosis works](http://www.dentalcomfortzone.com/story.php?aid=208)
 
 ### Evidence-based medicine
-Medicine as a field of human biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of [evidence-based medicine](http://en.wikipedia.org/wiki/Evidence-based_medicine) suggests to use the same approach: base medical decision on statistical data. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval is a tedious task.
+Medicine as a field of human biology is based on empirical evidence. In its theoretical foundation, that is clinical / pharmacological research, this is self-evident. In the field of applied medicine (the medical services that people consume), the principle of [evidence-based medicine](http://en.wikipedia.org/wiki/Evidence-based_medicine) suggests to use the same approach: base medical decision on empirical evidence. Unfortunately, much of the potentially useful data is not collected in structured models, such that algorithmic analysis is often very hard and information retrieval is a tedious task.
 + [EBM - Clinical practice guidelines](https://learn.amia.org/system/scidea/learning_resources/53/original/2B-1_Hoyt-Hersh__EBM__and_clinical_practice_guidelines.pdf)
 
 ### Medical Decision Support System
@@ -24,8 +24,8 @@ A personal health record is much like any electronic health record but is manage
 
 
 ### Symptom
-A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling, high blood pressure, low levels of blood sugar or insulin etc]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms.
+A symptom is an identifiable sign of a certain medical condition (headache, joint-pain, nausea, skin irritation, itching, swelling, high blood pressure, low levels of blood sugar or insulin etc). Symptoms are described using a variable set of dimensions depending on the type of symptom (Location in body, Quantity/Intensity/Extension, Frequency, Duration). A specific symptom will have a number of synonyms.
 
 ### Syndrome
-A syndrome is a set of symptoms that typically appear together and thus are assumed to have a common cause, which may or may not be known or well understood. Understanding causes and effectors is part of a syndrome's etiology. Describing the usual course of disease is called (etio-)pathology. When the cause of a syndrome is understood, effective therapy can be developed. Identifying the corresponding syndrome from a set of symptoms is the goal of the diagnostic process.
+A syndrome is a set of symptoms that typically appear together and thus are assumed to have a common cause, which may or may not be known or well understood. Understanding causes and effectors is part of a syndrome's etiology. Describing the usual course of disease is called (etio-)pathology. When the cause of a syndrome is understood, effective therapy can be developed. Identifying the causing syndrome for a set of symptoms is the goal of the diagnostic process.
 
