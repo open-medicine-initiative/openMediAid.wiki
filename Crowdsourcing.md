@@ -31,6 +31,7 @@ Crowdsourcing the process of solving difficult problems has successfully been do
 + http://fold.it/portal/
 + http://www.osdd.net/
 
+<a name="ehealth-success-stories"></a>
 ## Crowdsourced health care
 + http://www.curetogether.com
 + http://curecrowd.com/

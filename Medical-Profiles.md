@@ -1,4 +1,4 @@
-A medical profile is what describes the medical story of a single patient in terms of a chronology of medical events.
+A medical profile is what describes a persons medical history in terms of a chronology of medical events.
 
 | Type | Description | Examples |
 | ------------- |:-------------:|:-----:|

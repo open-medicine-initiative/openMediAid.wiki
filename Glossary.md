@@ -1,5 +1,3 @@
-
-
 ### Diagnosis
 + [Medical diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis)
 + [How a diagnosis works](http://www.dentalcomfortzone.com/story.php?aid=208)
@@ -19,6 +17,11 @@ A software system that uses different algorithmic approaches to support medical 
 + [Recommendations for the Ethical Development and Use of Medical Decision-Support Systems ](http://www.medscape.com/viewarticle/408143)
 + [Clinical Decision Support Systems for the Practice of Evidence-based Medicine](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC130063/)
 + [OpenClinical:Clinical decision support systems](http://www.openclinical.org/dss.html)
+
+<a name="phr"></a>
+### Personal Health Record
+A personal health record is much like any electronic health record but is managed by its owner, ie. the patient her/himself. The advantage is that all relevant medical information are available to construct a clear image of the persons health situation. There is a very concise article about [maintaining your personal medical record](http://www.healthit.gov/patients-families/maintain-your-medical-record). Another source is the Wikipedia article on [Personal Health Record](http://en.wikipedia.org/wiki/Personal_health_record).
+
 
 ### Symptom
 A symptom is an identifiable sign of a certain medical condition [headache, joint-pain, nausea, skin irritation, itching, swelling, high blood pressure, low levels of blood sugar or insulin etc]. Symptoms are described using a variable set of dimensions depending on the type of symptom [Location in body, Quantity/Intensity/Extension, Frequency, Duration. Dimensions can be optional or mandatory. A specific symptom will have a number of synonyms.
