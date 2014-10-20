@@ -1,11 +1,11 @@
 The two major features of Medium are the *promotion of progress made by individual patients* to the network of similar patients and the *generation of suggestions* about possible causes and treatment of symptoms. To accomplish these two tasks Medium draws upon two distinct sources of information. 
 
-(1) Explicit [models of medical knowledge](Medical-Data-Model) provide facts about human physiology, medical conditions and their etyology,symptoms and signs of diseases, diagnostic examinations etc. They are a representation of the medical knowledge that is taught to students of medicine when they are on the way to become a doctor. These models are created, supervised and evolved by teams of medical experts.
+(1) Explicit [models of medical knowledge](Medical-Data-Model) provide facts about human physiology, medical conditions and their [etiology](http://en.wikipedia.org/wiki/Etiology_%28medicine%29), symptoms and signs of diseases, diagnostic examinations etc. They are a representation of the standard medical knowledge taught to students of medicine when they are on the way to become a doctor. These models are created, supervised and evolved by teams of medical experts.
 
 (2) Another form of medical knowledge is represented by [medical profiles](Medical-Profiles), the individual cases of a disease as examples of how a medical condition emerges and develops. The entire set of profiles constitutes a rich pool of medical knowledge that can be analyzed algorithmically to find groups and subgroups of related profiles. There are different types of profiles collaboratively created and maintained by patients as well as medical experts:
-* [archetype profiles](Medical-Profiles#archetype-profiles) represent typical cases of medical conditions and are defined and supervised by medical experts
+* [archetype profiles](Medical-Profiles#archetype-profiles) represent typical cases of medical conditions (as found in the books) and are defined and supervised by medical experts
 * [patient's medical records](Medical-Profiles#patient-profiles) represent the individual cases of real people and are maintained by their owners 
-* [clustered profiles](Medical-Profiles#clustered-profiles) representing average cases extracted from groups of similar patients by machine learning algorithms .
+* [clustered profiles](Medical-Profiles#clustered-profiles) represent average cases extracted from groups of similar patients by machine learning algorithms
 
 
 The type of information that can be identified using profile analysis are suggestions about *(a) potential causes* for a medical condition *(b) medical examinations* to be taken to fill in missing pieces of information *(c) treatment options* and their empirical effectiveness.
