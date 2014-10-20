@@ -1,4 +1,4 @@
-The creation, maintenance and future development of Medium is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. Medium is not a project of a single person, not even a few hundred. As the target audience includes potentially every citizen, Medium's success will be based on the participation of a large and diverse group of people.
+The creation, maintenance and future development of Medium is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. Medium is not a project of a single person, not even a few hundred. As the target audience includes millions of people, Medium's success will be based on the participation of a large and diverse group of volunteers.
 
 
 ## But what is crowdsourcing?
@@ -26,7 +26,7 @@ The crowd is diverse and contains experts of many areas with different cultural 
 In the public discourse on crowdsourcing exists a predominant view that it is the new challenge for companies to make use of the crowd to increase their competitiveness. Many articles produce excited reports of success stories about crowdsourced product innovation. It is written between the lines that crowdsourcing is a successful way for companies to good solutions for low prizes and at low risks. Even the Wikipedia article about crowdsourcing neglects to mention itself as a first class example of a crowdsourced service. Instead, the focus should shift and crowdsourcing should be understood and advocated as THE primary model for people to develop and run public services and infrastructure and create social innovation as a common good. The solutions of crowdsourced processes should be given back to the people. Even better, the people themselves should set crowdsourcing processes in motion in order to solve the problems of the masses.
 
 ## Crowdsourcing success
-Crowdsourcing the process of solving difficult problems has successfully been done many times. One of the most known success stories is the online encyclopdia "Wikipedia".
+Crowdsourcing the process of solving difficult problems has successfully been done many times. One of the most known success stories is the online encyclopedia "Wikipedia". Other examples
 + http://helpfromhome.org/
 + http://fold.it/portal/
 + http://www.osdd.net/

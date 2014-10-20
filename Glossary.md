@@ -1,3 +1,4 @@
+<a name="diagnosis"></a>
 ### Diagnosis
 + [Medical diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis)
 + [How a diagnosis works](http://www.dentalcomfortzone.com/story.php?aid=208)

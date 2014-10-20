@@ -1,7 +1,8 @@
+The use of IT in medical services is common practice for decades but with the emergence of internet technologies and the continuous advances in computer hard- and software systems, many new ways of application to medicine arise.
+
 <a name="landscape"></a>
 ## eHealth landscape
-The use of IT in medical services is common practice for decades but with the emergence of internet technologies and the continuous advances in computer hard- and software systems, many new ways of application to medicine arise.
-The ability to cheaply store and process huge amounts of data makes it possible to create medical services without the need of millions of financing. A great variety of service providers exist, some of which are listed below.
+The ability to cheaply store and process huge amounts of data makes it possible to create medical services without the need of millions of financing. A great variety of projects exist, some of which are listed below.
 
 
 | name | concept and functions | costs | third-party interests |
@@ -10,11 +11,7 @@ The ability to cheaply store and process huge amounts of data makes it possible 
 |[Cure Together](http://curetogether.com)|Crowd-based statistical information on symptoms, conditions and treatments. More info [here](../isssues/23)|free|social business|
 |[CrowdMed](http://crowdmed.com)|Crowd-sourced approach to diagnosing difficult medical cases. More info [here](../isssues/18)|prices on individual cases|???|
 |[CureCrowd](http://curecrowd.com)|Crowd-sourced and survey based search engine for medical conditions. More info [here](../isssues/19)|free|???|
-|[Name](link)|description. More info [here](../isssues/11)|...|...|
-
-
-
-
+|[Name](link)|To be continued.... More info [here](../isssues/11)|...|...|
 
 
 ## Interesting Links
