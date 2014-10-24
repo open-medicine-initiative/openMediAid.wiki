@@ -1,2 +1,6 @@
-[Get involved](Contribute)
-[Developer documentation](http://mediumorg.github.io/medium/)
+
+***
+* [Get involved](Contribute)
+* [Developer documentation](http://mediumorg.github.io/medium/)
+
+***
