@@ -1,5 +1,3 @@
-Medium - Social Healthshare
-======
 > Medium is a [crowd-sourced](Crowdsourcing), open medicine platform aiming to help patients find appropriate diagnoses and effective treatments more quickly. Based on the comparison of medical records it identifies progress made by individuals and distributes their discoveries to users with similar profiles. 
 
 > Statistical information extracted from large sets of profiles is combined with established medical knowledge in order to generate suggestions about causes for symptoms and possible treatments ( ==> [Medical Decision Support System](Glossary#medical-decision-support-system)).  
@@ -10,10 +8,10 @@ Medium - Social Healthshare
  Furthermore, the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. This is why there is a clear need for a tool that systematizes this knowledge and people's recommendations in order to make it accessible to the interested audience.  
 
 
-### A solution based on social network and data mining
+### A solution based on open data and crowd-collaboration
 Medium addresses this need with an online platform that combines [crowd-knowledge](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd), [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering), machine learning and models established medical knowledge. An important assumption is that the answer to a given medical problem has already been found. Hence, finding the answer translates to finding the people who have already found it.
  
- To make this possible, patients manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. This collection of medical data is guided by rich models of medical expert knowledge. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
+ To make this possible, patients manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patients collection of medical data is guided by rich models of medical knowledge created and evolved by medical experts. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
  
  Users of Medium can run interactive searches on a collection of symptoms to receive suggestions on matching medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic measures. 
  
