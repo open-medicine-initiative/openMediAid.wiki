@@ -6,7 +6,7 @@
 * [How Medium is different](FAQ#how-we-make-a-difference)
 * [FAQ](FAQ)
 
-* [Get involved](Contribute)
+* [Get involved](Home#contribute)
 * [Code](https://github.com/mediumorg/medium)
 * [Developer documentation](http://mediumorg.github.io/medium/)
 

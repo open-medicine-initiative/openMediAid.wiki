@@ -11,7 +11,7 @@
 ### A solution based on open data and crowd-collaboration
 Medium addresses this need with an online platform that combines [crowd-knowledge](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd), [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering), machine learning and models established medical knowledge. An important assumption is that the answer to a given medical problem has already been found. Hence, finding the answer translates to finding the people who have already found it.
  
- To make this possible, patients manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patients collection of medical data is guided by rich models of medical knowledge created and evolved by medical experts. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
+ To make this possible, patients manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patients collection of medical data is guided by rich models of medical knowledge created and evolved by physicians. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
  
  Users of Medium can run interactive searches on a collection of symptoms to receive suggestions on matching medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic measures. 
  
@@ -27,40 +27,45 @@ Go on to read more about
 + [How Medium is different](FAQ#how-we-make-a-difference)
 
 
-# Project plan
-The endeavours of transforming Medium into reality have already begun. The first step was the creation of an online space where people can contribute further developing the idea, build data models, write code and finally release the first prototype. This is what this github repository will be used for.
+# Project planning
+There is no established and detailed project plan which can be followed to successfully develop the project. There are of course many ideas floating around and a foreseeable set of steps to be taken, see [work in progress](#wip)
 
-The [issue](https://github.com/mediumorg/medium/issues) list is used as the primary collaboration tool to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups (see [mastering issues](https://guides.github.com/features/issues/index.html) for a detailed guide). Label indexation also allows for a good searchability. This is a list of the most important labels:
- + *[task](https://github.com/mediumorg/medium/labels/task)*: Tasks describe work that needs to be done
- + *[use case](https://github.com/mediumorg/medium/labels/use case)*: The development part of the medium platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the medium platform.
- + *[peer](https://github.com/mediumorg/medium/labels/peer)*: We want to learn from what and how others are doing
- + *[data](https://github.com/mediumorg/medium/labels/data)*: Available medical data will help in the initial development phase
- + *[non-profit](https://github.com/mediumorg/medium/labels/non-profit)*: Mark a peer, medical service or other resource as non-profit
- + *[commercial](https://github.com/mediumorg/medium/labels/commercial)*: Mark a peer, medical service or other resource as commercial
- + *[medical service](https://github.com/mediumorg/medium/labels/medical service)*: A medical service that users may consume directly
- + *[discourse](https://github.com/mediumorg/medium/labels/discourse)*: To follow the public discourse on topics related to medicine
- + *[study](https://github.com/mediumorg/medium/labels/study)*: If the issue references a study
+Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even her/his own project with it. Besides very efficient code management, github offers some simple yet powerful tools for team collaboration. And everything is accessible and open source right from the beginning. 
 
+[Issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups (see [mastering issues](https://guides.github.com/features/issues/index.html) for a detailed guide). Label indexation also allows for a good searchability.
 
+| Label | Description |
+| :---: | ----------- |
+| [task](https://github.com/mediumorg/medium/labels/task) | Tasks describe work that needs to be done |
+| [use case](https://github.com/mediumorg/medium/labels/use-case) | The development part of the medium platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the medium platform. |
+| [peer](https://github.com/mediumorg/medium/labels/peer) | We want to learn from what and how others are doing |
+| [data](https://github.com/mediumorg/medium/labels/data) | Available medical data will help in the initial development phase |
+| [non-profit](https://github.com/mediumorg/medium/labels/non-profit) | Mark a peer, medical service or other resource as non-profit |
+| [commercial](https://github.com/mediumorg/medium/labels/commercial) | Mark a peer, medical service or other resource as commercial |
+| [medical service](https://github.com/mediumorg/medium/labels/medical-service) | A medical service that users may consume directly |
+| [discourse](https://github.com/mediumorg/medium/labels/discourse) | To follow the public discourse on topics related to medicine |
+| [study](https://github.com/mediumorg/medium/labels/study) | If the issue references a study |
+
+<a name="wip"></a>
 ## Work in progress
-There is no established and detailed project plan which can be followed to successfully develop the project. There are of course many ideas floating around and a foreseeable set of steps to be taken.
 
-* Build a first prototype to browse and manage medical data collaboratively: This is one of the major prerequisites for collaboration with medical experts. There must be an online system that allows to store medical expert knowledge and apply the knowledge to invented patient data for testing. The tasks for this prototype are defined in [this milestone](https://github.com/mediumorg/medium/milestones/1.0.0). 
+* Build a first prototype to browse and manage medical data collaboratively: This is one of the major prerequisites for collaboration with physicians. There must be an online system that allows to store medical expert knowledge and apply the knowledge to invented patient data for testing. The development if this prototype is coordinatet in [this milestone](https://github.com/mediumorg/medium/milestones/1.0.0). 
 * Build a network and spread the idea: Finding supporters and engaging with the community of users is an ongoing process of the entire project. Especially in the initial phase it will be important to get feedback and connect with people who want to push the project
 * Start a crowd-funding campaign to make Medium a full-time project: To build a sophisticated system like Medium a stable core team is required. This team must be financed as people can not live from love and laughter. Hosting and other things will also consume money.
 
+<a name="contribute"></a>
 # Contribute
 Medium can make use of virtually all support that somebody wants to give. From simple feedback in the projects issue list, code contributions, design suggestion, free licenses for interesting tools, hosting, to financial support. If you want to get involved just raise the topic in the [issue](https://github.com/mediumorg/medium/issues) list. Here is a more specific list of possible contributions or necessary collaborations:
 
 + Javascript developers who want to code a full stack, data driven Javascript application
-+ Experts in the field of medicine
++ Experts in the field of medicine who want to contribute to the development of medical data models
   + Doctors or students of (alternative-) medicine
   + Nurses, physiotherapists etc.
-+ Co-Working space in Berlin
++ Funding for Co-Working space in Berlin. The project's physical home is at the [Thinkfarm](http://thinkfarm.de/)
 + Support for crowd-funding campaign
 + Communications
   + Somebody who wants to manage the social media channels (facebook page, twitter)
-  + Blogger: Write about the public debate, the progress of the project
+  + Blogger: Write about open medicine, the progress of the project
 + Design work
 + Legal advice for founding of non-profit organization and running online medical services
 + Specialists for data privacy and security

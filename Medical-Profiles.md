@@ -12,7 +12,7 @@ A medical profile is what describes a persons medical history in terms of a chro
 ## Archetype profiles
 A medical condition can be characterized by the symptoms it causes and the way these symptoms develop over time. This is also referred to as the pathogenesis of the medical condition.
 The purpose of archetype profiles is to capture the common variations of pathogenesis  - a blue print, identifying common cases of a specific diseases. They are used to generate suggestions about possible diagnosis.
-Archetype profiles are defined and supervised by  medical experts.
+Archetype profiles are defined and supervised by  physicians.
 
 <a name="patients"></a><a name="patient-profiles"></a>
 ## Patient's medical profiles

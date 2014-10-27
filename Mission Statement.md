@@ -8,7 +8,7 @@ To maximise the benefit from this information exchange there is a need to system
 
 > Save the public health care system money
 
-Modern health care services are expensive and both consumers and providers of services have limited financial means. The public health care system is unable to provide a comprehensive set of potentially helpful treatments to everybody. The small amount of time that medical experts are able to spend on an single patient also limits the quality of health care. 
+Modern health care services are expensive and both consumers and providers of services have limited financial means. The public health care system is unable to provide a comprehensive set of potentially helpful treatments to everybody. The small amount of time that physicians are able to spend on an single patient also limits the quality of health care. 
 
 One way to improve resource utilisation within that system is to empower the patient as an active agent in their recovery. Something as simple as a better informed patient will avoid unnecessary consultations, medical examinations as well as complications resulting from inappropriate treatments.
 
