@@ -30,7 +30,7 @@ Go on to read more about
 # Project plan
 The endeavours of transforming Medium into reality have already begun. The first step was the creation of an online space where people can contribute further developing the idea, build data models, write code and finally release the first prototype. This is what this github repository will be used for.
 
-The [issue](https://github.com/mediumorg/medium/issues) list is used as the primary collaboration tool to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and milestones are used to organize issues into meaningful groups. Label indexation also allows for a good searchability. This is a list of the most important labels:
+The [issue](https://github.com/mediumorg/medium/issues) list is used as the primary collaboration tool to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups (see [mastering issues](https://guides.github.com/features/issues/index.html) for a detailed guide). Label indexation also allows for a good searchability. This is a list of the most important labels:
  + *[task](https://github.com/mediumorg/medium/labels/task)*: Tasks describe work that needs to be done
  + *[use case](https://github.com/mediumorg/medium/labels/use case)*: The development part of the medium platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the medium platform.
  + *[peer](https://github.com/mediumorg/medium/labels/peer)*: We want to learn from what and how others are doing
@@ -40,6 +40,7 @@ The [issue](https://github.com/mediumorg/medium/issues) list is used as the prim
  + *[medical service](https://github.com/mediumorg/medium/labels/medical service)*: A medical service that users may consume directly
  + *[discourse](https://github.com/mediumorg/medium/labels/discourse)*: To follow the public discourse on topics related to medicine
  + *[study](https://github.com/mediumorg/medium/labels/study)*: If the issue references a study
+
 
 ## Work in progress
 There is no established and detailed project plan which can be followed to successfully develop the project. There are of course many ideas floating around and a foreseeable set of steps to be taken.
