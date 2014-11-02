@@ -19,10 +19,10 @@
 ### A solution based on open data and crowd-collaboration
 > ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them (Surowiecki, J. (2004) The Wisdom of Crowds)
 
-The idea of Medium is to create a sustainable, non-profit, medical decision support system based on the concepts of ...
+The idea of Medium is to create a crowd-sourced, non-profit, medical decision support system based on the concepts of ...
 
  **openness and collaboration**<br />
- Medical knowledge building and decision making are complex processes requiring analysis and interpretation of large amounts of data. This is why we need lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
+ Medical knowledge building and decision making are complex processes requiring analysis and interpretation of large amounts of data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
  
  **non-profit organization**<br />
  Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a cultural of sharing and caring instead of financial revenues, customer success and shareholder value

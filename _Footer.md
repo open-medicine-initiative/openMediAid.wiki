@@ -6,4 +6,4 @@
 
 ***
 
-| [About us](About-us) | [Glossary](Glossary) |
+| [About us](About-us) | [Glossary](Glossary) | [FAQ](FAQ)

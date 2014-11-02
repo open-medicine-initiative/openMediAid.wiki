@@ -1,4 +1,6 @@
-### Distance metrics
+Please refer to the Wikipedia article about [machine learning](http://en.wikipedia.org/wiki/Machine_learning)
+
+
 ### Supervised learning
 ### Clustering
 ### Principal Component Analysis
