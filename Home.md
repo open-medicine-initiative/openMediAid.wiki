@@ -7,7 +7,7 @@
 ### Some deficits of public health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This creates increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
  
- In the field of health care, profit-oriented markets are not suitable for the creation of simple and cost efficient medical solutions aiming to maximize patients benefit. There is an inherent conflict in the for-profit design because creating healthy patients means losing customers - doing a good job for patients means unhappy share holders. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
+ In the field of health care, profit-oriented markets are not suitable for the creation of simple and cost efficient solutions aiming to maximize patients benefit. There is an inherent conflict in the for-profit design because creating healthy patients means losing customers - doing a good job for patients means unhappy share holders. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
  
  For patients this means that receiving appropriate medical attention and advice, finding diagnosis or treatment options can turn into a time consuming, costly and exhausting process. 
  
@@ -25,10 +25,10 @@ The idea of Medium is to create a crowd-sourced, non-profit, medical decision su
  Medical knowledge building and decision making are complex processes requiring analysis and interpretation of large amounts of data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
  
  **non-profit organization**<br />
- Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a cultural of sharing and caring instead of financial revenues, customer success and shareholder value
+ Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of financial revenues, customer success and shareholder value
  
  **big-data and cloud technology**<br />
- Apply the recent technological advances of data processing to the field of open medicine
+ Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing and create an open ecosystem for the evolution of algorithms.
  
  **continuous feedback**<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
