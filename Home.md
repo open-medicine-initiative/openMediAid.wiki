@@ -19,18 +19,18 @@
 ### A solution based on open data and crowd-collaboration
 > bring together the right people with the right motivation and provide them with the necessary technology
 
-The idea of Medium is to create a sustainable, non-profit, medical decision support system based on the concepts of *(1) openness and collaboration, (2) non-profit organization, (3) big-data and cloud technology, (4) continuous feedback *
+The idea of Medium is to create a sustainable, non-profit, medical decision support system based on the concepts of *(o) openness and collaboration*, *(o) non-profit organization*, *(o) big-data and cloud technology*, *(o) continuous feedback*
 
- (1) openness and collaboration<br />
+ (o) openness and collaboration<br />
  Medical knowledge building and decision making are complex processes requiring analysis and interpretation of large amounts of data. This is why we need lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
  
- (2) non-profit organization<br />
+ (o) non-profit organization<br />
  Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a cultural of sharing and caring instead of financial revenues, customer success and shareholder value
  
- (3) [big-data](http://en.wikipedia.org/wiki/Big_data) and cloud technology
+ (o) [big-data](http://en.wikipedia.org/wiki/Big_data) and cloud technology<br />
  Apply the recent technological advances of data processing to the field of open medicine
  
- (4) continuous feedback<br />
+ (o) continuous feedback<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data 
  
 Medium allows patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patient's collection of medical data is guided by rich models of medical knowledge created and evolved mainly by physicians. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
