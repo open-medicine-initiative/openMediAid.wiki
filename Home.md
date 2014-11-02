@@ -1,19 +1,41 @@
-> Medium is a [crowd-sourced](Crowdsourcing), open medicine platform aiming to help patients find appropriate diagnoses and effective treatments more quickly. Based on the comparison of medical records it identifies progress made by individuals and distributes their discoveries to users with similar profiles. 
+> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to help patients find appropriate diagnoses and effective treatments more quickly. Based on the comparison of [personal health records](Glossary#phr) it identifies progress made by individuals and distributes their discoveries to users with similar profiles. 
 
-> Statistical information extracted from large sets of profiles is combined with established medical knowledge in order to generate suggestions about causes for symptoms and possible treatments ( ==> [Medical Decision Support System](Glossary#medical-decision-support-system)).  
+> Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge in order to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
+  
+> Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System](Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Recommender system](Recommender-System) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation)   
 
-### Some problems of public health care
- The public health care system relies mainly on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This results in competition among patients for the limited available resources and a decline in quality of individual care. Receiving appropriate medical attention and advice, finding diagnosis or treatment options can easily turn into a time consuming and exhausting process.
+### Some deficits of public health care
+ The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This creates increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
  
- Furthermore, the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. This is why there is a clear need for a tool that systematizes this knowledge and people's recommendations in order to make it accessible to the interested audience.  
+ In the field of health care, profit-oriented markets are not suitable for the creation of simple and cost efficient medical solutions aiming to maximize patients benefit. There is an inherent conflict in the for-profit design because creating healthy patients means losing customers - doing a good job for patients means unhappy share holders. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
+ 
+ For patients this means that receiving appropriate medical attention and advice, finding diagnosis or treatment options can turn into a time consuming, costly and exhausting process. 
+ 
+ Another major problem is that the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as as such medical decisions should be based on evidence generated from patient data. 
+ 
+ If only all this knowledge and data were freely available...  
 
 
 ### A solution based on open data and crowd-collaboration
-Medium addresses this need with an online platform that combines [crowd-knowledge](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd), [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering), machine learning and models established medical knowledge. An important assumption is that the answer to a given medical problem has already been found. Hence, finding the answer translates to finding the people who have already found it.
+> bring together the right people with the right motivation and provide them with the necessary technology
+
+The idea of Medium is to create a sustainable, non-profit, medical decision support system based on the concepts of *(1) openness and collaboration, (2) non-profit organization, (3) big-data and cloud technology, (4) continuous feedback *
+
+ (1) openness and collaboration<br />
+ Medical knowledge building and decision making are complex processes requiring analysis and interpretation of large amounts of data. This is why we need lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
  
- To make this possible, patients manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patients collection of medical data is guided by rich models of medical knowledge created and evolved by physicians. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
+ (2) non-profit organization<br />
+ Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a cultural of sharing and caring instead of financial revenues, customer success and shareholder value
  
- Users of Medium can run interactive searches on a collection of symptoms to receive suggestions on matching medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic measures. 
+ (3) [big-data](http://en.wikipedia.org/wiki/Big_data) and cloud technology
+ Apply the recent technological advances of data processing to the field of open medicine
+ 
+ (4) continuous feedback<br />
+ Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data 
+ 
+Medium allows patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patient's collection of medical data is guided by rich models of medical knowledge created and evolved mainly by physicians. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
+ 
+ Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. 
  
  Users with similar [medical profiles](Medical-Profiles) are automatically connected to receive updates about the progress made by their [peers](Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information. 
 
@@ -49,7 +71,7 @@ Github was chosen as a suitable home for the project because it promotes the ide
 <a name="wip"></a>
 ## Work in progress
 
-* Build a first prototype to browse and manage medical data collaboratively: This is one of the major prerequisites for collaboration with physicians. There must be an online system that allows to store medical expert knowledge and apply the knowledge to invented patient data for testing. The development if this prototype is coordinatet in [this milestone](https://github.com/mediumorg/medium/milestones/1.0.0). 
+* Implementing a first prototype of an online tool to browse and manage medical data collaboratively. This is one of the major prerequisites to build actual data models with the help of physicians. The system will allow to store medical expert knowledge to subsequently apply that knowledge to stereotypical patient data for testing. The tickets to coordinate the development if this prototype are grouped by [this milestone](https://github.com/mediumorg/medium/milestones/1.0.0). 
 * Build a network and spread the idea: Finding supporters and engaging with the community of users is an ongoing process of the entire project. Especially in the initial phase it will be important to get feedback and connect with people who want to push the project
 * Start a crowd-funding campaign to make Medium a full-time project: To build a sophisticated system like Medium a stable core team is required. This team must be financed as people can not live from love and laughter. Hosting and other things will also consume money.
 

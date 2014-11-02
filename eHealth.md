@@ -19,3 +19,5 @@ http://www.healthit.gov/patients-families/maintain-your-medical-record
 http://www.nlm.nih.gov/medlineplus/personalhealthrecords.html
 http://mymedicalapp.com/
 http://www.aarp.org/health/doctors-hospitals/info-07-2010/why_you_should_keep_a_personal_medical_history.html
+http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software
+http://www.itworld.com/article/2827208/it-management/open-source-medicine-puts-health-above-profits.html
