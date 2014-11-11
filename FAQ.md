@@ -11,6 +11,12 @@ One of Mediums core believes is that an open, collaborative and completely trans
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
+<a name="dangers-of-self-diagnosis"></a>
+> Isn't it dangerous if people diagnose and treat themselves?
+
+Medium does not mean to encourage patients to replace their doctors. It rather wants to provide guidance in the process of recovery by informing patients about possibly relevant medical information. It aims to offer unbiased information about diagnosis and treatments that can improve the medical decision making process. 
+
+Secondly, it is not possible to prevent people from searching for information and independent decision making. In fact, it is already widely common practice that patients go online, read health magazines, blogs and user forums in order to find helpful information for their specific case. So why not make a tool that does not suffer from the deficits of such biased and unstructured sources of information and instead offers access to well organised, peer reviewed data with empirical relevance? 
 > Why would people be willing to participate and donate work and their medical data?
 
 People with ongoing health issues have very strong affection and motivation to participate and assist in the diagnostic process as well as treatment. They are important resources that are left mainly unused by the current system. Furthermore, due to the compassionate human nature, people with illnesses have a strong desire help others and create beneficial communities. There are already many on-/offline communities where users/patients share their individual stories and medical knowledge.
