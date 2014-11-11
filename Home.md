@@ -1,4 +1,4 @@
-> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to help patients find appropriate diagnoses and effective treatments more quickly. Based on the comparison of [personal health records](Glossary#phr) it identifies progress made by individuals and distributes their discoveries to users with similar profiles. 
+> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to help patients and doctors find case-specific medical information in order to speed up the process of finding appropriate diagnoses and effective treatments. Based on the comparison of [personal health records](Glossary#phr) Mediums recommendation system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
 
 > Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge in order to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
   
