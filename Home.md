@@ -1,13 +1,15 @@
-> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to help patients and doctors find case-specific medical information in order to speed up the process of finding appropriate diagnoses and effective treatments. Based on the comparison of [personal health records](Glossary#phr) Mediums recommendation system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
+> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to guide patients and doctors in their search for case-specific medical information in order to speed up the process of finding appropriate diagnoses and effective treatments. 
 
-> Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge in order to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
+> Based on the comparison of [patient managed medical records](Glossary#phr) Mediums recommendation system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
+
+> Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
   
 > Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System](Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Recommender system](Recommender-System) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation)   
 
 ### Some deficits of public health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This creates increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
  
- In the field of health care, profit-oriented markets are not suitable for the creation of simple and cost efficient solutions aiming to maximize patients benefit. There is an inherent conflict in the for-profit design because creating healthy patients means losing customers - doing a good job for patients means unhappy share holders. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
+ In the field of health care, profit-oriented markets are not suitable for the creation of simple and cost efficient solutions aiming to maximize patients benefit. There is an inherent conflict in the for-profit design because creating healthy patients efficiently means less revenue - doing a good job for patients means unhappy share holders. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
  
  For patients this means that receiving appropriate medical attention and advice, finding diagnosis or treatment options can turn into a time consuming, costly and exhausting process. 
  
