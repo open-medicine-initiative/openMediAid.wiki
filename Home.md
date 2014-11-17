@@ -37,13 +37,15 @@ The idea of Medium is to create a crowd-sourced, non-profit, medical decision su
 
 > Related: [Medical Decision Support System](Glossary#mdss) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
  
-Medium allows patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. The patient's collection of medical data is guided by rich models of medical knowledge created and evolved mainly by physicians. Machine learning algorithms compare and categorize people's medical records, identify individual progress and helpful pieces of information and selectively distribute them to users with matching profiles.
- 
- Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. 
- 
- Users with similar [medical profiles](Medical-Profiles) are automatically connected to receive updates about the progress made by their [peers](Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information. 
+Medium helps patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. 
+Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner but consists of precise descriptions using medical terminology.
+Machine learning algorithms compare and categorize people's medical records to find groups of related patients and extract knowledge from similar descriptions of medical problems or solutions.
 
-The collected medical profiles will also be used to compile *statistical medical knowledge*. These statistics are meant to guide users when assessing effectiveness of drugs and treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications.
+ Patients can use this information to actively search for other patients with similar profiles to learn from their experience and share their own knowledge. An automated recommendation system uses this information to identify relative progress made by individuals and selectively distribute relevant knowledge to users with matching profiles. Thus, patients with similar [medical profiles](Medical-Profiles) automatically receive updates about the progress made by their [peers](Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network.  
+
+The collected medical profiles will also be used to compile *statistical medical knowledge*. These statistics are meant to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications.
+
+Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information.
 
 Medium aims to include and promote approaches of alternative medicine as well as any other method that people invent for themselves as long as there is evidence for its effectiveness among the user base.
 
