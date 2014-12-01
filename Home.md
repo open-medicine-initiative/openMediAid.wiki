@@ -83,7 +83,9 @@ Github was chosen as a suitable home for the project because it promotes the ide
 
 <a name="contribute"></a>
 # Contribute
-Medium can make use of virtually all support that somebody wants to give. From simple feedback in the projects issue list, code contributions, design suggestion, free licenses for interesting tools, hosting, to financial support. If you want to get involved just raise the topic in the [issue](https://github.com/mediumorg/medium/issues) list. Here is a more specific list of possible contributions or necessary collaborations:
+Medium can make use of virtually all support that somebody wants to give. From simple feedback in the projects issue list, code contributions, design suggestion, free licenses for interesting tools, hosting, to financial support. If you want to get involved you can use the [issue](https://github.com/mediumorg/medium/issues) list to submit your ideas and comments.
+
+Here is a more specific list of possible contributions or necessary collaborations:
 
 + Javascript developers who want to code a full stack, data driven Javascript application
 + Experts in the field of medicine who want to contribute to the development of medical data models
