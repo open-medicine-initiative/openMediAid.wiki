@@ -1,10 +1,23 @@
-> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform aiming to guide patients and doctors in their search for case-specific medical information in order to speed up the process of finding appropriate diagnoses and effective treatments. 
+***
+> Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform that can guide patients and doctors in their search for case-specific medical information. It aims to speed up the process of finding appropriate diagnoses and effective treatments. With Medium patients can:
 
-> Based on the comparison of [patient managed medical records](Glossary#phr) Mediums recommendation system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
+* be the managers of their medical data (personal medical records)
+* find an connect with related patients to create personal networks of peers
+* learn from the experience of peer groups and individuals
+* view statistics about efficiency & risks of treatments within their peer groups
+* be notified about updates/progress in their network of peers
+* help others with their own knowledge
 
-> Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
-  
-> Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System](Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Recommender system](Recommender-System) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation)   
+***
+
+Based on the comparison of [patient managed medical records](Glossary#phr) Medium's recommendation system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
+
+Statistical information extracted from the profiles of its [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
+
+ 
+> ***
+Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System](Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Recommender system](Recommender-System) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation)   
+***
 
 ### Some deficits of public health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This creates increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
@@ -35,7 +48,9 @@ The idea of Medium is to create a crowd-sourced, non-profit, medical decision su
  **continuous feedback**<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
 
-> Related: [Medical Decision Support System](Glossary#mdss) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
+> ***
+Related: [Medical Decision Support System](Glossary#mdss) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
+***
  
 Medium helps patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. 
 Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner but consists of precise descriptions using medical terminology.
