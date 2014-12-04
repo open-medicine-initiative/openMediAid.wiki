@@ -1,6 +1,5 @@
-* [Home](Home)
 * [How it works](How-it-works)
-* [The mission statement](Mission-Statement)
+* [Mission statement](Mission-Statement)
 * [How Medium is different](FAQ#how-we-make-a-difference)
 
 ***
@@ -9,3 +8,5 @@
 * [Code](https://github.com/mediumorg/medium)
 * [Developer documentation](http://mediumorg.github.io/medium/)
 
+
+[Home](Home) \| [About us](About-us) \| [FAQ](FAQ)
