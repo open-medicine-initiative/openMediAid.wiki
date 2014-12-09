@@ -1,71 +1,69 @@
-Medium is a [crowd-sourced](Crowdsourcing), non-profit, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It's primary goal is to support and speed up the process of finding appropriate diagnoses and effective treatments. People can use Medium to:
-* be the managers of their medical data (personal medical records)
-* find and connect with related patients to create personal networks of peers
-* learn from the experience of peer groups and individuals
-* view statistics about efficiency & risks of treatments within their peer groups
-* be notified about updates/progress in their network of peers
-* help others with their own knowledge
- 
+Medium is a crowd-sourced, non-profit, __open medicine platform__ that offers guidance __for patients and doctors__ in their search for case-specific medical information. It is like a wiki of medical knowledge with an integrated social network of patients and doctors combined with tools for statistical analysis. 
+
+Founded on the principles of community collaboration, open access and big data technology, the Medium platform aims to speed up the process of medical decision making with peer-reviewed medical knowledge bases and mechanisms to include the patient as an active agent into the medical decision process.
+
+Patients can use Medium to:
+* be the managers of their personal medical record
+* find and connect with related patients to create personal networks of medical peer groups
+* learn from the experience of their peer groups or individuals
+* view statistics about benefits & risks of treatments within their peer groups
+* stay informed about updates/progress in their network of peers
+* anonymously share their own data and knowledge to help others on their way
+
+Doctors can use Medium to:
+* explore statistics on symptoms and diseases to help with differential diagnosis
+* evaluate statistics on benefits & risks of treatments for different groups of patients
+* tap into the expertise of other doctors to get a second opinion on medical cases
+* collaborate in the peer-review process of medical knowledge to share and learn with the community
+
 > ***
 > Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System]
-> (Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Recommender system](Recommender-System) | 
-> [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation)   
+> (Glossary#mdss) | [Crowdsourcing](Crowdsourcing) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) | [Recommender system](Recommender-System)
 ***
 
 ### Missed opportunities in health care
- The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. This creates increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
+ The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. The result is an increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
  
- In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer.  For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
+Furthermore, In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
  
  For patients this means that receiving appropriate medical attention and advice, finding diagnosis or treatment options can turn into a time consuming, costly and exhausting process. 
  
- Another major problem is that the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as as such medical decisions should be based on evidence generated from patient data. 
+ Another major problem is that the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data. 
  
  If only all this knowledge and data were freely available...
 
 ### A solution based on open data and crowd-collaboration
 > ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them (Surowiecki, J. (2004) The Wisdom of Crowds)
 
-The idea of Medium is to crowdsource the creation of a non-profit, medical decision support system - an open medicine platform build on models expert medical knowledge, open medical data and machine learning.
+The idea of Medium is to crowdsource the creation of a non-profit, medical decision support system - an open medicine platform built on models expert medical knowledge, open medical data and machine learning.
 
-Based on the comparison of [patient managed medical records](Glossary#phr) a recommender system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
+Statistical information extracted from the profiles of an [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge to provide information about causes for symptoms, possible treatments or recommended clinical examinations. Based on the comparison of [patient managed medical records](Glossary#phr) a recommender system identifies progress made by individual patients and distributes their discoveries to others with similar profiles. 
 
-Statistical information extracted from the profiles of an [open data](http://en.wikipedia.org/wiki/Open_data) pool is combined with established medical knowledge to provide suggestions about causes for symptoms, possible treatments or recommended clinical examinations.
 
-But apart from technological part of the idea, it is the combination of the following core principles that really make a difference.
+
+But apart from technological aspect of the idea, it is the combination of the following core principles that really make a difference.
 
  **openness and collaboration**<br />
- Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [freely available data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be freely available to everyone to analyse and propose improvements.
+ Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
  
  **non-profit organization**<br />
  Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of financial revenues, customer success and shareholder value.
  
  **big-data and cloud technology**<br />
- Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing and create an open ecosystem for the evolution of algorithms.
+ Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.
  
  **continuous feedback**<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
-
-> ***
-Related: [Medical Decision Support System](Glossary#mdss) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
-***
- 
-Medium helps patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. 
-Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner but consists of precise descriptions using medical terminology.
-Machine learning algorithms compare and categorize people's medical records to find groups of related patients and extract knowledge from similar descriptions of medical problems or solutions.
-
- Patients can use this information to actively search for other patients with similar profiles to learn from their experience and share their own knowledge. An automated recommendation system uses this information to identify relative progress made by individuals and selectively distribute relevant knowledge to users with matching profiles. Thus, patients with similar [medical profiles](Medical-Profiles) automatically receive updates about the progress made by their [peers](Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network.  
-
-The collected medical profiles will also be used to compile *statistical medical knowledge*. These statistics are meant to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications.
-
-Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information.
-
-Medium aims to include and promote approaches of alternative medicine as well as any other method that people invent for themselves as long as there is evidence for its effectiveness among the user base.
 
 Go on to read more about 
 + [How it works](How-it-works)
 + [The mission statement](Mission-Statement)
 + [How Medium is different](FAQ#how-we-make-a-difference)
+
+> ***
+Related: [Medical Decision Support System](Glossary#mdss) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
+***
+
 
 
 # Project planning
