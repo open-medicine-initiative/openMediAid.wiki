@@ -46,9 +46,11 @@ It is common that a set of symptoms is not sufficiently specific to identify the
 With or without diagnosis, there are always measures available to improve a patient's well being - changes in diet, exercise and physiotherapy, pharmaceuticals or herbal medicine or even surgery. All of those are meant to alleviate or cure a persons symptoms. The choice between available treatments should be made according to evidence on their benefits and risks. Overall treatment benefit is measured as the average benefit of all patients who have tried and rated the treatment. More specific treatment benefit can be calculated for individual subgroups that have more in common with a particular case than the average of all patients. 
 
 ## The community process
-* different roles and rights depending on level of expertise
 [WIP]
+* different roles and rights depending on level of expertise
+
 ## Interactivity
+
 [WIP]
 * excellent guidance when collecting information on individual cases ([anamnesis](http://en.wikipedia.org/wiki/Medical_history)). depending on the data entered by the user (medical context), the system will identify probably missing information or other ways to improve the profile
 * clustered profiles discovered by the system will are peer reviewed by physicians
