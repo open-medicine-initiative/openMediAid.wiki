@@ -1,9 +1,4 @@
-Medium is not only a technical software platform, it is a project to coordinate the collaboration of many people with different skills and backgrounds on a pool of open data. A major aspect of the project is of course the technical design and development of the software and data models that will be used to store and retrieve data and the algorithms and tools to analyse that data.
-
-But smart technology alone will not solve the problem of providing medical advice. As important as the right technology is a healthy community process that allows people to take different roles (patients, general doctors, neurologists, programmers...), providing distinct types of information and supervising different parts of the system.
-
-Furthermore, the available medical knowledge needs to continuously evolve and improve in quality. It is very unlikely that all the models, algorithms and other parts of the system will work correctly and produce the expected results right from the beginning. Instead of trying to create a perfect system from scratch it is much more promising to build the possibility for evolution into its core. People need to be able to interact with it in order to add new information and adjust existing knowledge. Only if the system can learn from people may it be able to teach them.
-
+# Features
 Medium helps patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. 
 Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner but consists of precise descriptions using medical terminology.
 Machine learning algorithms compare and categorize people's medical records to find groups of related patients and extract knowledge from similar descriptions of medical problems or solutions.
@@ -14,7 +9,11 @@ The collected medical profiles will also be used to compile *statistical medical
 
 Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information.
 
-Medium aims to include and promote approaches of alternative medicine as well as any other method that people invent for themselves as long as there is evidence for its effectiveness among the user base.
+Medium is not only a technical software platform, it is a project to coordinate the collaboration of many people with different skills and backgrounds on a pool of open data. A major aspect of the project is of course the technical design and development of the software and data models that will be used to store and retrieve data and the algorithms and tools to analyse that data.
+
+But smart technology alone will not solve the problem of providing medical advice. As important as the right technology is a healthy community process that allows people to take different roles (patients, general doctors, neurologists, programmers...), providing distinct types of information and supervising different parts of the system.
+
+The available medical knowledge needs to continuously evolve and improve in quality. It is very unlikely that all the models, algorithms and other parts of the system will work correctly and produce the expected results right from the beginning. Instead of trying to create a perfect system from scratch it is much more promising to build the possibility for evolution into its core. People need to be able to interact with it in order to add new information and adjust existing knowledge. Only if the system can learn from people may it be able to teach them.
 
 ## The technical aspect
 The two major features of Medium are the *promotion of progress made by individual patients* to the network of similar patients and the *generation of suggestions* about possible causes and treatment of symptoms. To accomplish these two tasks Medium draws upon two distinct sources of information. 
