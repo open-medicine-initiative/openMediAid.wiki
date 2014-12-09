@@ -1,15 +1,12 @@
-# Features
 Medium helps patients to manage their own [personal health record](Glossary#phr) and anonymously share it with the rest of the online community. 
-Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner but consists of precise descriptions using medical terminology.
-Machine learning algorithms compare and categorize people's medical records to find groups of related patients and extract knowledge from similar descriptions of medical problems or solutions.
+Their individual collection of medical data is guided by models of medical expertise (developed mainly by physicians) and the knowledge gained from profiles of other patients. Each medical record is managed by its owner and consists of precise descriptions using common medical terminology.
+Machine learning algorithms compare and categorize people's medical records to find groups of related patients and extract useful medical information.
 
  Patients can use this information to actively search for other patients with similar profiles to learn from their experience and share their own knowledge. An automated recommendation system uses this information to identify relative progress made by individuals and selectively distribute relevant knowledge to users with matching profiles. Thus, patients with similar [medical profiles](Medical-Profiles) automatically receive updates about the progress made by their [peers](Medical-Profiles#medical-buddies) such that individual discoveries quickly spread through the network.  
 
 The collected medical profiles will also be used to compile *statistical medical knowledge*. These statistics are meant to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications.
 
 Users of Medium can run interactive searches on a collection of symptoms to receive statistical information on related medical conditions and recommendations for possibly relevant clinical tests or potentially useful therapeutic means. It is also possible to save specific search requests in order to receive updated results as soon as other users add new information.
-
-Medium is not only a technical software platform, it is a project to coordinate the collaboration of many people with different skills and backgrounds on a pool of open data. A major aspect of the project is of course the technical design and development of the software and data models that will be used to store and retrieve data and the algorithms and tools to analyse that data.
 
 But smart technology alone will not solve the problem of providing medical advice. As important as the right technology is a healthy community process that allows people to take different roles (patients, general doctors, neurologists, programmers...), providing distinct types of information and supervising different parts of the system.
 
