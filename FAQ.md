@@ -1,13 +1,14 @@
 <a name="how-we-make-a-difference"></a>
-> How does Medium compare to all the other eHealth platforms?
+> How does Medium compare to other eHealth platforms?
 
 There are many [promising projects out there](eHealth#landscape) that share either goals and values or functionality with Medium. None of them is set up as an entirely crowd-sourced platform or integrates all of the functionality that Medium aims to provide. 
 
 One of Mediums core believes is that an open, collaborative and completely transparent process and community can create extraordinary results. We want everybody to be able to participate. We want to promote the spirit of an open and benevolent community of people that is motivated by the joy of sharing. Medium will either work because people see its value and support the project sufficiently with volunteer work and donations or fail otherwise. In a nutshell this means:   
 
-+ completely free of charge (donation based memberships) and without any third party interests
++ completely free of charge (donation based memberships) -> no hidden third party interests
 + everybody is encouraged to participate 
-+ purely crowd-funded and financially transparent (regular publication of all incoming and outgoing money)
++ financially independent: unconditional money only (crowd-funding, donations)
++ financially transparent: regular publication of all incoming and outgoing money
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
@@ -34,4 +35,12 @@ Of course we still care about keeping the data in safe storage locations and wil
 
 > Medical problems are hard. Isn't this project to ambitious?
 
-If a federal entity or big corporation planned such a tool, wouldn't we believe that it could be done, that the necessary expertise and resources are available to pull it of? Why is it more difficult to believe that it could be done by a group of skilled volunteers? Besides, have a look at the [success of similar projects](Crowdsourcing#ehealth-success-stories)
+No doubt that inference of medical advice is a difficult problems involving large volumes of complex data that require smart models for their interpretation. This is why such a project can only be successful if many experts collaborate openly with a large community of volunteers - no barriers for participation. 
+
+Communities of collaborating people have created impressive results like running public electricity infrastructure, open source drug discovery, creating the world's largest online encyclopedia, open source car development, open source software development (Linux, Android, Firefox, Libre Office). All of those projects are solutions to complex problems. All of those projects have been done with volunteer work, in the spirit of sharing. We are building quantum computers and nano-bots. We manufacture electron microscopes and air planes. We manage infrastructure for mega-cities and create buildings of extraordinary height. This is mostly done for money and fame but it is done nonetheless. The question is whether we can get the necessary expertise and work for free - just because it is a great vision.
+
+We think that building an open source medical decision support system is a perfect candidate for crowd sourcing because
+* there is a large community of beneficiaries that consists of experts in all fields (everybody gets sick every now and then)
+* the project seeding requires to feed much data into the system which can only be done with large groups of volunteers
+* people need to trust the organization and platform
+Furthermore, models and algorithms applicable to medical decision making - decision trees, bayesian networks, support vector machines etc. - have been studied extensively and are ready to be used in combination with cloud computing and other big data technologies. 
