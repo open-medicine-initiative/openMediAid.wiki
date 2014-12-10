@@ -1,4 +1,5 @@
-> Speed up diagnostic processes and the identification of appropriate treatments
+<a name="speed-up-decision-making"></a>
+> Speed up medical decision making processes
 
 Many cases of even common medical conditions take unreasonable amounts of time to be correctly diagnosed. Patients often do not receive all relevant information about their condition and available treatments which may lead to unnecessary delays in the recovery process.
 
@@ -12,6 +13,7 @@ Modern health care services are expensive and both consumers and providers of se
 
 One way to improve resource utilisation within that system is to empower the patient as an active agent in their recovery. Something as simple as a better informed patient will help to avoid unnecessary consultations, medical examinations as well as complications resulting from inappropriate treatments.
 
+<a name="community-based-health-care"></a>
 > Take a huge piece of the cake and give it away for free
 
 Economically speaking, the health care sector is one of the world biggest markets with a stable growth and a never ending demand. However, profit oriented providers of health care products/services actually have questionable interest in healthy people because they can not make much money with them.
@@ -24,6 +26,7 @@ Medium wants to enable the community to become itself the provider of medical se
 
 Many patients experience a sense of powerlessness when the health care system fails to include them in diagnostic or treatment processes. They often receive little information about treatment options or the underlying causes of their symptoms. This passive and dependent role is counterproductive and is considered to have a negative effect on the process of recovery. Patients should instead be treated as vital agents in the entire process.
 
+<a name="open-access-medical-information"></a>
 > Increase transparency and availability of medical information
   
 Information is a key factor in empowering people to solve their own problems and to help them help each other. 
