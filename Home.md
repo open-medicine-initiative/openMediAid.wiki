@@ -11,13 +11,13 @@ Patients can use Medium to:
 * anonymously share their own data and knowledge to help others on their way
 
 Doctors can use Medium to:
-* explore statistics on symptoms and diseases to help with differential diagnosis
+* explore statistics on symptoms and diseases to help with [differential diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis#Differential_diagnosis)
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 > ***
-> Related: [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System]
+> [eHealth](http://en.wikipedia.org/wiki/EHealth) | [Medical Decision Support System]
 > (Glossary#mdss) | [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) | [Recommender system](Recommender-System)
 ***
 
@@ -53,13 +53,9 @@ But apart from technological aspect of the idea, it is the combination of the fo
  **continuous feedback**<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
 
-Go on to read more about 
-+ [How it works](How-it-works)
-+ [The mission statement](Mission-Statement)
-+ [How Medium is different](FAQ#how-we-make-a-difference)
-
+Read more... 
 > ***
-Related:  | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
+[How Medium works](How-it-works) | [Mission statement](Mission-Statement) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
 ***
 
 
