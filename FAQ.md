@@ -15,7 +15,7 @@ One of Mediums core believes is that an open, collaborative and completely trans
 <a name="dangers-of-self-diagnosis"></a>
 > Isn't it dangerous if people diagnose and treat themselves?
 
-Medium does not mean to encourage patients to replace consultation with their doctors. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. Maedium rather wants to provide guidance in the process of recovery by informing patients and doctor about possibly relevant medical information. It aims to offer unbiased information about diagnosis and treatments that can improve the medical decision making process. 
+Medium does not mean to encourage patients to replace consultation with their doctors. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. Medium rather wants to provide guidance in the process of recovery by informing patients and doctors about possibly relevant medical information. It aims to offer unbiased information about diagnosis and treatments that can improve the medical decision making process. 
 
 Secondly, it is not possible to prevent people from searching for information and independent decision making. In fact, it is already widely common practice that patients go online, read health magazines, blogs and user forums in order to find helpful information for their specific case. Unfortunately, most of the information is biased - with commercial interests, personal beliefs or entire ideologies. So why not make a tool that does not suffer from the deficits of such biased and unstructured sources of information and instead offers access to well organised, peer reviewed data with empirical relevance? 
 
