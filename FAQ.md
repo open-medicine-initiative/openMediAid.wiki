@@ -25,6 +25,7 @@ People with ongoing health issues have very strong affection and motivation to p
 
 People with ongoing health issues will be much less worried about the security of their medical data if sharing their data anonymously could increase the likelihood of finding cure or proper treatment.
 
+<a name="data-privacy"></a>
 > What about data privacy?
 
 The quality of medical research, pathogenesis, etiology, diagnostic process, development of adequate treatment is highly dependent on the amount and quality of available medical data. Therefore, medical data should be treated as a common good, something everybody has interest in and can potentially benefit from. Currently, most medical data is treated as either private property of companies or research institutes or as sensible personal data that needs to be safe-guarded and not shared. Modern data mining techniques and technologies to store and manage extremely large sets of data are available but are not explored to their full potential because of very limited availability of useful data. Furthermore, doctors can not easily share patient data which greatly impedes knowledge transfer. Many opportunities to help individuals with their health issues are lost due to these structural deficits.
@@ -34,6 +35,7 @@ Medium has no other interest in the users medical data apart from using it for b
 Users have a pseudonym identity (an account that is not linked to their personal identity) and data is stored solely as part of that account. There is no reference to the user's personal identity as this information is simply not of any value to the system.
 Of course we still care about keeping the data in safe storage locations and will work hard to protect it from unauthorized access. If you are a hacker or security expert or simply worried about security issues, we encourage you to get involved.
 
+<a name="can-this-be-done"></a>
 > Medical problems are hard. Isn't this project to ambitious?
 
 No doubt that inference of medical advice is a difficult problems involving large volumes of complex data that require smart models for their interpretation. This is why such a project can only be successful if many experts collaborate openly with a large community of volunteers - no barriers for participation. 
