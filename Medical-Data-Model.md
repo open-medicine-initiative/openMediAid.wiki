@@ -9,7 +9,7 @@ Clinical measurements/test results are much easier to describe as they are measu
 
 Because there will be a growing number of different types of relations between symptoms, clinical measurements and syndromes a property graph seems to provide an appropriate model. 
 
-![First draft of medical data model](images/mpg.png)](images/mpg.png?raw=true, "First draft of medical data model")
+![First draft of medical data model](images/mpg.png?raw=true, "First draft of medical data model")
 
 A formal model to associate an arbitrary number of attributes to a symptom could be based on a tagging mechanism where each tag is the canonical representation of a single attribute. Tags are arranged into hierarchies and may define different types of relations to other tags. Tags may define variables which are populated with concrete values when the tag is applied to an instance of a symptom.
 
