@@ -1,6 +1,6 @@
-Medium is a [crowd-sourced](Crowdsourcing), non-profit, __open medicine platform__ that offers guidance __for patients and doctors__ in their search for case-specific medical information. It is like social network of patients and doctors with an integrated wiki of medical knowledge combined with tools for statistical analysis of medical data. 
+Medium is a [crowd-sourced](Crowdsourcing), __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
-Founded on the principles of community collaboration, open access and [big data](http://en.wikipedia.org/wiki/Big_data) technology, the Medium platform aims to speed up the process of medical decision making with peer-reviewed medical knowledge bases and mechanisms to include the patient as an active agent into the medical decision process.
+Founded on the principles of community collaboration, [openness](http://opendefinition.org/) and [big data](http://en.wikipedia.org/wiki/Big_data) technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
 
 Patients can use Medium to:
 * be the managers of their [personal health record](Glossary#phr)
@@ -33,9 +33,9 @@ Furthermore, In the field of health care, profit-oriented markets are not suitab
  If only all this knowledge and data were freely available...
 
 ### A solution based on open data and crowd-collaboration
-> ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them (Surowiecki, J. (2004) The Wisdom of Crowds)
+> ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them. <br />(Surowiecki, J. (2004) The Wisdom of Crowds)
 
-The idea of Medium is to crowdsource the creation of a non-profit, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and [machine learning](en.wikipedia.org/wiki/Machine_learning).
+The idea of Medium is to __crowdsource the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and [machine learning](en.wikipedia.org/wiki/Machine_learning).
 
 Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of [patient managed medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an [automated system](Recommender-System) can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
 
@@ -53,10 +53,10 @@ But apart from technological aspect of the idea, it is the combination of the fo
  **continuous feedback**<br />
  Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
 
-Read more... 
-> ***
-[How Medium works](How-it-works) | [Mission statement](Mission-Statement) | [Machine Learning](Machine-Learning) | [Big data](http://en.wikipedia.org/wiki/Big_data)
-***
+
+|Read more about...|
+|:---------------:| 
+|[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)|
 
 
 
