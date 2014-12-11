@@ -1,8 +1,8 @@
 Medium is a [crowd-sourced](Crowdsourcing), __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
 Founded on the principles of community collaboration, [openness](http://opendefinition.org/) and [big data](http://en.wikipedia.org/wiki/Big_data) technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
-
-Patients can use Medium to:
+***
+_Patients can use Medium to:_
 * be the managers of their [personal health record](Glossary#phr)
 * find and connect with related patients to create personal networks of medical peer groups
 * learn from the experience of their peer groups or individuals
@@ -10,17 +10,19 @@ Patients can use Medium to:
 * stay informed about updates/progress in their network of peers
 * anonymously share their own data and knowledge to help others on their way
 
-Doctors can use Medium to:
+***
+_Doctors can use Medium to:_
 * explore statistics on symptoms and diseases to help with [differential diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis#Differential_diagnosis)
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 
+<br />
+
 | Related topics |
 |:--------------:|
 |[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)
 
-***
 # Missed opportunities in health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. The result is an increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
  
@@ -32,7 +34,7 @@ Furthermore, In the field of health care, profit-oriented markets are not suitab
  
  If only all this knowledge and data were freely available...
 
-# A solution based on open data and crowd-collaboration
+# Crowdsourcing an open data solution
 > ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them. <br />(Surowiecki, J. (2004) The Wisdom of Crowds)
 
 The idea of Medium is to __crowdsource the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and [machine learning](en.wikipedia.org/wiki/Machine_learning).
@@ -57,13 +59,17 @@ But apart from technological aspect of the idea, it is the combination of the fo
 |:---------------:| 
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)|
 
-
-
 # Project planning
-All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Project planning is done using github [issue tracking](https://guides.github.com/features/issues/index.html) in [this](https://github.com/mediumorg/medium/issues) and [this](https://trello.com/b/tH1XBl7e/medium-project-planning) trello board.
-Research on medical data, services, health providers etc. is hosted in [this](https://github.com/mediumorg/landscapes-of-medicine/issues) repository.
+All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Project planning is done using github [issue tracking](https://guides.github.com/features/issues/index.html) and public trello boards.<br />
+Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some nice tools for team collaboration - and everything is accessible and open source right from the beginning.<br />
+Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great, thank you Trello!.
 
-Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some simple yet powerful tools for team collaboration. And everything is accessible and open source right from the beginning. 
+| Link | Description |
+|:-----|:-----|
+|[Coding issues](https://github.com/mediumorg/medium/issues)|Tracking code development, features and technology|
+|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
+|[Medical landscape](https://github.com/mediumorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
+|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Trello board for organization of contributions by topic|
 
 [Issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
@@ -96,7 +102,7 @@ You are a web-designer with some spare time? You know twitter bootstrap or a sim
 
 For a detailed list of possible contributions please visit [this](https://trello.com/b/I3o3m2Ix/medium-contribute) trello board. 
 
-If you have questions about the project or if you want to know how you can help please contact us via healthshare(at)posteo(dot)de.
+If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
