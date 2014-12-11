@@ -1,19 +1,20 @@
 **[General](Home)**
 * [How it works](How-it-works)
-* [Mission statement](Mission-Statement)
-* [How Medium is different](FAQ#how-we-make-a-difference) |
+* [Medical Data Models](Medical-Data-Model)
+* [Personal Health Record](Medical-Profiles)
+* [How Medium is different](FAQ#how-we-make-a-difference)
 
 ***
 **[Mission Statement](Mission-Statement)**
-* [Speed up medical decision making](Mission-Statement#speed-up-decision-making)
-* [Open access medical information](Mission-Statement#open-access-medical-information)
-* [Community based health care](Mission-Statement#community-based-health-care)
+* [Speed up medical decisions](Mission-Statement#speed-up-decision-making)
+* [Increase transparency of medical information](Mission-Statement#open-access-medical-information)
+* [Crowdsource health care services](Mission-Statement#community-based-health-care)
 
 ***
 **[Frequently Asked Questions](FAQ)**
 * [What about data privacy?](FAQ#data-privacy)
-* [Can this be done?](FAQ#can-this-be-done)
-* [Isn't it dangerous if people diagnose themselves?](FAQ#dangers-of-self-diagnosis)
+* [Is crowd-sourced health care possible?](FAQ#can-this-be-done)
+* [Isn't self-diagnosis dangerous?](FAQ#dangers-of-self-diagnosis)
 
 ***
 **[Contribute](Home#contribute)**
