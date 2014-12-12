@@ -1,21 +1,21 @@
 <a name="how-we-make-a-difference"></a>
-> How does Medium compare to other eHealth platforms?
+> How is Medium different from other eHealth platforms?
 
-There are many [promising projects out there](eHealth#landscape) that share either goals and values or functionality with Medium. None of them is set up as an entirely crowd-sourced platform or integrates all of the functionality that Medium aims to provide. 
+There are many [eHealth solutions](eHealth#landscape) out there. Some of them share goals and values or functionality with Medium, many other are biased by commercial interests. Yet, no project exists that is set up as an entirely crowd-sourced platform aiming to integrate all of the functionality that Medium plans to provide. 
 
 One of Mediums core believes is that an open, collaborative and completely transparent process and community can create extraordinary results. We want everybody to be able to participate. We want to promote the spirit of an open and benevolent community of people that is motivated by the joy of sharing. Medium will either work because people see its value and support the project sufficiently with volunteer work and donations or fail otherwise. In a nutshell this means:   
 
-+ completely free of charge (donation based memberships) -> no hidden third party interests
-+ everybody is encouraged to participate 
++ completely free of charge: [donation based memberships](http://en.wikipedia.org/wiki/Pay_what_you_want) -> no hidden third party interests
++ open participation: everybody is encouraged to contribute 
 + financially independent: unconditional money only (crowd-funding, donations)
-+ financially transparent: regular publication of all incoming and outgoing money
++ financially transparent: regular publication of all incoming and outgoing money - right [here](https://github.com/mediumorg/organization)
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
 <a name="dangers-of-self-diagnosis"></a>
 > Isn't it dangerous if people diagnose and treat themselves?
 
-Medium does not mean to encourage patients to replace consultation with their doctors. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. Medium rather wants to provide guidance in the process of recovery by informing patients and doctors about possibly relevant medical information. It aims to offer unbiased information about diagnosis and treatments that can improve the medical decision making process. 
+Medium does not mean to encourage patients to replace consultation with their doctors with DIY diagnose and treatment. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. Medium rather wants to provide guidance by informing patients and doctors with case-specific medical data. It aims to offer unbiased information about diagnosis and treatments in order to improve the medical decision making process. 
 
 Secondly, it is not possible to prevent people from searching for information and independent decision making. In fact, it is already widely common practice that patients go online, read health magazines, blogs and user forums in order to find helpful information for their specific case. Unfortunately, most of the information is biased - with commercial interests, personal beliefs or entire ideologies. So why not make a tool that does not suffer from the deficits of such biased and unstructured sources of information and instead offers access to well organised, peer reviewed data with empirical relevance? 
 
