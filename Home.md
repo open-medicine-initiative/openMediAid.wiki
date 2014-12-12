@@ -41,13 +41,13 @@ The idea of Medium is to __crowdsource the creation of a non-profit__, [Medical 
 
 Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of [patient managed medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an [automated system](Recommender-System) can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
 
-But apart from technological aspect of the idea, it is the combination of the following core principles that really make a difference.
+>But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference).
 
  **openness and collaboration**<br />
- Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
+ Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
  
  **non-profit organization**<br />
- Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of financial revenues, customer success and shareholder value.
+ Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~.
  
  **big-data and cloud technology**<br />
  Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.
