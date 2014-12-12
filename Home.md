@@ -61,8 +61,14 @@ Medical knowledge bases are combined with information aggregated from the [open 
 
 # Project planning
 All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Project planning is done using github [issue tracking](https://guides.github.com/features/issues/index.html) and public trello boards.<br />
-Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some nice tools for team collaboration - and everything is accessible and open source right from the beginning.<br />
-Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great, thank you Trello!.
+
+**github**<br />
+Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some nice tools for team collaboration - and everything is accessible and open source right from the beginning. Thank you github!<br />
+
+**Trello**<br />
+Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
+
+**project planning spaces**
 
 | Link | Description |
 |:-----|:-----|
@@ -71,6 +77,7 @@ Trello is a lean and clean solution for managing lists of information items on a
 |[Medical landscape](https://github.com/mediumorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
 |[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Trello board for organization of contributions by topic|
 
+**Issue tracking on github**<br />
 [Issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
 | Label | Description |
@@ -95,14 +102,12 @@ Trello is a lean and clean solution for managing lists of information items on a
 <a name="contribute"></a>
 # Contribute
 It can not be emphasized enough that Medium is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
-
+___
 You know a great site that offers medical information or services and would like to see some of its features in medium? Submit your idea [here](https://github.com/mediumorg/landscapes-of-medicine/issues).
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
-
-For a detailed list of possible contributions please visit [this](https://trello.com/b/I3o3m2Ix/medium-contribute) trello board. 
-
-If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+___
+For a **detailed list of possible contributions** please visit [this trello board](https://trello.com/b/I3o3m2Ix/medium-contribute). If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
