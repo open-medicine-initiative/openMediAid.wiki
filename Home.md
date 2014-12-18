@@ -60,25 +60,26 @@ Medical knowledge bases are combined with information aggregated from the [open 
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)|
 
 # Project planning
-All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Project planning is done using github [issue tracking](https://guides.github.com/features/issues/index.html) and public trello boards.<br />
+All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Currently in use are
 
-**github**<br />
-Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some nice tools for team collaboration - and everything is accessible and open source right from the beginning. Thank you github!<br />
+* [github](https://github.com/mediumorg/): for code development, hosting of documents and research, feature planning
+* [trello](https://trello.com/medium3): for high-level project planning, managing non-development related contributions
+* [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v): for democratic decision processes
 
-**Trello**<br />
-Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
+###github
+Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - and everything is accessible and open source right from the beginning. Thank you github!<br />
 
-**project planning spaces**
+**Repositories**<br />
+There are multiple repositories, each for a designated part of the project.
 
-| Link | Description |
+| Repository | Description |
 |:-----|:-----|
-|[Coding issues](https://github.com/mediumorg/medium/issues)|Tracking code development, features and technology|
-|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
+|[Development](https://github.com/mediumorg/medium/issues)| Code development, features and technology|
 |[Medical landscape](https://github.com/mediumorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
-|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Trello board for organization of contributions by topic|
+|[organization](https://github.com/mediumorg/organization)|Documents, financial statements and other stuff related to the organizations legal entity|
 
-**Issue tracking on github**<br />
-[Issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
+**Issue tracking**<br />
+Github [issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue [labels](https://github.com/mediumorg/medium/labels) and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
 | Label | Description |
 | :---: | ----------- |
@@ -91,6 +92,20 @@ Trello is a lean and clean solution for managing lists of information items on a
 | [medical service](https://github.com/mediumorg/landscapes-of-medicine/labels/medical-service) | A medical service that users may consume directly |
 | [discourse](https://github.com/mediumorg/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
 | [study](https://github.com/mediumorg/landscapes-of-medicine/labels/study) | If the issue references a study |
+
+
+
+###Trello
+Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
+
+| Board | Description |
+|:-----|:-----|
+|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
+|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Organization of contributions by topic|
+|[Public Relations](https://trello.com/b/2dMf52AF/medium-public-relations)| Keeping track of stakeholders and other actors in the field of eHealth/medicine as well as potential promoters, patient networks etc. This board is also used to organize public facing (social) media.|
+
+###Loomio
+[Loomio](http://boingboing.net/2014/03/19/loomio-democratic-decision-ma.html) is a great, open source tool for lean management of group decision processes. Groups of people can initiate proposals, discuss them and finally vote on it. Members can easily create sub-groups for more detailed discussions and everybody can participate in any issue of her/his interest. Every member of the organization will be a member of the [open medicine group](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v).
 
 <a name="wip"></a>
 ## Work in progress
@@ -107,7 +122,7 @@ You know a great site that offers medical information or services and would like
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
 ___
-For a **detailed list of possible contributions** please visit [this trello board](https://trello.com/b/I3o3m2Ix/medium-contribute). If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+For a **detailed list of possible contributions** please visit [this trello board](https://trello.com/b/I3o3m2Ix/medium-contribute) or [support requests](https://github.com/mediumorg/medium/labels/help-wanted) in this repository. If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
