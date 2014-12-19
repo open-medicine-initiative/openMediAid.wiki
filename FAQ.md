@@ -3,7 +3,6 @@
 * [Why would people donate work and medical data?](#why-participate)
 * [What about data privacy?](#data-privacy)
 * [Medical problems are hard. Isn't this project to ambitious?](#can-this-be-done)
-
 ---
 
 <a name="how-we-make-a-difference"></a>
@@ -20,6 +19,7 @@ One of Mediums core believes is that an open, collaborative and completely trans
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
+---
 <a name="dangers-of-self-diagnosis"></a>
 > **Isn't it dangerous if people diagnose and treat themselves?**
 
@@ -27,6 +27,7 @@ Medium does not mean to encourage patients to replace consultation with their do
 
 Secondly, it is not possible to prevent people from searching for information and independent decision making. In fact, it is already widely common practice that patients go online, read health magazines, blogs and user forums in order to find helpful information for their specific case. Unfortunately, most of the information is biased - with commercial interests, personal beliefs or entire ideologies. So why not make a tool that does not suffer from the deficits of such biased and unstructured sources of information and instead offers access to well organised, peer reviewed data with empirical relevance? 
 
+---
 <a name="why-participate"></a>
 > **Why would people be willing to donate work and medical data?**
 
@@ -34,6 +35,7 @@ People with ongoing health issues have very strong affection and motivation to p
 
 People with ongoing health issues will be much less worried about the security of their medical data if sharing their data anonymously could increase the likelihood of finding cure or proper treatment.
 
+---
 <a name="data-privacy"></a>
 > **What about data privacy?**
 
@@ -45,6 +47,7 @@ Medium has no other interest in the users medical data apart from using it for b
 Users have a pseudonym identity (an account that is not linked to their personal identity) and data is stored solely as part of that account, which means that **ALL DATA IS STORED ANONYMOUSLY**. There is no reference to the user's personal identity as this information is simply not of any value to the system.
 Of course we still care about keeping the data in safe storage locations and will work hard to protect it from unauthorized access. If you are a hacker or security expert or simply worried about security issues, we encourage you to get involved.
 
+---
 <a name="can-this-be-done"></a>
 > **Medical problems are hard. Isn't this project to ambitious?**
 
