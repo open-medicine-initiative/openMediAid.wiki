@@ -3,6 +3,7 @@
 * [Why would people donate work and medical data?](#why-participate)
 * [What about data privacy?](#data-privacy)
 * [Medical problems are hard. Isn't this project to ambitious?](#can-this-be-done)
+
 ---
 
 <a name="how-we-make-a-difference"></a>
