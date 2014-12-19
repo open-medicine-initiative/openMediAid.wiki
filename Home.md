@@ -18,7 +18,7 @@ _Doctors can use Medium to:_
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 <br />
-
+>
 | Related topics |
 |:--------------:|
 |[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)
