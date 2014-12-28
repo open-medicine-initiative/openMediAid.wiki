@@ -45,12 +45,12 @@ Medical knowledge bases are combined with information aggregated from the [open 
 
 |openness and collaboration|non-profit organization|
 |:---------------:|:-----------:|
-|![Unlocked](images/unlocked.png)|![Gift economy](images/gift.png)|
+|![Unlocked](wiki/images/unlocked.png)|![Gift economy](images/gift.png)|
 | Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.| Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
 |big-data and cloud technology|continuous feedback|
-|![Data cube](images/datacube.png)|![Feedback loop](images/loop.png)|
 |:---------------:|:-----------:|
+|![Data cube](./images/datacube.png)|![Feedback loop](./images/loop.png)|
 |Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.|Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.|
 
 |Read more about...|
