@@ -1,6 +1,6 @@
-Medium is a [crowd-sourced](Crowdsourcing), __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
+Medium is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
-Founded on the principles of community collaboration, [openness](http://opendefinition.org/) and [big data](http://en.wikipedia.org/wiki/Big_data) technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
+Founded on the principles of community collaboration, openness and big data technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
 ***
 _Patients can use Medium to:_
 * be the managers of their [personal health record](Glossary#phr)
@@ -21,7 +21,7 @@ _Doctors can use Medium to:_
 >
 | Related topics |
 |:--------------:|
-|[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)
+|[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)|
 
 # Missed opportunities in health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. The result is an increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
@@ -37,27 +37,25 @@ Furthermore, In the field of health care, profit-oriented markets are not suitab
 # Crowdsourcing an open data solution
 > ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them. <br />(Surowiecki, J. (2004) The Wisdom of Crowds)
 
-The idea of Medium is to __crowdsource the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and [machine learning](en.wikipedia.org/wiki/Machine_learning).
+The idea of Medium is to __[crowdsource](Crowdsourcing) the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and machine learning.
 
 Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of [patient managed medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an [automated system](Recommender-System) can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
 
->But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference).
+> But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference)
 
- **openness and collaboration**<br />
- Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
- 
- **non-profit organization**<br />
- Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~.
- 
- **big-data and cloud technology**<br />
- Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.
- 
- **continuous feedback**<br />
- Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.
+|openness and collaboration|non-profit organization|
+|:---------------:|:-----------:|
+|![Unlocked](images/unlocked.png)|![Gift economy](images/gift.png)|
+| Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.| Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
+
+|big-data and cloud technology|continuous feedback|
+|![Data cube](images/datacube.png)|![Feedback loop](images/loop.png)|
+|:---------------:|:-----------:|
+|Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.|Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.|
 
 |Read more about...|
 |:---------------:| 
-|[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)|
+|[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)\| [Medical Decision Support System](Glossary#mdss)\| [Recommender system](Recommender-System)|
 
 # Project planning
 All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Currently in use are
