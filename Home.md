@@ -21,7 +21,7 @@ _Doctors can use Medium to:_
 >
 | Related topics |
 |:--------------:|
-|[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)|
+|[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)|
 
 # Missed opportunities in health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. The result is an increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
@@ -39,7 +39,7 @@ Furthermore, In the field of health care, profit-oriented markets are not suitab
 
 The idea of Medium is to __[crowdsource](Crowdsourcing) the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and machine learning.
 
-Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of [patient managed medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an [automated system](Recommender-System) can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
+Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of patient managed [medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an automated system can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
 
 > But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference)
 
@@ -48,11 +48,12 @@ Medical knowledge bases are combined with information aggregated from the [open 
 | **openness and collaboration** | **Gift economy** |
 | Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.| Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
-|big-data and cloud technology|continuous feedback|
+|![Data cube](wiki/images/datacube.png)|![Feedback loop](wiki/images/loop.png)|
 |:---------------:|:-----------:|
-|![Data cube](./images/datacube.png)|![Feedback loop](./images/loop.png)|
+| **big-data and cloud technology ** | **continuous feedback** |
 |Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.|Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.|
 
+>
 |Read more about...|
 |:---------------:| 
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)\| [Medical Decision Support System](Glossary#mdss)\| [Recommender system](Recommender-System)|
