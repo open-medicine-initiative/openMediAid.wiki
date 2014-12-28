@@ -43,9 +43,9 @@ Medical knowledge bases are combined with information aggregated from the [open 
 
 > But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference)
 
-|openness and collaboration|non-profit organization|
+|![Unlocked](wiki/images/unlocked.png)|![Gift economy](wiki/images/gift.png)|
 |:---------------:|:-----------:|
-|![Unlocked](wiki/images/unlocked.png)|![Gift economy](images/gift.png)|
+| **openness and collaboration** | **Gift economy** |
 | Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.| Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
 |big-data and cloud technology|continuous feedback|
