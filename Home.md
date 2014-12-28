@@ -18,7 +18,7 @@ _Doctors can use Medium to:_
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 <br />
-
+>
 | Related topics |
 |:--------------:|
 |[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Medical Decision Support System](Glossary#mdss) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)
@@ -41,13 +41,13 @@ The idea of Medium is to __crowdsource the creation of a non-profit__, [Medical 
 
 Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of [patient managed medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an [automated system](Recommender-System) can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
 
-But apart from technological aspect of the idea, it is the combination of the following core principles that really make a difference.
+>But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference).
 
  **openness and collaboration**<br />
- Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for building smart algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
+ Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). Anonymous patient data and models of medical knowledge must be accessible to everyone to analyse and propose improvements.
  
  **non-profit organization**<br />
- Solve the conflict of profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of financial revenues, customer success and shareholder value.
+ Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~.
  
  **big-data and cloud technology**<br />
  Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.
@@ -60,18 +60,26 @@ But apart from technological aspect of the idea, it is the combination of the fo
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)|
 
 # Project planning
-All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Project planning is done using github [issue tracking](https://guides.github.com/features/issues/index.html) and public trello boards.<br />
-Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Besides efficient code management, github offers some nice tools for team collaboration - and everything is accessible and open source right from the beginning.<br />
-Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great, thank you Trello!.
+All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Currently in use are
 
-| Link | Description |
+* [github](https://github.com/mediumorg/): for code development, hosting of documents and research, feature planning
+* [trello](https://trello.com/medium3): for high-level project planning, managing non-development related contributions
+* [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v): for democratic decision processes
+
+###github
+Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - and everything is accessible and open source right from the beginning. Thank you github!<br />
+
+**Repositories**<br />
+There are multiple repositories, each for a designated part of the project.
+
+| Repository | Description |
 |:-----|:-----|
-|[Coding issues](https://github.com/mediumorg/medium/issues)|Tracking code development, features and technology|
-|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
+|[Development](https://github.com/mediumorg/medium/issues)| Code development, features and technology|
 |[Medical landscape](https://github.com/mediumorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
-|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Trello board for organization of contributions by topic|
+|[organization](https://github.com/mediumorg/organization)|Documents, financial statements and other stuff related to the organizations legal entity|
 
-[Issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue labels and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
+**Issue tracking**<br />
+Github [issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue [labels](https://github.com/mediumorg/medium/labels) and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
 | Label | Description |
 | :---: | ----------- |
@@ -85,6 +93,20 @@ Trello is a lean and clean solution for managing lists of information items on a
 | [discourse](https://github.com/mediumorg/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
 | [study](https://github.com/mediumorg/landscapes-of-medicine/labels/study) | If the issue references a study |
 
+
+
+###Trello
+Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
+
+| Board | Description |
+|:-----|:-----|
+|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
+|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Organization of contributions by topic|
+|[Public Relations](https://trello.com/b/2dMf52AF/medium-public-relations)| Keeping track of stakeholders and other actors in the field of eHealth/medicine as well as potential promoters, patient networks etc. This board is also used to organize public facing (social) media.|
+
+###Loomio
+[Loomio](http://boingboing.net/2014/03/19/loomio-democratic-decision-ma.html) is a great, open source tool for lean management of group decision processes. Groups of people can initiate proposals, discuss them and finally vote on it. Members can easily create sub-groups for more detailed discussions and everybody can participate in any issue of her/his interest. Every member of the organization will be a member of the [open medicine group](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v).
+
 <a name="wip"></a>
 ## Work in progress
 
@@ -95,14 +117,12 @@ Trello is a lean and clean solution for managing lists of information items on a
 <a name="contribute"></a>
 # Contribute
 It can not be emphasized enough that Medium is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
-
+___
 You know a great site that offers medical information or services and would like to see some of its features in medium? Submit your idea [here](https://github.com/mediumorg/landscapes-of-medicine/issues).
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
-
-For a detailed list of possible contributions please visit [this](https://trello.com/b/I3o3m2Ix/medium-contribute) trello board. 
-
-If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+___
+For a **detailed list of possible contributions** please visit [this trello board](https://trello.com/b/I3o3m2Ix/medium-contribute) or [support requests](https://github.com/mediumorg/medium/labels/help-wanted) in this repository. If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License

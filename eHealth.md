@@ -15,9 +15,10 @@ The ability to cheaply store and process huge amounts of data makes it possible 
 
 
 ## Interesting Links
-http://www.healthit.gov/patients-families/maintain-your-medical-record
-http://www.nlm.nih.gov/medlineplus/personalhealthrecords.html
-http://mymedicalapp.com/
-http://www.aarp.org/health/doctors-hospitals/info-07-2010/why_you_should_keep_a_personal_medical_history.html
-http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software
-http://www.itworld.com/article/2827208/it-management/open-source-medicine-puts-health-above-profits.html
+* [Maintain Your Medical Record](http://www.healthit.gov/patients-families/maintain-your-medical-record)
+* [Personal Health Records](http://www.nlm.nih.gov/medlineplus/personalhealthrecords.html)
+* [Create a Personal Medical History](http://www.aarp.org/health/doctors-hospitals/info-07-2010/why_you_should_keep_a_personal_medical_history.html)
+* [Open Source Healthcare Software](http://en.wikipedia.org/wiki/List_of_open-source_healthcare_software)
+* [Open source medicine](http://www.itworld.com/article/2827208/it-management/open-source-medicine-puts-health-above-profits.html)
+* [TED playlist on IT and healthcare](http://www.ted.com/playlists/199/take_charge_of_your_healthcare )
+* [Talk on computer aided diagnosis](http://www.ted.com/talks/jeremy_howard_the_wonderful_and_terrifying_implications_of_computers_that_can_learn)
