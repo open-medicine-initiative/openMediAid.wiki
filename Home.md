@@ -3,7 +3,7 @@ Medium is a crowd-sourced, __non-profit__, open medicine platform that offers gu
 Founded on the principles of community collaboration, openness and big data technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
 ***
 _Patients can use Medium to:_
-* be the managers of their [personal health record](Glossary#phr)
+* become the managers of their [personal health record](Glossary#phr)
 * find and connect with related patients to create personal networks of medical peer groups
 * learn from the experience of their peer groups or individuals
 * view statistics about benefits & risks of treatments within their peer groups
@@ -16,6 +16,7 @@ _Doctors can use Medium to:_
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
+* take an active part in the medical education of patients, students of medicine and others
 
 <br />
 >
