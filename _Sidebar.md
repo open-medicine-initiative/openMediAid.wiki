@@ -1,6 +1,7 @@
 **[General](Home)**
 * [How it works](How-it-works)
 * [Medical Data Models](Medical-Data-Model)
+* [Project planning](Home#project-planning)
 * [Personal Health Record](Medical-Profiles)
 * [How Medium is different](FAQ#how-we-make-a-difference)
 
