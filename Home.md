@@ -44,12 +44,12 @@ Medical knowledge bases are combined with information aggregated from the [open 
 
 > But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference)
 
-|![Unlocked](wiki/images/unlocked.png)|![Gift economy](wiki/images/gift.png)|
+|![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
 | Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). | Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
-|![Data cube](wiki/images/crowd.png)||
+|![Data cube](wiki/images/unlocked.png)||
 |:-----------:|:-----------:|
 | **open data** ||
 |Medical data needs to be open so that any member of the community can use its potential||
@@ -64,6 +64,7 @@ Medical knowledge bases are combined with information aggregated from the [open 
 |:---------------:| 
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)\| [Medical Decision Support System](Glossary#mdss)\| [Recommender system](Recommender-System)|
 
+<a name="project-planning"></a>
 # Project planning
 All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Currently in use are
 
@@ -88,7 +89,6 @@ Github [issues](https://github.com/mediumorg/medium/issues) are used to collect 
 
 | Label | Description |
 | :---: | ----------- |
-| [task](https://github.com/mediumorg/medium/labels/task) | Tasks describe work that needs to be done |
 | [use case](https://github.com/mediumorg/medium/labels/use-case) | The development part of the medium platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the medium platform. |
 | [peer](https://github.com/mediumorg/landscapes-of-medicine/labels/peer) | We want to learn from what and how others are doing |
 | [data](https://github.com/mediumorg/landscapes-of-medicine/labels/data) | Available medical data will help in the initial development phase |
@@ -97,8 +97,6 @@ Github [issues](https://github.com/mediumorg/medium/issues) are used to collect 
 | [medical service](https://github.com/mediumorg/landscapes-of-medicine/labels/medical-service) | A medical service that users may consume directly |
 | [discourse](https://github.com/mediumorg/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
 | [study](https://github.com/mediumorg/landscapes-of-medicine/labels/study) | If the issue references a study |
-
-
 
 ###Trello
 Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
