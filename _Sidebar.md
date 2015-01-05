@@ -7,9 +7,9 @@
 
 ***
 **[Mission Statement](Mission-Statement)**
-* [Speed up medical decisions](Mission-Statement#speed-up-decision-making)
-* [Increase transparency of medical information](Mission-Statement#open-access-medical-information)
-* [Crowdsource health care services](Mission-Statement#community-based-health-care)
+* [Faster medical decisions](Mission-Statement#speed-up-decision-making)
+* [Information transparency](Mission-Statement#open-access-medical-information)
+* [Non-profit health care](Mission-Statement#community-based-health-care)
 
 ***
 **[Frequently Asked Questions](FAQ)**
