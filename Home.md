@@ -19,7 +19,7 @@ _Doctors can use Medium to:_
 * take an active part in the medical education of patients, students of medicine and others
 
 <br />
->
+
 | Related topics |
 |:--------------:|
 |[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)|
@@ -47,19 +47,19 @@ Medical knowledge bases are combined with information aggregated from the [open 
 |![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
-| Medical knowledge building and decision making require analysis and interpretation of complex data. This is why lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) and [free data](http://en.wikipedia.org/wiki/Open_data) are needed as a foundation for the construction of algorithms, knowledge bases and [collaborative filtering](http://en.wikipedia.org/wiki/Collaborative_filtering). | Solve the conflict of interest in profit oriented health care by building non-profit medical services with a community of volunteers. Found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
+| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build medical knowledge bases and algorithms and make use of all individual patient experience. | We want to build, free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
-|![Data cube](wiki/images/unlocked.png)||
+|![Open Data](wiki/images/unlocked.png)|![OSS](wiki/images/oss.png)|
 |:-----------:|:-----------:|
-| **open data** ||
-|Medical data needs to be open so that any member of the community can use its potential||
+| **open data** | **open source**|
+| Medical knowledge should be created in order to help people, its access must therefore be unrestricted. Medical decisions need to be based on evidence generated from patient data. All involved data needs to be freely available for the sake of transparency and to prevent missing out on good opportunities. | Open source code development allows anybody to contribute ideas and work. Code is designed, discussed, tested and revised by many people. Everybody can see what the code is doing, everybody can propose modifications. |
 
 |![Data cube](wiki/images/datacube.png)|![Feedback loop](wiki/images/loop.png)|
 |:-----------:|:-----------:|
 | **big-data and cloud technology** | **continuous feedback** |
-|Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools.|Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data.|
+| Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools. | Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data. |
 
->
+
 |Read more about...|
 |:---------------:| 
 |[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)\| [Medical Decision Support System](Glossary#mdss)\| [Recommender system](Recommender-System)|
