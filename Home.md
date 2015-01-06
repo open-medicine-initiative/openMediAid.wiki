@@ -110,13 +110,6 @@ Trello is a lean and clean solution for managing lists of information items on a
 ###Loomio
 [Loomio](http://boingboing.net/2014/03/19/loomio-democratic-decision-ma.html) is a great, open source tool for lean management of group decision processes. Groups of people can initiate proposals, discuss them and finally vote on it. Members can easily create sub-groups for more detailed discussions and everybody can participate in any issue of her/his interest. Every member of the organization will be a member of the [open medicine group](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v).
 
-<a name="wip"></a>
-## Work in progress
-
-* Implementing a first prototype of an online tool to browse and manage medical data collaboratively. This is one of the major prerequisites to build actual data models with the help of physicians. The system will allow to store medical expert knowledge to subsequently apply that knowledge to stereotypical patient data for testing. The tickets to coordinate the development if this prototype are grouped by [this milestone](https://github.com/mediumorg/medium/milestones/1.0.0). 
-* Build a network and spread the idea: Finding supporters and engaging with the community of users is an ongoing process of the entire project. Especially in the initial phase it will be important to get feedback and connect with people who want to push the project
-* Plan a crowd-funding campaign to make Medium a full-time project: To build a sophisticated system like Medium a stable core team is required. This team must be financed as people can not live from love and laughter. Hosting and other things will also consume money.
-
 <a name="contribute"></a>
 # Contribute
 It can not be emphasized enough that Medium is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
@@ -125,7 +118,7 @@ You know a great site that offers medical information or services and would like
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
 ___
-For a **detailed list of possible contributions** please visit [this trello board](https://trello.com/b/I3o3m2Ix/medium-contribute) or [support requests](https://github.com/mediumorg/medium/labels/help-wanted) in this repository. If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+For a **detailed list of possible contributions** please visit the [contribution board](https://trello.com/b/I3o3m2Ix/medium-contribute) or go through our [support requests](https://github.com/mediumorg/medium/labels/help-wanted) on github. If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
