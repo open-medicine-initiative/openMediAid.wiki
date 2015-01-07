@@ -22,18 +22,22 @@ _Doctors can use Medium to:_
 
 | Related topics |
 |:--------------:|
-|[eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System)|
+| [eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) \| [Recommender system](Recommender-System) |
 
 # Missed opportunities in health care
- The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. The result is an increasing competition among patients for those limited resources, followed by an inevitable decline in quality of individual care. 
+ The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people.
+
+**Conflict of interest**<br />
+In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates considerable revenue.
+
+**Lack of transparency**<br />
+For-Profit health service/product providers also have considerably low interest in the transparency of their markets because well informed patients are likely to adapt a more moderate consumption strategy. Evaluations of risks & benefits of some popular [and expensive] treatments, for example, have repeatedly shown their net usefulness to be little or non-existent. Medical knowledge bases are usually protected with paywalls and little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
+
+**Lack of trust**<br />
+The problem of information silos is worsened by the strict data protection policies that make it difficult for hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making. 
  
-Furthermore, In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer. For-Profit health service/product providers also have considerably low interest in the transparency of their markets because better informed patients will most likely consume less. 
- 
- For patients this means that receiving appropriate medical attention and advice, finding diagnosis or treatment options can turn into a time consuming, costly and exhausting process. 
- 
- Another major problem is that the system fails to recognize that every patient is an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and/or treatments and research for relevant medical information. Many of them become skilled and knowledgeable about the dynamics of their medical condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical chronologies are a valuable source of information for other people with similar medical problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data. 
- 
- If only all this knowledge and data were freely available...
+**The passive patient**<br />
+ Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information. Many of them become skilled and knowledgeable about many aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data. *If only all this knowledge and data were freely available...*
 
 # Crowdsourcing an open data solution
 > ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them. <br />(Surowiecki, J. (2004) The Wisdom of Crowds)
@@ -47,7 +51,7 @@ Medical knowledge bases are combined with information aggregated from the [open 
 |![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
-| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build medical knowledge bases and algorithms and make use of all individual patient experience. | We want to build, free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
+| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build medical knowledge bases and algorithms and make use of all individual patient experience. | We want to build free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
 |![Open Data](wiki/images/unlocked.png)|![OSS](wiki/images/oss.png)|
 |:-----------:|:-----------:|
@@ -59,25 +63,23 @@ Medical knowledge bases are combined with information aggregated from the [open 
 | **big-data and cloud technology** | **continuous feedback** |
 | Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools. | Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data. |
 
-
 |Read more about...|
 |:---------------:| 
-|[How Medium works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data)\| [Medical Decision Support System](Glossary#mdss)\| [Recommender system](Recommender-System)|
+| [How it works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data) \| [Recommender system](Recommender-System) |
 
 <a name="project-planning"></a>
 # Project planning
-All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. Currently in use are
+All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. We use
 
-* [github](https://github.com/mediumorg/): for code development, hosting of documents and research, feature planning
-* [trello](https://trello.com/medium3): for high-level project planning, managing non-development related contributions
-* [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v): for democratic decision processes
+* [github](https://github.com/mediumorg/) for code development, hosting of documents and research, feature planning
+* [trello](https://trello.com/medium3) for high-level project planning, managing non-development related contributions
+* [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v) for democratic decision processes
 
 ###github
 Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - and everything is accessible and open source right from the beginning. Thank you github!<br />
 
 **Repositories**<br />
-There are multiple repositories, each for a designated part of the project.
-
+There are multiple repositories corresponding to the distinct aspects of the project:
 | Repository | Description |
 |:-----|:-----|
 |[Development](https://github.com/mediumorg/medium/issues)| Code development, features and technology|
