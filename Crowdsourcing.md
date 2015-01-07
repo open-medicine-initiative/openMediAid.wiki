@@ -44,5 +44,6 @@ Further reading:
 + http://www.osdd.net/about-us/our-team/chief-mentor/message-from-chief-mentor
 + http://goodcrowds.com/blog
 + http://www.crowdsourcing.org
++ http://faculty.msb.edu/homak/homahelpsite/WebHelp%20061813/Wisdom_of_Crowds_-_Book_Summary.pdf
 
 
