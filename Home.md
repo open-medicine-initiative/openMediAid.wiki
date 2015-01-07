@@ -31,16 +31,19 @@ _Doctors can use Medium to:_
 In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates considerable revenue.
 
 **Lack of transparency**<br />
-For-Profit health service/product providers also have considerably low interest in the transparency of their markets because well informed patients are likely to adapt a more moderate consumption strategy. Evaluations of risks & benefits of some popular [and expensive] treatments, for example, have repeatedly shown their net usefulness to be little or non-existent. Medical knowledge bases are usually protected with paywalls and little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
+For-Profit health service/product providers also have considerably low interest in the transparency of their markets because well informed patients are likely to adapt a more moderate consumption strategy.<br /> Evaluations of risks & benefits of some popular [and expensive] treatments, for example, have repeatedly shown their net usefulness to be little or non-existent. Medical knowledge bases are usually protected by pay-walls and little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
 
 **Lack of trust**<br />
 The problem of information silos is worsened by the strict data protection policies that make it difficult for hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making. 
  
 **The passive patient**<br />
- Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information. Many of them become skilled and knowledgeable about many aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly. Furthermore, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data. *If only all this knowledge and data were freely available...*
+ Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information. Many of them become skilled and knowledgeable about many aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.<br />
+After all, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data.<br />
+*If only all this knowledge and data were freely available...*
 
 # Crowdsourcing an open data solution
-> ...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them. <br />(Surowiecki, J. (2004) The Wisdom of Crowds)
+> **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
+> \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
 The idea of Medium is to __[crowdsource](Crowdsourcing) the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and machine learning.
 
