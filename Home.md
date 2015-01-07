@@ -83,6 +83,7 @@ Github was chosen as a suitable home for the project because it promotes the ide
 
 **Repositories**<br />
 There are multiple repositories corresponding to the distinct aspects of the project:
+
 | Repository | Description |
 |:-----|:-----|
 |[Development](https://github.com/mediumorg/medium/issues)| Code development, features and technology|
