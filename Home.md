@@ -1,24 +1,24 @@
 Medium is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
-Founded on the principles of community collaboration, openness and big data technology, the Medium platform aims to speed up the process of medical decision making with _machine learning_, peer-reviewed _medical knowledge bases_ and mechanisms _to include the patient_ as an active agent into the medical decision process.
+Founded on the principles of community collaboration, openness and big data technology, the Medium platform improves medical decision making with _machine learning_ and peer-reviewed _medical knowledge bases_, enabling patients to become primary actors in their health management.
 ***
 _Patients can use Medium to:_
-* become the managers of their [personal health record](Glossary#phr)
+* become the managers of their medical data
 * find and connect with related patients to create personal networks of medical peer groups
-* learn from the experience of their peer groups or individuals
-* view statistics about benefits & risks of treatments within their peer groups
+* learn from the experience of their peers
+* explore statistics about benefits & risks of treatments within their peer groups
 * stay informed about updates/progress in their network of peers
 * anonymously share their own data and knowledge to help others on their way
 
 ***
 _Doctors can use Medium to:_
-* explore statistics on symptoms and diseases to help with [differential diagnosis](http://en.wikipedia.org/wiki/Medical_diagnosis#Differential_diagnosis)
+* explore statistics on symptoms and diseases to help with differential diagnosis
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 * take an active part in the medical education of patients, students of medicine and others
 
-<br />
+***
 
 | Related topics |
 |:--------------:|
@@ -28,43 +28,56 @@ _Doctors can use Medium to:_
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people.
 
 **Conflict of interest**<br />
-In the field of health care, profit-oriented markets are not suitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates considerable revenue.
+In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
 
 **Lack of transparency**<br />
-For-Profit health service/product providers also have considerably low interest in the transparency of their markets because well informed patients are likely to adapt a more moderate consumption strategy.<br /> Evaluations of risks & benefits of some popular [and expensive] treatments, for example, have repeatedly shown their net usefulness to be little or non-existent. Medical knowledge bases are usually protected by pay-walls and little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
+For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be disputable or even harmful. <br />
+Furthermore, medical knowledge bases are usually protected by pay-walls and too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
 
 **Lack of trust**<br />
-The problem of information silos is worsened by the strict data protection policies that make it difficult for hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making. 
+The problem of information silos is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
+
+**Lack of time**<br />
+Many doctors lament that they do not have sufficient time to spend on a single patient to give the care and attention that they feel would be appropriate. Like most of the patients they recognize the implications resulting from constant time pressure:<br />
+There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously. They leave without being fully informed, uncertain about what decision to take or whether to simply follow the single advice given to them. Even worse, humans err when under pressure and given medical advice might actually be wrong, misleading or excluding viable alternatives. 
  
 **The passive patient**<br />
- Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information. Many of them become skilled and knowledgeable about many aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.<br />
-After all, medicine is an empirical science and as such medical decisions should be based on knowledge and evidence generated from patient data.<br />
+Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.<br/>
+Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
+
+After all, **medicine is an empirical science** and as such medical decisions should be based on knowledge and evidence generated from patient data.
+
 *If only all this knowledge and data were freely available...*
 
 # Crowdsourcing an open data solution
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of Medium is to __[crowdsource](Crowdsourcing) the creation of a non-profit__, [Medical Decision Support System](Glossary#mdss) - an open medicine platform built on models expert medical knowledge, open medical data and machine learning.
+The idea of Medium is to __[crowdsource](Crowdsourcing)__ the creation of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
+An open medicine platform built on models of expert medical knowledge, open medical data and machine learning.
 
-Medical knowledge bases are combined with information aggregated from the [open data](http://en.wikipedia.org/wiki/Open_data) pool of patient managed [medical records](Glossary#phr) to provide information about causes for symptoms, possible treatments or recommended clinical examinations. By means of profile comparison an automated system can identify progress made by individual patients and distribute their discoveries to others with similar profiles. 
+**Patients** anonymously share their medical data and document their progress and personal insights into their condition.<br />
+**Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
+**Together** they create a transparent community focused on providing medical advice based on evidence. A community that helps people to be aware of every option and piece of information relevant to their medical condition.
 
-> But apart from technological aspect of the idea, it is the combination of the following core principles that really [make a difference](FAQ#how-we-make-a-difference)
+Moreover, this community is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. They also link patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
+
+> **The entire project is based on the following core values and principles as the foundation for its success.**
 
 |![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
-| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build medical knowledge bases and algorithms and make use of all individual patient experience. | We want to build free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
+| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build databases of medical knowledge and learning algorithms to make use of all documented patient experience. | We want to build free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
 |![Open Data](wiki/images/unlocked.png)|![OSS](wiki/images/oss.png)|
 |:-----------:|:-----------:|
 | **open data** | **open source**|
-| Medical knowledge should be created in order to help people, its access must therefore be unrestricted. Medical decisions need to be based on evidence generated from patient data. All involved data needs to be freely available for the sake of transparency and to prevent missing out on good opportunities. | Open source code development allows anybody to contribute ideas and work. Code is designed, discussed, tested and revised by many people. Everybody can see what the code is doing, everybody can propose modifications. |
+| Medical knowledge is meant to help people, its access must therefore be unrestricted. Medical decisions need to be based on evidence generated from patient data. All involved data needs to be freely available for the sake of transparency and to make the best out of all opportunities. | Open source code development allows anybody to contribute ideas and work. Code is designed, discussed, tested and revised by many people. Everybody can see what the code is doing, everybody can propose modifications. |
 
 |![Data cube](wiki/images/datacube.png)|![Feedback loop](wiki/images/loop.png)|
 |:-----------:|:-----------:|
 | **big-data and cloud technology** | **continuous feedback** |
-| Combine the powers of modern data processing technologies (nosql databases, map reduce, machine learning) with the potentials of cloud computing to create an open ecosystem for the evolution of algorithms and tools. | Embrace change and support incremental improvement of the collected medical knowledge with an interactive system that learns from its community and incoming data. |
+| We want to combine powerful data processing technologies (NoSql databases, map reduce, machine learning) with cloud computing to create an open ecosystem for the evolution of medical data and algorithms. | We embrace change and support incremental improvement of collected medical knowledge with an interactive system that learns from its community and incoming data. |
 
 |Read more about...|
 |:---------------:| 
