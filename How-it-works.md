@@ -1,5 +1,7 @@
-Medium wants to help people to take better medical decisions by providing them with case-specific medical information. In order to do this, a concise and medically sound description of the case - also referred to as _[medical profiles](Medical-Profiles)_ - must be fed into the system. This description is created by the user her/himself using an interactive editor with text fields, drop-downs, drag&drop lists etc.  
-However, an entry in a medical profile is not simply a piece of text but a combination of known medical concepts. In other words, what appears to be a textual description of a medical condition actually maps into a well-formed data model that allows aggregation and comparison with other users profiles.  
+Medium wants to help people to take better medical decisions by providing them with case-specific medical information. In order to do this, a concise and medically sound description of the case - also referred to as _[medical profiles](Medical-Profiles)_ - must be fed into the system. This description is created by the user her/himself using an interactive editor with text fields, drop-downs, drag & drop lists etc.
+
+However, an entry in a medical profile is not simply a piece of text but a combination of known medical concepts. In other words, what appears to be a textual description of a medical condition actually maps into a well-formed data model that allows aggregation and comparison with other users profiles.
+
 A detailed description of the core data model is presented in the page [Medical Data Model](Medical-Data-Model).
 
 ## The technical aspect
