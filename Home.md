@@ -1,4 +1,4 @@
-Medium is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
+Medium is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
 Founded on the principles of community collaboration, openness and big data technology, the Medium platform improves medical decision making with _machine learning_ and peer-reviewed _medical knowledge bases_, enabling patients to become primary actors in their health management.
 ***
@@ -137,7 +137,9 @@ You know a great site that offers medical information or services and would like
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
 ___
-For a **detailed list of possible contributions** please visit the [contribution board](https://trello.com/b/I3o3m2Ix/medium-contribute) or go through our [support requests](https://github.com/mediumorg/medium/labels/help-wanted) on github. If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+For a **list of possible contributions** you can visit the [contribution board](https://trello.com/b/I3o3m2Ix/medium-contribute). If you are a developer, please check out our [issue list](https://github.com/mediumorg/medium/labels/help-wanted). 
+
+If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
