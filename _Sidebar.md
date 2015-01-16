@@ -21,7 +21,7 @@
 ***
 **[Contribute](Home#contribute)**
 * [Get involved](Home#contribute)
-* [Code](https://github.com/OpenMedorg/OpenMed)
+* [Code](https://github.com/mediumorg/OpenMed)
 * [Developer documentation](http://mediumorg.github.io/OpenMed/)
 
 [About us](About-us) \| [Glossary](Glossary)
