@@ -1,4 +1,4 @@
-* [How is Medium different from other eHealth platforms?](#how-we-make-a-difference)
+* [How is OpenMed different from other eHealth platforms?](#how-we-make-a-difference)
 * [Isn't it dangerous if people diagnose and treat themselves?](#dangers-of-self-diagnosis)
 * [Why would people donate work and medical data?](#why-participate)
 * [What about data privacy?](#data-privacy)
@@ -7,16 +7,16 @@
 ---
 
 <a name="how-we-make-a-difference"></a>
-> **How is Medium different from other eHealth platforms?**
+> **How is OpenMed different from other eHealth platforms?**
 
-There are many [eHealth solutions](eHealth#landscape) out there. Some of them share goals and values or functionality with Medium, many other are biased by commercial interests. Yet, no project exists that is set up as an entirely crowd-sourced platform aiming to integrate all of the functionality that Medium plans to provide. 
+There are many [eHealth solutions](eHealth#landscape) out there. Some of them share goals and values or functionality with OpenMed, many other are biased by commercial interests. Yet, no project exists that is set up as an entirely crowd-sourced platform aiming to integrate all of the functionality that OpenMed plans to provide. 
 
-One of Mediums core believes is that an open, collaborative and completely transparent process and community can create extraordinary results. We want everybody to be able to participate. We want to promote the spirit of an open and benevolent community of people that is motivated by the joy of sharing. Medium will either work because people see its value and support the project sufficiently with volunteer work and donations or fail otherwise. In a nutshell this means:   
+One of OpenMeds core believes is that an open, collaborative and completely transparent process and community can create extraordinary results. We want everybody to be able to participate. We want to promote the spirit of an open and benevolent community of people that is motivated by the joy of sharing. OpenMed will either work because people see its value and support the project sufficiently with volunteer work and donations or fail otherwise. In a nutshell this means:   
 
 + completely free of charge: [donation based memberships](http://en.wikipedia.org/wiki/Pay_what_you_want) -> no hidden third party interests
 + open participation: everybody is encouraged to contribute 
 + financially independent: unconditional money only (crowd-funding, donations)
-+ financially transparent: regular publication of all incoming and outgoing money - right [here](https://github.com/mediumorg/organization)
++ financially transparent: regular publication of all incoming and outgoing money - right [here](https://github.com/OpenMedorg/organization)
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
@@ -24,7 +24,7 @@ One of Mediums core believes is that an open, collaborative and completely trans
 <a name="dangers-of-self-diagnosis"></a>
 > **Isn't it dangerous if people diagnose and treat themselves?**
 
-Medium does not mean to encourage patients to replace consultation with their doctors with DIY diagnose and treatment. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. Medium rather wants to provide guidance by informing patients and doctors with case-specific medical data. It aims to offer unbiased information about diagnosis and treatments in order to improve the medical decision making process. 
+OpenMed does not mean to encourage patients to replace consultation with their doctors with DIY diagnose and treatment. Actually, we are convinced that a healthy doctor-patient relationship is essential for good recovery. OpenMed rather wants to provide guidance by informing patients and doctors with case-specific medical data. It aims to offer unbiased information about diagnosis and treatments in order to improve the medical decision making process. 
 
 Secondly, it is not possible to prevent people from searching for information and independent decision making. In fact, it is already widely common practice that patients go online, read health magazines, blogs and user forums in order to find helpful information for their specific case. Unfortunately, most of the information is biased - with commercial interests, personal beliefs or entire ideologies. So why not make a tool that does not suffer from the deficits of such biased and unstructured sources of information and instead offers access to well organised, peer reviewed data with empirical relevance? 
 
@@ -42,8 +42,8 @@ People with ongoing health issues will be much less worried about the security o
 
 The quality of medical research, pathogenesis, etiology, diagnostic process, development of adequate treatment is highly dependent on the amount and quality of available medical data. Therefore, medical data should be treated as a common good, something everybody has interest in and can potentially benefit from. Currently, most medical data is treated as either private property of companies or research institutes or as sensible personal data that needs to be safe-guarded and not shared. Modern data mining techniques and technologies to store and manage extremely large sets of data are available but are not explored to their full potential because of very limited availability of useful data. Furthermore, doctors can not easily share patient data which greatly impedes knowledge transfer. **Many opportunities to help individuals with their health issues are lost due to these structural deficits.**
 
-A fundamental requirement for Medium to work is that patients medical data is to a great extent accessible to the community. Instead of worrying about the risks of shared medical data we want to focus on its benefits to avoid the loss of opportunities resulting from restrictive data protection policies.
-Medium has no other interest in the users medical data apart from using it for beneficial purposes of the community. We rely on the user's trust in the organization which is why all processes are as transparent as possible.
+A fundamental requirement for OpenMed to work is that patients medical data is to a great extent accessible to the community. Instead of worrying about the risks of shared medical data we want to focus on its benefits to avoid the loss of opportunities resulting from restrictive data protection policies.
+OpenMed has no other interest in the users medical data apart from using it for beneficial purposes of the community. We rely on the user's trust in the organization which is why all processes are as transparent as possible.
 
 Users have a pseudonym identity (an account that is not linked to their personal identity) and data is stored solely as part of that account, which means that **ALL DATA IS STORED ANONYMOUSLY**. There is no reference to the user's personal identity as this information is simply not of any value to the system.
 Of course we still care about keeping the data in safe storage locations and will work hard to protect it from unauthorized access. If you are a hacker or security expert or simply worried about security issues, we encourage you to get involved.

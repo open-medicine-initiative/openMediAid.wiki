@@ -1,8 +1,8 @@
-Medium is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
+OpenMed is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for statistical analysis of medical data__. 
 
-Founded on the principles of community collaboration, openness and big data technology, the Medium platform improves medical decision making with _machine learning_ and peer-reviewed _medical knowledge bases_, enabling patients to become primary actors in their health management.
+Founded on the principles of community collaboration, openness and big data technology, the OpenMed platform improves medical decision making with _machine learning_ and peer-reviewed _medical knowledge bases_, enabling patients to become primary actors in their health management.
 ***
-_Patients can use Medium to:_
+_Patients can use OpenMed to:_
 * become the managers of their medical data
 * find and connect with related patients to create personal networks of medical peer groups
 * learn from the experience of their peers
@@ -11,7 +11,7 @@ _Patients can use Medium to:_
 * anonymously share their own data and knowledge to help others on their way
 
 ***
-_Doctors can use Medium to:_
+_Doctors can use OpenMed to:_
 * explore statistics on symptoms and diseases to help with differential diagnosis
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
@@ -53,7 +53,7 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of Medium is to __[crowdsource](Crowdsourcing)__ the creation of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
+The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the creation of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
 An open medicine platform built on models of expert medical knowledge, open medical data and machine learning.
 
 **Patients** anonymously share their medical data and document their progress and personal insights into their condition.<br />
@@ -87,8 +87,8 @@ Moreover, this community is powered by **people AND machines**. Supervised learn
 # Project planning
 All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. We use
 
-* [github](https://github.com/mediumorg/) for code development, hosting of documents and research, feature planning
-* [trello](https://trello.com/medium3) for high-level project planning, managing non-development related contributions
+* [github](https://github.com/OpenMedorg/) for code development, hosting of documents and research, feature planning
+* [trello](https://trello.com/OpenMed3) for high-level project planning, managing non-development related contributions
 * [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v) for democratic decision processes
 
 ###github
@@ -99,45 +99,45 @@ There are multiple repositories corresponding to the distinct aspects of the pro
 
 | Repository | Description |
 |:-----|:-----|
-|[Development](https://github.com/mediumorg/medium/issues)| Code development, features and technology|
-|[Medical landscape](https://github.com/mediumorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
-|[organization](https://github.com/mediumorg/organization)|Documents, financial statements and other stuff related to the organizations legal entity|
+|[Development](https://github.com/OpenMedorg/OpenMed/issues)| Code development, features and technology|
+|[Medical landscape](https://github.com/OpenMedorg/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
+|[organization](https://github.com/OpenMedorg/organization)|Documents, financial statements and other stuff related to the organizations legal entity|
 
 **Issue tracking**<br />
-Github [issues](https://github.com/mediumorg/medium/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue [labels](https://github.com/mediumorg/medium/labels) and [milestones](https://github.com/mediumorg/medium/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
+Github [issues](https://github.com/OpenMedorg/OpenMed/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue [labels](https://github.com/OpenMedorg/OpenMed/labels) and [milestones](https://github.com/OpenMedorg/OpenMed/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
 | Label | Description |
 | :---: | ----------- |
-| [use case](https://github.com/mediumorg/medium/labels/use-case) | The development part of the medium platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the medium platform. |
-| [peer](https://github.com/mediumorg/landscapes-of-medicine/labels/peer) | We want to learn from what and how others are doing |
-| [data](https://github.com/mediumorg/landscapes-of-medicine/labels/data) | Available medical data will help in the initial development phase |
-| [non-profit](https://github.com/mediumorg/landscapes-of-medicine/labels/non-profit) | Mark a peer, medical service or other resource as non-profit |
-| [commercial](https://github.com/mediumorg/landscapes-of-medicine/labels/commercial) | Mark a peer, medical service or other resource as commercial |
-| [medical service](https://github.com/mediumorg/landscapes-of-medicine/labels/medical-service) | A medical service that users may consume directly |
-| [discourse](https://github.com/mediumorg/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
-| [study](https://github.com/mediumorg/landscapes-of-medicine/labels/study) | If the issue references a study |
+| [use case](https://github.com/OpenMedorg/OpenMed/labels/use-case) | The development part of the OpenMed platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the OpenMed platform. |
+| [peer](https://github.com/OpenMedorg/landscapes-of-medicine/labels/peer) | We want to learn from what and how others are doing |
+| [data](https://github.com/OpenMedorg/landscapes-of-medicine/labels/data) | Available medical data will help in the initial development phase |
+| [non-profit](https://github.com/OpenMedorg/landscapes-of-medicine/labels/non-profit) | Mark a peer, medical service or other resource as non-profit |
+| [commercial](https://github.com/OpenMedorg/landscapes-of-medicine/labels/commercial) | Mark a peer, medical service or other resource as commercial |
+| [medical service](https://github.com/OpenMedorg/landscapes-of-medicine/labels/medical-service) | A medical service that users may consume directly |
+| [discourse](https://github.com/OpenMedorg/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
+| [study](https://github.com/OpenMedorg/landscapes-of-medicine/labels/study) | If the issue references a study |
 
 ###Trello
 Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
 
 | Board | Description |
 |:-----|:-----|
-|[Project planning](https://trello.com/b/tH1XBl7e/medium-project-planning)|Trello board for high level project planning|
-|[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Organization of contributions by topic|
-|[Public Relations](https://trello.com/b/2dMf52AF/medium-public-relations)| Keeping track of stakeholders and other actors in the field of eHealth/medicine as well as potential promoters, patient networks etc. This board is also used to organize public facing (social) media.|
+|[Project planning](https://trello.com/b/tH1XBl7e/OpenMed-project-planning)|Trello board for high level project planning|
+|[Contributions](https://trello.com/b/I3o3m2Ix/OpenMed-contribute)|Organization of contributions by topic|
+|[Public Relations](https://trello.com/b/2dMf52AF/OpenMed-public-relations)| Keeping track of stakeholders and other actors in the field of eHealth/medicine as well as potential promoters, patient networks etc. This board is also used to organize public facing (social) media.|
 
 ###Loomio
 [Loomio](http://boingboing.net/2014/03/19/loomio-democratic-decision-ma.html) is a great, open source tool for lean management of group decision processes. Groups of people can initiate proposals, discuss them and finally vote on it. Members can easily create sub-groups for more detailed discussions and everybody can participate in any issue of her/his interest. Every member of the organization will be a member of the [open medicine group](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v).
 
 <a name="contribute"></a>
 # Contribute
-It can not be emphasized enough that Medium is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
+It can not be emphasized enough that OpenMed is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
 ___
-You know a great site that offers medical information or services and would like to see some of its features in medium? Submit your idea [here](https://github.com/mediumorg/landscapes-of-medicine/issues).
+You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit your idea [here](https://github.com/OpenMedorg/landscapes-of-medicine/issues).
 
-You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/mediumorg/medium/issues).
+You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/OpenMedorg/OpenMed/issues).
 ___
-For a **list of possible contributions** you can visit the [contribution board](https://trello.com/b/I3o3m2Ix/medium-contribute). If you are a developer, please check out our [issue list](https://github.com/mediumorg/medium/labels/help-wanted). 
+For a **list of possible contributions** you can visit the [contribution board](https://trello.com/b/I3o3m2Ix/OpenMed-contribute). If you are a developer, please check out our [issue list](https://github.com/OpenMedorg/OpenMed/labels/help-wanted). 
 
 If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 

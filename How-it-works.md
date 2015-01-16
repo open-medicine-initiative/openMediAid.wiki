@@ -1,11 +1,11 @@
-Medium wants to help people to take better medical decisions by providing them with case-specific medical information. In order to do this, a concise and medically sound description of the case - also referred to as _[medical profiles](Medical-Profiles)_ - must be fed into the system. This description is created by the user her/himself using an interactive editor with text fields, drop-downs, drag & drop lists etc.
+OpenMed wants to help people to take better medical decisions by providing them with case-specific medical information. In order to do this, a concise and medically sound description of the case - also referred to as _[medical profiles](Medical-Profiles)_ - must be fed into the system. This description is created by the user her/himself using an interactive editor with text fields, drop-downs, drag & drop lists etc.
 
 However, an entry in a medical profile is not simply a piece of text but a combination of known medical concepts. In other words, what appears to be a textual description of a medical condition actually maps into a well-formed data model that allows aggregation and comparison with other users profiles.
 
 A detailed description of the core data model is presented in the page [Medical Data Model](Medical-Data-Model).
 
 ## The technical aspect
-The two major features of Medium are the *automatic distribution of useful knowledge* within the networks of medical peers and the *generation of statistics* about possible causes and treatment of symptoms. To accomplish these two tasks Medium draws upon two distinct sources of information. 
+The two major features of OpenMed are the *automatic distribution of useful knowledge* within the networks of medical peers and the *generation of statistics* about possible causes and treatment of symptoms. To accomplish these two tasks OpenMed draws upon two distinct sources of information. 
 
 (1) Explicit [models of medical knowledge](Medical-Data-Model) provide facts about human physiology, [etiology](http://en.wikipedia.org/wiki/Etiology_%28medicine%29), symptoms and [signs](http://en.wikipedia.org/wiki/Medical_sign) of diseases, clinical tests and all sorts of treatments. They are a representation of the common medical knowledge - as applied by doctors in their everyday work. These models are created, supervised and evolved by teams of physicians.
 

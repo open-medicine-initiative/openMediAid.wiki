@@ -79,7 +79,7 @@ ES 6 generators as explained [[here|http://blog.stevensanderson.com/2013/12/21/e
 * https://github.com/chevex/yargs
 * http://cameronspear.com/blog/handling-sync-tasks-with-gulp-js/
 * http://schickling.me/synchronous-tasks-gulp/
-* https://github.com/bennidi/medium/wiki/Technology
+* https://github.com/bennidi/OpenMed/wiki/Technology
 
 ### Node.js
 * http://blog.nodejitsu.com/keep-a-nodejs-server-up-with-forever/

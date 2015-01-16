@@ -7,7 +7,7 @@ A medical profile, or personal health record, is what describes a persons medica
 |Treatments|Measures taken to treat symptoms or causes of a medical condition|medication intake, physiotherapy, yoga, diet change, nutrition supplements, surgery|
 
 # The data pool
-The full set of medical profiles contributed and maintained by the community constitutes a pool of medical data that is one of the primary sources for Medium's inference of medical knowledge. There will be at least the following classes of medical profiles.
+The full set of medical profiles contributed and maintained by the community constitutes a pool of medical data that is one of the primary sources for OpenMed's inference of medical knowledge. There will be at least the following classes of medical profiles.
 
 <a name="archetype-profiles"></a>
 ## Archetype profiles
@@ -24,9 +24,9 @@ Clustered profiles represent average cases extracted from groups of similar pati
 
 <a name="medical-buddies"></a>
 ## Medical Buddies
-Medium identifies people with similar medical conditions and establishes tracking relationships between them. This leads to the formation of groups of similar patients, called *medical buddies*: people who are very likely to learn and benefit from each others progress.
+OpenMed identifies people with similar medical conditions and establishes tracking relationships between them. This leads to the formation of groups of similar patients, called *medical buddies*: people who are very likely to learn and benefit from each others progress.
  
-A [recommender system](https://github.com/bennidi/medium/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations. 
+A [recommender system](https://github.com/bennidi/OpenMed/wiki/recommender-system) will watch for important information added by users and automatically distribute those in form of recommendations. 
 
 
 # Data quality

@@ -3,7 +3,7 @@
 * [Medical Data Models](Medical-Data-Model)
 * [Project planning](Home#project-planning)
 * [Personal Health Record](Medical-Profiles)
-* [How Medium is different](FAQ#how-we-make-a-difference)
+* [How OpenMed is different](FAQ#how-we-make-a-difference)
 
 ***
 **[Mission Statement](Mission-Statement)**
@@ -21,7 +21,7 @@
 ***
 **[Contribute](Home#contribute)**
 * [Get involved](Home#contribute)
-* [Code](https://github.com/mediumorg/medium)
-* [Developer documentation](http://mediumorg.github.io/medium/)
+* [Code](https://github.com/OpenMedorg/OpenMed)
+* [Developer documentation](http://OpenMedorg.github.io/OpenMed/)
 
 [About us](About-us) \| [Glossary](Glossary)
