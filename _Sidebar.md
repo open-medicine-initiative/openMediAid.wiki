@@ -1,7 +1,7 @@
 **[General](Home)**
-* [How it works](How-it-works)
-* [Medical Data Models](Medical-Data-Model)
-* [Project planning](Home#project-planning)
+* [OpenMed explained](How-it-works)
+* [Project Plan & Status](Home#project-planning)
+* [Modelling Medical Data](Medical-Data-Model)
 * [Personal Health Record](Medical-Profiles)
 * [How OpenMed is different](FAQ#how-we-make-a-difference)
 
@@ -22,6 +22,6 @@
 **[Contribute](Home#contribute)**
 * [Get involved](Home#contribute)
 * [Code](https://github.com/OpenMedorg/OpenMed)
-* [Developer documentation](http://OpenMedorg.github.io/OpenMed/)
+* [Developer documentation](http://mediumorg.github.io/OpenMed/)
 
 [About us](About-us) \| [Glossary](Glossary)
