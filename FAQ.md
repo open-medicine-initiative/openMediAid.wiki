@@ -16,7 +16,7 @@ One of OpenMeds core believes is that an open, collaborative and completely tran
 + completely free of charge: [donation based memberships](http://en.wikipedia.org/wiki/Pay_what_you_want) -> no hidden third party interests
 + open participation: everybody is encouraged to contribute 
 + financially independent: unconditional money only (crowd-funding, donations)
-+ financially transparent: regular publication of all incoming and outgoing money - right [here](https://github.com/mediumorg/open-medical-association)
++ financially transparent: regular publication of all incoming and outgoing money - right [here](https://github.com/open-medicine-association/open-medical-association)
 + open source code development
 + democratic decision processes: issues will be discussed publicly and decided by transparent voting
 
