@@ -1,5 +1,5 @@
 **[General](Home)**
-* [OpenMed explained](How-it-works)
+* [OpenMed Explained](How-it-works)
 * [Project Plan & Status](Home#project-planning)
 * [Modelling Medical Data](Medical-Data-Model)
 * [Personal Health Record](Medical-Profiles)
