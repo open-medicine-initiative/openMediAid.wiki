@@ -1,8 +1,12 @@
 OpenMed is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
 
-Founded on the principles of community collaboration, openness and big data technology, the OpenMed platform improves medical decision making with _machine learning_ and peer-reviewed _medical knowledge bases_, enabling patients to become primary actors in their health management.
+OpenMed follows a __collaborative__ approach to support __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
+
+With OpenMed patients become another vital resources in health management allowing to a more effective cooperations with doctors and other experts in medicine.
+
 ***
-_NOTE: This project is under development. See section [project status](#project-planning) for more information._
+_NOTE: This project is in early planning and prototyping phase.  
+Read section [project status](#project-planning) for more information. We need your support! See how to [contribute](#contribute)._
 ***
 
 _Patients can use OpenMed to:_
