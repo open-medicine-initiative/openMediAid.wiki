@@ -6,7 +6,8 @@ With OpenMed patients become another vital resources in health management -the f
 
 ***
 _NOTE: This project is in early planning and prototyping phase.  
-Read section [project status](#project-planning) for more information. We need your support! See how to [contribute](#contribute)._
+Read [project status](#project-planning) for more information.  
+**We need your support!** See how to [contribute](#contribute)._
 ***
 
 _Patients can use OpenMed to:_
@@ -60,14 +61,14 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the creation of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
+The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
 An open medicine platform built on models of expert medical knowledge, open medical data and machine learning.
 
 **Patients** anonymously share their medical data and document their progress and personal insights into their condition.<br />
 **Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
 **Together** they create a transparent community focused on providing medical advice based on evidence. A community that helps people to be aware of every option and piece of information relevant to their medical condition.
 
-Moreover, this community is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. The statistics are meant to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications. The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
+Moreover, the platform is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. The statistics are able to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications. The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
 
 > **The entire project is based on the following core values and principles as the foundation for its success.**
 
@@ -138,15 +139,37 @@ Trello is a lean and clean solution for managing lists of information items on a
 
 <a name="contribute"></a>
 # Contribute
-It can not be emphasized enough that OpenMed is a crowd-sourced project, meaning that anybody is invited to participate and contribute. We welcome anything: submissions of feedback and ideas, support with data collection, code contributions, design work, licenses for tools, free hosting, financial support. 
+> **I not only use all the brains that I have, but all that I can borrow.**<br />
+> \- _Woodrow Wilson_
+
+OpenMed is a crowd-sourced project, meaning that it is built with [and only with] the support of a community of volunteers. Checkout our **[list of necessary contributions](https://trello.com/b/I3o3m2Ix/medium-contribute).** 
 ___
-You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit your idea [here](https://github.com/open-medicine-association/landscapes-of-medicine/issues).
+You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-association/OpenMed/issues).
 
 You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/open-medicine-association/OpenMed/issues).
-___
-For a **list of possible contributions** you can visit the [contribution board](https://trello.com/b/I3o3m2Ix/medium-contribute). If you are a developer, please check out our [issue list](https://github.com/open-medicine-association/OpenMed/labels/help-wanted). 
 
-If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+If you are a developer, please check out our [issue list](https://github.com/open-medicine-association/OpenMed/labels/help-wanted).
+___
+We need people willing to continuously support the project in the role of...
+
+Community Manager:
+Tasks:
++ Build and grow a diverse community of supporters
++ Stay informed about topics related to open medicine, eHealth, telemedicine, crowdsourcing by subscribing to relevant newsletters, reading blogs, feeds etc.
++ Take care of our facebook page
+  + Write regular posts related to open medicine and progress of OpenMed
+  + Engage with interested FB users
+  + Gather feedback
++ Prepare Crowdfunding campaign
+
+Javascript Frontend/Backend Developer:
+[WIP]
+
+
+
+ If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
+
+
 
 <a name="license"></a>
 # License
