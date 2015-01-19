@@ -1,11 +1,11 @@
 OpenMed is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
 
-OpenMed follows a __collaborative__ approach to support __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
+OpenMed follows a __collaborative__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
 
-With OpenMed patients become another vital resources in health management -the foundation for a more effective cooperation with doctors and other experts in medicine.
+With OpenMed **patients become** another **vital resources in health management** - the foundation for a more effective cooperation with doctors and other experts in medicine.
 
 ***
-_NOTE: This project is in early planning and prototyping phase.  
+_NOTE: The OpenMed project is in early planning and prototyping phase.  
 Read [project status](#project-planning) for more information.  
 **We need your support!** See how to [contribute](#contribute)._
 ***
@@ -92,8 +92,11 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 | [How it works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data) \| [Recommender system](Recommender-System) |
 
 <a name="project-planning"></a>
-# Project planning
-All project planning, development, testing is done in public spaces that allow anybody to see what is going on and participate actively. We use
+# Project plan & status
+The OpenMed project is a vision under active development but still in an early stage. We are founding the non-profit organization "Open Medicine Association" - the official legal entity to coordinate the project. In the next month we will [grow our team](#join-the-force), look for financial support and start with the implementation of the first prototype.
+
+Generally, all project planning, development and testing is done in public spaces. Everybody is encouraged to check out what is going on and participate actively.
+
 
 * [github](https://github.com/open-medicine-association/) for code development, hosting of documents and research, feature planning
 * [trello](https://trello.com/medium3) for high-level project planning, managing non-development related contributions
@@ -152,6 +155,7 @@ If you are a developer, please check out our [issue list](https://github.com/ope
 ___
 We need people willing to continuously support the project in the role of...
 
+<a name="join-the-force"></a>
 Community Manager:
 Tasks:
 + Build and grow a diverse community of supporters
@@ -164,8 +168,6 @@ Tasks:
 
 Javascript Frontend/Backend Developer:
 [WIP]
-
-
 
  If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
 
