@@ -5,11 +5,6 @@ OpenMed follows a __collaborative__ approach to __medical decision making__ base
 With OpenMed **patients become** another **vital resources in health management** - the foundation for a more effective cooperation with doctors and other experts in medicine.
 
 ***
-_NOTE: The OpenMed project is in early planning and prototyping phase.  
-Read [project status](#project-planning) for more information.  
-**We need your support!** See how to [contribute](#contribute)._
-***
-
 _Patients can use OpenMed to:_
 * become the managers of their medical data
 * find and connect with related patients to create personal networks of medical peer groups
@@ -26,6 +21,10 @@ _Doctors can use OpenMed to:_
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
 * take an active part in the medical education of patients, students of medicine and others
 
+***
+_NOTE: The OpenMed project is in early planning and prototyping phase.  
+Read [project status](#project-planning) for more information.  
+**We need your support!** See how to [contribute](#contribute)._
 ***
 
 | Related topics |
@@ -93,14 +92,18 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 
 <a name="project-planning"></a>
 # Project plan & status
-The OpenMed project is a vision under active development but still in an early stage. We are founding the non-profit organization "Open Medicine Association" - the official legal entity to coordinate the project. In the next month we will [grow our team](#join-the-force), look for financial support and start with the implementation of the first prototype.
+The OpenMed project is a vision under active development but still in an early stage. All project planning, community management, product development and testing is done in public spaces. Everybody is encouraged to check out what is going on and participate actively.
 
-Generally, all project planning, development and testing is done in public spaces. Everybody is encouraged to check out what is going on and participate actively.
+The [high-level project plan](https://trello.com/b/tH1XBl7e) currently consists of three phases:
 
+**(1) bootstrapping phase**  
+In this phase we are going to summon the basic infrastructure, community and other resources and create a first product specification. We are founding the non-profit [Open Medicine Association](https://github.com/open-medicine-association/org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support, dive into feature specification and build a first prototype.
 
-* [github](https://github.com/open-medicine-association/) for code development, hosting of documents and research, feature planning
-* [trello](https://trello.com/medium3) for high-level project planning, managing non-development related contributions
-* [loomio](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v) for democratic decision processes
+**(2) platform development phase**  
+This phase starts after a successful crowd-funding campaign and focuses on development of algorithms, databases and their integration into a usable online platform. We are going to build the features specified in the bootstrapping phase and whatever is added while on the go.
+
+**(3) public beta phase**  
+Hooray! We have a publicly running prototype that we can test and evolve with our community of patients and doctors. [WIP]
 
 ###github
 Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork the repository, contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - and everything is accessible and open source right from the beginning. Thank you github!<br />
@@ -117,17 +120,6 @@ There are multiple repositories corresponding to the distinct aspects of the pro
 **Issue tracking**<br />
 Github [issues](https://github.com/open-medicine-association/OpenMed/issues) are used to collect and develop ideas, index and document on/offline resources, track code issues etc. Issue [labels](https://github.com/open-medicine-association/OpenMed/labels) and [milestones](https://github.com/open-medicine-association/OpenMed/milestones) are used to organize issues into meaningful groups. Label indexation also allows for a good searchability.
 
-| Label | Description |
-| :---: | ----------- |
-| [use case](https://github.com/open-medicine-association/OpenMed/labels/use-case) | The development part of the OpenMed platform will be use case driven, as such the term use case is in the ordinary software development sense of the term: A description of a set of user interactions necessary to complete a task that people want to accomplish with the OpenMed platform. |
-| [peer](https://github.com/open-medicine-association/landscapes-of-medicine/labels/peer) | We want to learn from what and how others are doing |
-| [data](https://github.com/open-medicine-association/landscapes-of-medicine/labels/data) | Available medical data will help in the initial development phase |
-| [non-profit](https://github.com/open-medicine-association/landscapes-of-medicine/labels/non-profit) | Mark a peer, medical service or other resource as non-profit |
-| [commercial](https://github.com/open-medicine-association/landscapes-of-medicine/labels/commercial) | Mark a peer, medical service or other resource as commercial |
-| [medical service](https://github.com/open-medicine-association/landscapes-of-medicine/labels/medical-service) | A medical service that users may consume directly |
-| [discourse](https://github.com/open-medicine-association/landscapes-of-medicine/labels/discourse) | To follow the public discourse on topics related to medicine |
-| [study](https://github.com/open-medicine-association/landscapes-of-medicine/labels/study) | If the issue references a study |
-
 ###Trello
 Trello is a lean and clean solution for managing lists of information items on a dashboard like screen. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
 
@@ -137,15 +129,12 @@ Trello is a lean and clean solution for managing lists of information items on a
 |[Contributions](https://trello.com/b/I3o3m2Ix/medium-contribute)|Organization of contributions by topic|
 |[Public Relations](https://trello.com/b/2dMf52AF/medium-public-relations)| Keeping track of stakeholders and other actors in the field of eHealth/medicine as well as potential promoters, patient networks etc. This board is also used to organize public facing (social) media.|
 
-###Loomio
-[Loomio](http://boingboing.net/2014/03/19/loomio-democratic-decision-ma.html) is a great, open source tool for lean management of group decision processes. Groups of people can initiate proposals, discuss them and finally vote on it. Members can easily create sub-groups for more detailed discussions and everybody can participate in any issue of her/his interest. Every member of the organization will be a member of the [open medicine group](https://www.loomio.org/g/EedHvuAr/open-medicine-e-v).
-
 <a name="contribute"></a>
 # Contribute
 > **I not only use all the brains that I have, but all that I can borrow.**<br />
 > \- _Woodrow Wilson_
 
-OpenMed is a crowd-sourced project, meaning that it is built with [and only with] the support of a community of volunteers. Checkout our **[list of necessary contributions](https://trello.com/b/I3o3m2Ix/medium-contribute).** 
+OpenMed is a crowd-sourced project - it is **built with** the support of **a community of volunteers**. Check out our **[list of necessary contributions](https://trello.com/b/I3o3m2Ix/medium-contribute).** 
 ___
 You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-association/OpenMed/issues).
 
@@ -159,7 +148,7 @@ We need people willing to continuously support the project in the role of...
 Community Manager:
 Tasks:
 + Build and grow a diverse community of supporters
-+ Stay informed about topics related to open medicine, eHealth, telemedicine, crowdsourcing by subscribing to relevant newsletters, reading blogs, feeds etc.
++ Stay informed about ongoing activities in open medicine, eHealth, telemedicine etc.
 + Take care of our facebook page
   + Write regular posts related to open medicine and progress of OpenMed
   + Engage with interested FB users
@@ -169,9 +158,7 @@ Tasks:
 Javascript Frontend/Backend Developer:
 [WIP]
 
- If you have questions about the project or if you want to know how you can help please contact us via `healthshare(at)posteo(dot)de`
-
-
+ If you have questions about the project please contact us via `healthshare(at)posteo(dot)de`
 
 <a name="license"></a>
 # License
