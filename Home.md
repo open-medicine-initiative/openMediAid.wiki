@@ -22,10 +22,10 @@ _Doctors can use OpenMed to:_
 * take an active part in the medical education of patients, students of medicine and others
 
 ***
-| Please note  |
+| We need your support!  |
 |:--------------:|
-|_The OpenMed project is in early planning and prototyping phase_|
-|Read [project status](#project-planning) for more information.<br />**We need your support!** See how to [contribute](#contribute).|
+|_The OpenMed project is still in early planning and prototyping phase_|
+|Read about the **[project status](#project-planning)** and how to **[contribute](#contribute)**.|
 
 # Missed opportunities in health care
  The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people.
@@ -127,7 +127,7 @@ We need people willing to continuously support the project. We are especially lo
 
 _Note: We are planning to crowd-fund salaries for all major positions but until we are, all support is purely volunteer._
 ___
-If you can not offer continuous support but still want to help out, check out our **[list of necessary contributions](https://trello.com/b/I3o3m2Ix/medium-contribute).** 
+If you can not offer continuous support but still want to help out, check out our **[list of contributions](https://trello.com/b/I3o3m2Ix).** 
 
 You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-association/OpenMed/issues).
 
