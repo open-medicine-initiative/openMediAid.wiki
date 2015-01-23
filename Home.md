@@ -35,7 +35,7 @@ In the field of health care, profit-oriented markets are unsuitable drivers for 
 
 **Lack of transparency**<br />
 For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be disputable or even harmful. <br />
-Furthermore, medical knowledge bases are usually protected by pay-walls and too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
+Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
 
 **Lack of trust**<br />
 The problem of information silos is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
@@ -57,7 +57,7 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
 The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
-An open medicine platform built on models of expert medical knowledge, open medical data and machine learning.
+An open medicine platform built on models of expert medical knowledge, open medical data and machine learning. It will be transparent about its data and algorithms, empowering patients to be active agents in medical decisions, saving research time for both patients and doctors, be trustworthy with a non-profit community that has not conflict of interest.
 
 **Patients** anonymously share their medical data and document their progress and personal insights into their condition.<br />
 **Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
@@ -88,18 +88,16 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 
 <a name="project-planning"></a>
 # Project plan & status
-The OpenMed project is a vision under active development but still in an early stage. All project planning, community management, product development and testing is done in public spaces. Everybody is encouraged to check out what is going on and participate actively. The [high-level project plan](https://trello.com/b/tH1XBl7e) currently consists of three phases:
+The OpenMed project is a vision under active development but still in an early stage. All project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a  [high-level project plan](https://trello.com/b/tH1XBl7e) consisting of three phases:
 
 **(1) Bootstrapping Phase**  
-Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Association](https://github.com/open-medicine-association/org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support, dive into feature specification and build an [initial prototype](https://github.com/open-medicine-association/OpenMed/milestones/1.0.0).
+Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Association](https://github.com/open-medicine-association/org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification and build an [initial prototype](https://github.com/open-medicine-association/OpenMed/milestones/1.0.0).
 
 **(2) Platform Development Phase**  
-This phase starts after a successful crowd-funding campaign and focuses on development of algorithms, databases and their integration into a usable online platform. We are going to build the features specified in the bootstrapping phase and whatever is added while on the go.
+As soon as we have crowd-funded sufficient financial support we can focus more resources on development of algorithms, databases and their integration into a usable online platform. We will work with short development cycles and continuous deployment of our current code base. This will enable us to continuously test the platform with users from our community and gather valuable feedback from the community.
 
 **(3) Public Beta Phase**  
-Hooray! We have a publicly running prototype that we can test and evolve with our community of patients and doctors. [WIP]
-
-
+Eventually, we will have a platform and backend of data and algorithms that is stable enough to be used and tested by a larger community of patients and doctors. The coordination schemes for this phase need to be designed with experiences gathered from the first two phases. There will be specific needs arising during the platform development that are currently unpredictable.
 
 **Repositories**<br />
 We are managing the different aspects of the project in distinct repositories.
