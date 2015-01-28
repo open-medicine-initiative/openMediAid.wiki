@@ -1,21 +1,21 @@
 OpenMed is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
 
-OpenMed uses a __crowdsourced and data-driven__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
+OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
 
 ***
 _Patients can use OpenMed to:_
-* collect, visualize and search all their medical data in one place
-* find, connect with and learn from similar patients (medical peer groups)
-* explore and contribute to statistics on benefits & risks of treatments
-* stay informed about updates/progress in their network of peers
-* anonymously share their own data and knowledge to help others on their way
+* Collect, visualize and search all their medical data in one place
+* Find, connect with and learn from similar patients (medical peer groups)
+* Explore and contribute to statistics on benefits & risks of treatments
+* Stay informed about updates/progress in their network of peers
+* Anonymously share their own data and knowledge to help others on their way
 
 ***
 _Doctors can use OpenMed to:_
-* explore statistics on symptoms and diseases to help with differential diagnosis
-* evaluate statistics on benefits & risks of treatments for different groups of patients
-* tap into the expertise of other doctors to get a second opinion on medical cases
-* collaborate in the peer-review process of medical knowledge to share and learn with the community
+* Explore statistics on symptoms and diseases to help with differential diagnosis
+* Evaluate statistics on benefits & risks of treatments for different groups of patients
+* Tap into the expertise of other doctors to get a second opinion on medical cases
+* Collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 ***
 | We need support!  |
@@ -24,17 +24,18 @@ _Doctors can use OpenMed to:_
 |Read about the **[project status](#project-planning)** and how to **[contribute](#contribute)**.|
 
 # Missed opportunities in health care
- The public health care system relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people.
+The health care system suffers from various structural deficits for which solutions need to be found.
+It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
 In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
 
 **Lack of transparency**<br />
-For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be disputable or even harmful. <br />
-Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*.
+For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. <br />
+Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
 
 **Lack of trust**<br />
-The problem of information silos is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
+The lack of quality medical information is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
 
 **Lack of time**<br />
 Many doctors lament that they do not have sufficient time to spend on a single patient to give the care and attention that they feel would be appropriate. Like most of the patients they recognize the implications resulting from constant time pressure:<br />
@@ -52,12 +53,13 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:<br />
-An open medicine platform built on models of expert medical knowledge, open medical data and machine learning. It will be transparent about its data and algorithms, empowering patients to be active agents in medical decisions, saving research time for both patients and doctors, be trustworthy with a non-profit community that has not conflict of interest.
+The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__
 
-**Patients** anonymously share their medical data and document their progress and personal insights into their condition.<br />
+An open medicine platform built on models of expert medical knowledge, open medical data and machine learning. It will be transparent about its data and algorithms, empower patients to be active agents in medical decision making and knowledge building, save research time for both patients and doctors, be trustworthy with a non-profit community that has not conflict of interest.
+
+**Patients** anonymously share their medical data and document their progress, personal insights and expertise on their condition.<br />
 **Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
-**Together** they create a transparent community focused on providing medical advice based on evidence. A community that helps people to be aware of every option and piece of information relevant to their medical condition.
+**Together** they create a transparent community aiming to provide case-specific medical information and advice based on evidence. A community that helps patients to be aware of every option and piece of information relevant to their medical condition.
 
 Moreover, the platform is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. The statistics are able to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications. The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
 
@@ -111,13 +113,13 @@ We are managing the different aspects of the project in distinct repositories.
 
 OpenMed is a crowd-sourced project - it is **built with** the support of **a community of volunteers**. 
 <a name="join-the-force"></a>
-We need people willing to continuously support the project. We are especially looking for volunteers to the following duties:
+We need people willing to continuously support the project. We are especially looking for expertise in
+* [Diagnosis & Treatment of Disease](https://trello.com/c/hEJSd4Ta)
+* [Data Science](https://trello.com/c/VZafmORA)
 * [Community Management](https://trello.com/c/YnV0dlWm/)
-* Medical Knowledge Management
 * [Developer operations](https://trello.com/c/SiM2NUsV/)
 * [JavaScript Frontend Development](https://trello.com/c/1SR8zdxi/)
 * [JavaScript Backend Development](https://trello.com/c/F23JGan5/)
-* [Management of non-profit organization]()
 
 _Note: We are planning to crowd-fund salaries for all major positions but until we are, all support is purely volunteer._
 ___
