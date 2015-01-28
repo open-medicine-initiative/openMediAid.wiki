@@ -1,15 +1,12 @@
-OpenMed is a crowd-sourced, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
+OpenMed is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
 
-OpenMed follows a __collaborative__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
-
-With OpenMed **patients become** another **vital resources in health management** - the foundation for a more effective cooperation with doctors and other experts in medicine.
+OpenMed uses a __crowdsourced and data-driven __ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
 
 ***
 _Patients can use OpenMed to:_
-* become the managers of their medical data
-* find and connect with related patients to create personal networks of medical peer groups
-* learn from the experience of their peers
-* explore statistics about benefits & risks of treatments within their peer groups
+* collect, visualize and search all their medical data in one place
+* find, connect with and learn from similar patients (medical peer groups)
+* explore and contribute to statistics on benefits & risks of treatments
 * stay informed about updates/progress in their network of peers
 * anonymously share their own data and knowledge to help others on their way
 
@@ -22,7 +19,7 @@ _Doctors can use OpenMed to:_
 * take an active part in the medical education of patients, students of medicine and others
 
 ***
-| We need your support!  |
+| We need support!  |
 |:--------------:|
 |_The OpenMed project is still in early planning and prototyping phase_|
 |Read about the **[project status](#project-planning)** and how to **[contribute](#contribute)**.|
