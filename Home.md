@@ -16,7 +16,6 @@ _Doctors can use OpenMed to:_
 * evaluate statistics on benefits & risks of treatments for different groups of patients
 * tap into the expertise of other doctors to get a second opinion on medical cases
 * collaborate in the peer-review process of medical knowledge to share and learn with the community
-* take an active part in the medical education of patients, students of medicine and others
 
 ***
 | We need support!  |
@@ -88,7 +87,7 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 The OpenMed project is a vision under active development but still in an early stage. All project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a  [high-level project plan](https://trello.com/b/tH1XBl7e) consisting of three phases:
 
 **(1) Bootstrapping Phase**  
-Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Association](https://github.com/open-medicine-association/org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification and build an [initial prototype](https://github.com/open-medicine-association/OpenMed/milestones/1.0.0).
+Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification and build an [initial prototype](https://github.com/open-medicine-initiative/OpenMed/milestones/1.0.0).
 
 **(2) Platform Development Phase**  
 As soon as we have crowd-funded sufficient financial support we can focus more resources on development of algorithms, databases and their integration into a usable online platform. We will work with short development cycles and continuous deployment of our current code base. This will enable us to continuously test the platform with users from our community and gather valuable feedback from the community.
@@ -101,9 +100,9 @@ We are managing the different aspects of the project in distinct repositories.
 
 | Repository | Description |
 |:-----|:-----|
-|[Development](https://github.com/open-medicine-association/OpenMed/issues)| Code development, features and technology|
-|[Medical landscape](https://github.com/open-medicine-association/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
-|[organization](https://github.com/open-medicine-association/org)|Documents, financial statements and other stuff related to the organizations legal entity|
+|[Development](https://github.com/open-medicine-initiative/OpenMed/issues)| Code development, features and technology|
+|[Medical landscape](https://github.com/open-medicine-initiative/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
+|[organization](https://github.com/open-medicine-initiative/org)|Documents, financial statements and other stuff related to the organizations legal entity|
 
 <a name="contribute"></a>
 # Contribute
@@ -124,11 +123,11 @@ _Note: We are planning to crowd-fund salaries for all major positions but until 
 ___
 If you can not offer continuous support but still want to help out, check out our **[list of contributions](https://trello.com/b/I3o3m2Ix).** 
 
-You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-association/OpenMed/issues).
+You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-initiative/OpenMed/issues).
 
-You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/open-medicine-association/OpenMed/issues).
+You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/open-medicine-initiative/OpenMed/issues).
 
-If you are a developer, please check out our [issue list](https://github.com/open-medicine-association/OpenMed/labels/help-wanted).
+If you are a developer, please check out our [issue list](https://github.com/open-medicine-initiative/OpenMed/labels/help-wanted).
 ___
 
 <a name="contact"></a>
@@ -137,7 +136,7 @@ Currently, the project is based in Berlin - in an amazing, social co-working spa
 
 If you want to get in touch write us an email to `healthshare(at)posteo(dot)de`
 
-You can also visit our [Facebook page](https://www.facebook.com/pages/Open-Medicine-Association/782119521843216)
+You can also visit our [Facebook page](https://www.facebook.com/open.medicine.initiative)
 
 <a name="thank-you"></a>
 # Thank you!
