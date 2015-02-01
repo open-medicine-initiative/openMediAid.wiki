@@ -1,49 +1,53 @@
-OpenMed wants to help people to take better medical decisions by providing them with case-specific medical information. In order to do this, a concise and medically sound description of the case - also referred to as _[medical profiles](Medical-Profiles)_ - must be fed into the system. This description is created by the user her/himself using an interactive editor with text fields, drop-downs, drag & drop lists etc.
+OpenMed wants to help people take better medical decisions by providing them with case-specific medical information. This is done in a three-steps process that takes a description of a medical case (medical profile) as its input.
 
-However, an entry in a medical profile is not simply a piece of text but a combination of known medical concepts. In other words, what appears to be a textual description of a medical condition actually maps into a well-formed data model that allows aggregation and comparison with other users profiles.
+*(1) Case description*<br />
+Obviously, the knowledge discovery process must start with a description of the medical case for which relevant information is to be found. The creation of that description depends on a database of medical knowledge and an editor to provide guidance in this process.  
+*(2) Profile matching*<br />
+The first step matches the source profile (the given medical case) against a database of existing profiles in order to collect all profiles relevant to the case.  
+*(3) Profile exploration*<br />
+The matching profiles retrieved from the database contain information that is not present in the source profile, i.e. links to diseases, established treatments, statistics about treatments used by other patients, additional clinical evidence that is missing in the source profile.
 
-A detailed description of the core data model is presented in the page [Medical Data Model](Medical-Data-Model).
+## Medical knowledge
+All of the available medical knowledge is built from three major types of medical information all combined in one large interrelated model.
 
-## The technical aspect
-The two major features of OpenMed are the *automatic distribution of useful knowledge* within the networks of medical peers and the *generation of statistics* about possible causes and treatment of symptoms. To accomplish these two tasks OpenMed draws upon two distinct sources of information. 
+*(1) [Medical Concepts](Medical-Data-Model#medical-concepts)*<br />
+The foundation for any description of medical facts is a model of the core concepts of medicine like human physiology (anatomy, biochemistry), basic symptoms, measurables (antibody, blood sugar...). These models are created, supervised and evolved by teams of physicians.
 
-(1) Explicit [models of medical knowledge](Medical-Data-Model) provide facts about human physiology, [etiology](http://en.wikipedia.org/wiki/Etiology_%28medicine%29), symptoms and [signs](http://en.wikipedia.org/wiki/Medical_sign) of diseases, clinical tests and all sorts of treatments. They are a representation of the common medical knowledge - as applied by doctors in their everyday work. These models are created, supervised and evolved by teams of physicians.
-
-(2) Another form of medical knowledge is represented by [medical profiles](Medical-Profiles) - the individual cases of a disease as examples of how a medical condition emerges and develops. The entire set of profiles constitutes a rich pool of medical knowledge that can be analyzed algorithmically to find groups and subgroups of related profiles. There are different types of profiles collaboratively created and maintained by patients as well as physicians:
+*(2) [Medical Profiles](Medical-Data-Model#medical-profiles)*<br />
+A medical profile is a description of a medical case formulated in terms of the concepts provided by the framework of medical language. Each case is an example of how a syndrome or disease emerges and develops, optionally including environmental factors, history of treatment and family background. There are different types of profiles collaboratively created and maintained by patients as well as physicians:
 * [archetype profiles](Medical-Profiles#archetype-profiles) represent typical cases of medical conditions (as found in the books) and are defined and supervised by physicians
-* [patient's medical records](Medical-Profiles#patient-profiles) represent the individual cases of real people and are maintained by their owners 
-* [clustered profiles](Medical-Profiles#clustered-profiles) represent average cases extracted from groups of similar patients by machine learning algorithms
+* [patient profiles](Medical-Profiles#patient-profiles) represent the individual cases of real patients and are maintained by their owners 
+* [clustered profiles](Medical-Profiles#clustered-profiles) represent average cases built from groups of similar patients by machine learning algorithms
 
+*(3) [Medical Relations](Medical-Data-Model#medical-relations)*<br />
+A significant part of medical knowledge exists as relations between concepts, i.e. relations connect one specific concepts with another. For example, a description of a set of symptoms is associated with a disease, a specific symptom might frequently occur as a secondary symptom of another, a specific treatment is used to treat a symptom or cure a disease.
 
-For a given profile, the information that can be extracted using profile comparison are statistics about *(a) potential causes* for a medical condition *(b) medical examinations* to be taken to fill in missing pieces of information *(c) treatment options* and related statistics of benefits & risks.
+## Profile matching
+Profile matching is the process of finding related profiles for a given description of a medical case. It is based on a framework of distance metrics and a scoring model to rank matching results.
 
-In order to extract this information from a given set of medical records the algorithms need an understanding of what two distinct records have in common. In other words, they need knowledge about how to calculate the similarity between the different features of those records. This knowledge exists in the form of distance metrics. Distance metrics are the foundation for the automated formation of groups and subgroups of related medical profiles. Clever definition and continuous refinement of different kinds of distance metrics is a key success factor. [WIP]
+### Distance Metrics
+Distance metrics are a way of measuring similarity and as such provide a way of understanding what two distinct profiles have in common. Distance metrics are the foundation for the automated formation of groups and subgroups of related medical profiles. Clever definition and continuous refinement of different kinds of distance metrics is a key success factor. [WIP]
 
-(a) Identifying potential causes of a medical condition
+### Scoring Model
+[WIP]
 
-To find potential diagnoses for a new medical record, only profiles with an established diagnosis are included in the comparison process and resulting set of matches. Depending on the set of matches there are multiple scenarios.
+## Profile exploration
 
-The best possible scenario is to have a 100% match with an archetype profile and all other high ranking matches with individual patient or clustered profiles agreeing.  
-Another more likely scenario, is to have multiple high ranking matches sharing the same diagnosis and contra-indicating matches scoring very low.  
-Another scenario is to have multiple matches with different diagnosis that rank almost equally. In that situation it might be possible for the system to determine what kind of additional information is needed to get more specific matches.
+*Evaluating treatment options*<br />
+[WIP]
 
-(b) Suggestions about medical examinations
-It is common that a set of symptoms is not sufficiently specific to identify their cause with satisfying certainty. In a process called [differential diagnosis](Glossary#diagnosis) different medical examinations and tests are used to narrow down the set of potential causes. Each test results in a new medical fact about the patient such that the description of her/his case increases in specificity. Suggestions about useful medical examinations can be extracted from the medical data models as well as from archetype and clustered medical profiles.
+*Supporting differential diagnosis*<br />
+It is common that a set of symptoms is not sufficiently specific to identify their cause with satisfying certainty. In a process called [differential diagnosis](Glossary#diagnosis) different medical examinations and tests are used to narrow down the set of potential causes. Each test results in a new medical fact about the patient such that the description of her/his case increases in specificity.
 
+<a name="anamnesis"></a>
+## Anamnesis
+A concise, unambiguous and medically sound description of a medical case is constructed in terms of established medical terminology in a process called [anamnesis](http://en.wikipedia.org/wiki/Medical_history). The description is created with an interactive editor that can be used by non-experts to describe their condition. The editor provides guidance in the data collection process and helps to map textual descriptions into the underlying data model.
 
-(c) Finding treatment options
+Providing excellent guidance during the anamnestic process is essential for the correct functioning of the profile matching. Flawed descriptions of medical cases can not produce reliable matches with other profiles and can generate misleading information. 
 
-With or without diagnosis, there are always measures available to improve a patient's well being - changes in diet, exercise and physiotherapy, pharmaceuticals or herbal medicine. All of those are meant to alleviate or cure a person's symptoms. The choice between available treatments should be made according to evidence on their benefits and risks. Overall treatment benefit is measured as the average benefit of all patients who have tried and rated the treatment. More specific treatment benefit can be calculated for individual subgroups that have more in common with a particular case than the average of all patients (medical peers). 
+## Supervision and Evolution
+The available medical knowledge needs to continuously evolve and improve in quality. It is very unlikely that all the models, algorithms and other parts of the system will produce the expected results right from the beginning. Instead of trying to create a perfect system from scratch it is much more promising to build the possibility for evolution into its core. People need to be able to interact with it in order to add new information and adjust existing knowledge. Only if the system can learn from people may it be able to teach them.
 
-## The community process
 Smart technology alone will not solve the problem of providing medical advice. As important as the right technology is a healthy community process that allows people to participate in different roles - patients, general doctors, neurologists, software engineers etc. - providing distinct types of information and supervising different parts of the system.
 
 Information exchange and collaboration must be transparent such that everybody can get involved and understand how decisions have made. A community moderation system based on trust and reputation inspired by [stackexchange.com](http://blog.stackoverflow.com/2009/05/a-theory-of-moderation/) and wikipedia.org will help coordinate the efforts of larger groups of people.
-
-## Interactivity
-The available medical knowledge needs to continuously evolve and improve in quality. It is very unlikely that all the models, algorithms and other parts of the system will produce the expected results right from the beginning. Instead of trying to create a perfect system from scratch it is much more promising to build the possibility for evolution into its core. People need to be able to interact with it in order to add new information and adjust existing knowledge. Only if the system can learn from people may it be able to teach them.
-
-* excellent guidance when collecting information on individual cases ([anamnesis](http://en.wikipedia.org/wiki/Medical_history)). depending on the data entered by the user (medical context), the system will identify probably missing information or other ways to improve the profile
-* clustered profiles discovered by the system will are peer reviewed by physicians
-* users will have the possibility to provide feedback about the usefulness of the systems suggestions
-[WIP]
