@@ -1,10 +1,10 @@
 OpenMed wants to help people take better medical decisions by providing them with case-specific medical information. This is done in a three-steps process that takes a description of a medical case (medical profile) as its input.
 
-*(1) Case description*<br />
+*1. Case description*<br />
 Obviously, the knowledge discovery process must start with a description of the medical case for which relevant information is to be found. The creation of that description depends on a database of medical knowledge and an editor to provide guidance in this process.  
-*(2) Profile matching*<br />
-The first step matches the source profile (the given medical case) against a database of existing profiles in order to collect all profiles relevant to the case.  
-*(3) Profile exploration*<br />
+*2. Profile matching*<br />
+This step matches the source profile (the given medical case) against a database of existing profiles in order to collect all profiles relevant to the case.  
+*3. Profile exploration*<br />
 The matching profiles retrieved from the database contain information that is not present in the source profile, i.e. links to diseases, established treatments, statistics about treatments used by other patients, additional clinical evidence that is missing in the source profile.
 
 ## Medical knowledge
