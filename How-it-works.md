@@ -1,13 +1,13 @@
-OpenMed wants to help people take better medical decisions by providing them with case-specific medical information. This is done in a three-steps process that takes a description of a medical case (medical profile) as its input.
+OpenMed wants to help people take better medical decisions by providing them with case-specific medical information. This is done in a three-steps process that takes a description of a [medical case](Medical-Data-Model#medical-profile) as its input.
 
 *1. Case description*<br />
-Obviously, the knowledge discovery process must start with a description of the medical case for which relevant information is to be found. The creation of that description depends on a database of medical knowledge and an editor to provide guidance in this process.  
+The knowledge discovery process starts with a description of the medical case for which relevant information is to be found. The creation of that description depends on a database of medical knowledge and an editor to provide guidance in this process.  
 *2. Profile matching*<br />
-This step matches the source profile (the given medical case) against a database of existing profiles in order to collect all profiles relevant to the case.  
+This step matches the source profile (=> medical case) against a database of existing profiles in order to collect all profiles relevant to the case.  
 *3. Profile exploration*<br />
 The matching profiles retrieved from the database contain information that is not present in the source profile, i.e. links to diseases, established treatments, statistics about treatments used by other patients, additional clinical evidence that is missing in the source profile.
 
-## Medical knowledge
+## Medical knowledge 
 All of the available medical knowledge is built from three major types of medical information all combined in one large interrelated model.
 
 *(1) [Medical Concepts](Medical-Data-Model#medical-concepts)*<br />
@@ -15,20 +15,22 @@ The foundation for any description of medical facts is a model of the core conce
 
 *(2) [Medical Profiles](Medical-Data-Model#medical-profiles)*<br />
 A medical profile is a description of a medical case formulated in terms of the concepts provided by the framework of medical language. Each case is an example of how a syndrome or disease emerges and develops, optionally including environmental factors, history of treatment and family background. There are different types of profiles collaboratively created and maintained by patients as well as physicians:
-* [archetype profiles](Medical-Profiles#archetype-profiles) represent typical cases of medical conditions (as found in the books) and are defined and supervised by physicians
-* [patient profiles](Medical-Profiles#patient-profiles) represent the individual cases of real patients and are maintained by their owners 
-* [clustered profiles](Medical-Profiles#clustered-profiles) represent average cases built from groups of similar patients by machine learning algorithms
+* [archetype profiles](Medical-Data-Model#archetype-profiles) represent typical cases of medical conditions (as found in the books) and are defined and supervised by physicians
+* [patient profiles](Medical-Data-Model#patient-profiles) represent the individual cases of real patients and are maintained by their owners 
+* [clustered profiles](Medical-Data-Model#clustered-profiles) represent average cases built from groups of similar patients by machine learning algorithms
 
 *(3) [Medical Relations](Medical-Data-Model#medical-relations)*<br />
 A significant part of medical knowledge exists as relations between concepts, i.e. relations connect one specific concepts with another. For example, a description of a set of symptoms is associated with a disease, a specific symptom might frequently occur as a secondary symptom of another, a specific treatment is used to treat a symptom or cure a disease.
 
 ## Profile matching
-Profile matching is the process of finding related profiles for a given description of a medical case. It is based on a framework of distance metrics and a scoring model to rank matching results.
+Profile matching is the process of finding related profiles for a given description of a medical case. It is based on a framework of distance metrics and a scoring model to rank matching results. The matching algorithm takes two profiles and a set of distance metrics to compute a set of characteristic values used to rank the profiles similarity.
 
 ### Distance Metrics
-Distance metrics are a way of measuring similarity and as such provide a way of understanding what two distinct profiles have in common. Distance metrics are the foundation for the automated formation of groups and subgroups of related medical profiles. Clever definition and continuous refinement of different kinds of distance metrics is a key success factor. [WIP]
+The problem of measuring how much two profiles have in common can be decomposed into smaller computations of similarity based on the medical findings that make up each profile. This can be achieved with a function (distance metric) that takes two medical findings as its input and produces a real number describing their similarity. Applying a set of distance metrics to a pair of medical profiles will result in a set of aggregated values that describe the profiles overall similarity. A library of parametrizable distance metrics can be built over time and used to compose specialized notions of similarity. 
+[WIP]
 
 ### Scoring Model
+Distance metrics are used to produce sets of numbers as a representation of the profiles' similarity. A scoring model is used to associate each number with a weight in order to produce a more case specific notion of similarity.
 [WIP]
 
 ## Profile exploration
