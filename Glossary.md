@@ -29,3 +29,5 @@ A personal health record is much like any electronic health record but is manage
 A symptom is an identifiable sign of a certain medical condition (headache, joint-pain, nausea, skin irritation, itching, swelling, high blood pressure, low levels of blood sugar or insulin etc). Symptoms are described using a variable set of dimensions depending on the type of symptom (Location in body, Quantity/Intensity/Extension, Frequency, Duration). A specific symptom will have a number of synonyms.
 [TODO: this misses out on the difference between symptoms and signs]
 
+### Prevalence
+Prevalence is a statistical concept referring to the number of cases of a disease that are present in a particular population at a given time, whereas incidence refers to the number of new cases that develop in a given period of time.
