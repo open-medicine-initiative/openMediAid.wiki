@@ -1,4 +1,4 @@
-OpenMed is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors__ with an integrated wiki of medical knowledge combined __with tools for visualization and statistical analysis of medical data__. 
+OpenMed is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors with__ an integrated wiki of medical knowledge combined with tools for visualization and __statistical analysis of medical data__. 
 
 OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
 
@@ -28,18 +28,18 @@ The health care system suffers from various structural deficits for which soluti
 It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
-In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is much more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
+In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
 
 **Lack of transparency**<br />
 For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. <br />
-Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
+Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information in the internet is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
 
 **Lack of trust**<br />
 The lack of quality medical information is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
 
 **Lack of time**<br />
 Many doctors lament that they do not have sufficient time to spend on a single patient to give the care and attention that they feel would be appropriate. Like most of the patients they recognize the implications resulting from constant time pressure:<br />
-There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously. They leave without being fully informed, uncertain about what decision to take or whether to simply follow the single advice given to them. Even worse, humans err when under pressure and given medical advice might actually be wrong, misleading or excluding viable alternatives. 
+There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously, leave without being well informed, are uncertain about what decision to take or whether to simply follow their doctor's medical advice. Even worse, humans err when under pressure and given medical advice might actually be wrong, misleading or excluding viable alternatives. 
  
 **The passive patient**<br />
 Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.<br/>
@@ -63,12 +63,12 @@ An open medicine platform built on models of expert medical knowledge, open medi
 
 Moreover, the platform is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. The statistics are able to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications. The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
 
-> **The entire project is based on the following core values and principles as the foundation for its success.**
+> **We believe in the following core values and principles as the foundation for its success.**
 
 |![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
-| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build databases of medical knowledge and learning algorithms to make use of all documented patient experience. | We want to build free, non-profit medical services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
+| Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build databases of medical knowledge and learning algorithms to make use of all documented patient experience. | We want to build free, non-profit medical information services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
 |![Open Data](wiki/images/unlocked.png)|![OSS](wiki/images/oss.png)|
 |:-----------:|:-----------:|
@@ -86,13 +86,14 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 
 <a name="project-planning"></a>
 # Project plan & status
-The OpenMed project is a vision under active development but still in an early stage. All project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a  [high-level project plan](https://trello.com/b/tH1XBl7e) consisting of three phases:
+The OpenMed project is a vision under active development but still in an early stage - all parts, including this concept, are work in progress (WIP).  
+Project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a rough [project plan](https://trello.com/b/tH1XBl7e) consisting of three phases:
 
 **(1) Bootstrapping Phase**  
-Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification and build an [initial prototype](https://github.com/open-medicine-initiative/OpenMed/milestones/1.0.0).
+Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification, design data models, seed data and build an [initial prototype](https://github.com/open-medicine-initiative/OpenMed/milestones/1.0.0).
 
 **(2) Platform Development Phase**  
-As soon as we have crowd-funded sufficient financial support we can focus more resources on development of algorithms, databases and their integration into a usable online platform. We will work with short development cycles and continuous deployment of our current code base. This will enable us to continuously test the platform with users from our community and gather valuable feedback from the community.
+As soon as we have crowd-funded sufficient financial support we can focus more resources on the development of algorithms and user interface, crowd-source data collection and integration of all parts into a usable online platform. We will work with short development cycles and continuous deployment of our current code base to regularly gather feedback from the community.
 
 **(3) Public Beta Phase**  
 Eventually, we will have a platform and backend of data and algorithms that is stable enough to be used and tested by a larger community of patients and doctors. The coordination schemes for this phase need to be designed with experiences gathered from the first two phases. There will be specific needs arising during the platform development that are currently unpredictable.
@@ -104,7 +105,7 @@ We are managing the different aspects of the project in distinct repositories.
 |:-----|:-----|
 |[Development](https://github.com/open-medicine-initiative/OpenMed/issues)| Code development, features and technology|
 |[Medical landscape](https://github.com/open-medicine-initiative/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
-|[organization](https://github.com/open-medicine-initiative/org)|Documents, financial statements and other stuff related to the organizations legal entity|
+|[Open Medicine Initiative](https://github.com/open-medicine-initiative/org)|Documents, financial statements and other stuff related to the organizations legal entity|
 
 <a name="contribute"></a>
 # Contribute
@@ -123,20 +124,18 @@ We need people willing to continuously support the project. We are especially lo
 
 _Note: We are planning to crowd-fund salaries for all major positions but until we are, all support is purely volunteer._
 ___
-If you can not offer continuous support but still want to help out, check out our **[list of contributions](https://trello.com/b/I3o3m2Ix).** 
-
-You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-initiative/OpenMed/issues).
-
-You are a web-designer with some spare time? You know twitter bootstrap or a similar css framework. You want to design a logo? Please offer your contribution [here](https://github.com/open-medicine-initiative/OpenMed/issues).
+If you can not offer continuous support but still want to help out, check out our **[list of contributions](https://trello.com/b/I3o3m2Ix).** You can also become a member of our **board of advisors**.
 
 If you are a developer, please check out our [issue list](https://github.com/open-medicine-initiative/OpenMed/labels/help-wanted).
+
+You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-initiative/OpenMed/issues).
 ___
 
 <a name="contact"></a>
 # Contact
-Currently, the project is based in Berlin - in an amazing, social co-working space called [ThinkFarm](http://thinkfarm.de/).
+Currently, the project is based in Berlin - in an amazing, ecosocial co-working space called [Thinkfarm](http://thinkfarm.de/). You can come for a visit almost any time.
 
-If you want to get in touch write us an email to `healthshare(at)posteo(dot)de`
+If you want to get in touch write an email to `healthshare(at)posteo(dot)de`
 
 You can also visit our [Facebook page](https://www.facebook.com/open.medicine.initiative)
 
@@ -148,7 +147,7 @@ We are using great, free tools and open source software to accomplish our missio
 Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork repositories to contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - everything is accessible and open source right from the beginning. Thank you github!<br />
 
 ###Trello
-Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can colloaborate. The basic account is free of charge - which is great. Thank you Trello!
+Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can colloborate. The basic account is free of charge - which is great. Thank you Trello!
 
 <a name="license"></a>
 # License
