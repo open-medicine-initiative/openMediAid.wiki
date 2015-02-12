@@ -3,12 +3,12 @@ OpenMed is a collaborative, __non-profit__, open medicine platform that offers g
 OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
 
 ***
-_Patients can use OpenMed to:_
-* Collect, visualize and search all their medical data in one place
-* Find, connect with and learn from similar patients (medical peer groups)
-* Explore and contribute to statistics on benefits & risks of treatments
-* Stay informed about updates/progress in their network of peers
-* Anonymously share their own data and knowledge to help others on their way
+_As a patient you can use OpenMed to:_
+* Collect, visualize and search all your medical data in one place
+* Find, connect with and learn from patients who are just like you (medical peer groups)
+* Explore statistics on symptoms, diseases and treatments and learn about all your options
+* Stay informed about updates/progress in your network of peers
+* Anonymously share your medical data and knowledge to help others on their way
 
 ***
 _Doctors can use OpenMed to:_
@@ -28,7 +28,7 @@ The health care system suffers from various structural deficits for which soluti
 It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
-In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
+In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue. Pharma industries have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
 
 **Lack of transparency**<br />
 For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. <br />
@@ -135,7 +135,7 @@ ___
 # Contact
 Currently, the project is based in Berlin - in an amazing, ecosocial co-working space called [Thinkfarm](http://thinkfarm.de/). You can come for a visit almost any time.
 
-If you want to get in touch write an email to `healthshare(at)posteo(dot)de`
+If you want to get in touch write an email to `openmed(at)posteo(dot)de`
 
 You can also visit our [Facebook page](https://www.facebook.com/open.medicine.initiative)
 
