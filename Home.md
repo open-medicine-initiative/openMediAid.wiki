@@ -4,12 +4,12 @@ OpenMed follows a __crowdsourced and data-driven__ approach to __medical decisio
 
 ***
 _As a patient you can use OpenMed to:_
-* Collect, visualize and search all your medical data in one place
-* Find, connect with and learn from patients who are just like you (medical peer groups)
-* Explore statistics on symptoms, diseases and treatments
-  * Learn about all your options
-  * Zoom into groups of patients who match your own condition
-* Stay informed about updates/progress in your network of peers
+* Collect, _visualize and search_ all your _medical data_ in one place
+* Find, connect with and _learn from patients_ who are just like you 
+* _Explore statistics_ on symptoms, diseases and treatments
+  * Learn about all treatment options relevant to your condition
+  * Zoom into groups of similar patients (medical peer groups)
+* _Stay informed_ about updates/progress in your network of peers
 * Anonymously share your medical data and knowledge to help others on their way
 
 ***
