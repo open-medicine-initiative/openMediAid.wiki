@@ -9,7 +9,6 @@
 * [Better Medical Decisions](Mission-Statement#speed-up-decision-making)
 * [Patient Empowerment](Mission-Statement#patient-empowerment)
 * [Information Transparency](Mission-Statement#open-access-medical-information)
-* [Non-profit Health Care](Mission-Statement#community-based-health-care)
 
 ***
 **[Frequently Asked Questions](FAQ)**
