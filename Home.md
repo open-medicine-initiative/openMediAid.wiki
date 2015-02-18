@@ -30,10 +30,11 @@ The health care system suffers from various structural deficits for which soluti
 It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
-In the field of health care, profit-oriented markets are unsuitable drivers for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue. Pharma industries have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
+Profit-oriented markets are often unsuitable environments for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue. Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
 
 **Lack of transparency**<br />
-For-Profit health service/product providers also have considerably low interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. <br />
+For-Profit health service/product providers also tend to have lower interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. 
+
 Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information in the internet is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
 
 **Lack of trust**<br />
