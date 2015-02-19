@@ -1,8 +1,9 @@
-The medical data model is a vast network of medical concepts, terminology, diagnostic knowledge. It can be conceptually separated into distinct, overlapping sections (indicated by the encompassing rectangles). Each section contains a set of interconnected entities which map the main concepts of that section.
-> Note: The notation used shares the semantics with UML class diagrams
+The medical data model provides the building blocks for descriptions of medical conditions of patients, epidemiology and pathology of diseases as well as other diagnostic knowledge. It allows a clear description of human physiology, body functions, symptoms and all the meaningful relations between them.
+It gives structure to patients medical data and is the basis for comparison and classification of different medical profiles. 
+
 
 [![First draft of medical data model](images/medical-data-model.jpg)](images/medical-data-model.jpg)
-
+> Note: The notation used shares some semantics with UML class diagrams
 
 <a name="medical-concepts"></a>
 ##Medical Language
