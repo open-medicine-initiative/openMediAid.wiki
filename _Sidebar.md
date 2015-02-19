@@ -13,7 +13,7 @@
 ***
 **[Frequently Asked Questions](FAQ)**
 * [What about data privacy?](FAQ#data-privacy)
-* [Is crowd-sourced health care possible?](FAQ#can-this-be-done)
+* [Can this be done?](FAQ#can-this-be-done)
 * [Isn't self-diagnosis dangerous?](FAQ#dangers-of-self-diagnosis)
 
 ***
