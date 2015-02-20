@@ -1,11 +1,11 @@
 OpenMed is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors with__ an integrated wiki of medical knowledge combined with tools for visualization and __statistical analysis of medical data__. 
 
-OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open medical data, machine learning and open databases of peer-reviewed medical knowledge.
+OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open data, machine learning and databases of peer-reviewed medical knowledge.
 
 ***
 _As a patient you can use OpenMed to:_
 * Collect, _visualize and search_ all your _medical data_ in one place
-* Find, connect with and _learn from patients_ who are just like you 
+* Find, connect with and _learn from patients_ who are like you
 * _Explore statistics_ on symptoms, diseases and treatments
   * Learn about all treatment options relevant to your condition
   * Zoom into groups of similar patients (medical peer groups)
@@ -30,7 +30,7 @@ The health care system suffers from various structural deficits for which soluti
 It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
-Profit-oriented markets are often unsuitable environments for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue. Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
+Profit-oriented markets are often unsuitable environments for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.[1](#references) 
 
 **Lack of transparency**<br />
 For-Profit health service/product providers also tend to have lower interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. 
@@ -38,7 +38,7 @@ For-Profit health service/product providers also tend to have lower interest in 
 Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information in the internet is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
 
 **Lack of trust**<br />
-The lack of quality medical information is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
+The lack of high quality medical information is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
 
 **Lack of time**<br />
 Many doctors lament that they do not have sufficient time to spend on a single patient to give the care and attention that they feel would be appropriate. Like most of the patients they recognize the implications resulting from constant time pressure:<br />
@@ -46,7 +46,7 @@ There is not enough room for discussions, explanations or cooperative decision m
  
 **The passive patient**<br />
 Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.<br/>
-Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. This accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
+Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. Their accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
 
 After all, **medicine is an empirical science** and as such medical decisions should be based on knowledge and evidence generated from patient data.
 
@@ -56,15 +56,17 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__
+The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:
 
 An open medicine platform built on models of expert medical knowledge, open medical data and machine learning. It will be transparent about its data and algorithms, empower patients to be active agents in medical decision making and knowledge building, save research time for both patients and doctors, be trustworthy with a non-profit community that has not conflict of interest.
 
 **Patients** anonymously share their medical data and document their progress, personal insights and expertise on their condition.<br />
 **Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
-**Together** they create a transparent community aiming to provide case-specific medical information and advice based on evidence. A community that helps patients to be aware of every option and piece of information relevant to their medical condition.
+**Together** they create a software platform able to provide case-specific medical information and advice backed by data. They create community able to help patients to be aware of all the options and pieces of information relevant to their medical condition.
 
-Moreover, the platform is powered by **people AND machines**. Supervised learning algorithms work tirelessly to filter, classify and prepare information aggregated from the pool of health records and medical knowledge bases. These algorithms generate case-specific statistical information about relevant symptoms, diseases, treatments or clinical tests. The statistics are able to guide users when assessing effectiveness of treatments, as well as alert them to potential risks, such as experienced side-effects or surgery complications. The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
+Moreover, OpenMed is powered by **people AND machines**.  
+Supervised learning algorithms work tirelessly to filter, classify and prepare information from the pool of medical profiles. Incoming medical data is continuously incorporated into the case-specific clusters and statistics on symptoms, diseases, treatments and clinical tests.  
+The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
 
 > **We believe in the following core values and principles as the foundation for its success.**
 
@@ -90,7 +92,7 @@ Moreover, the platform is powered by **people AND machines**. Supervised learnin
 <a name="project-planning"></a>
 # Project plan & status
 The OpenMed project is a vision under active development but still in an early stage - all parts, including this concept, are work in progress (WIP).  
-Project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a rough [project plan](https://trello.com/b/tH1XBl7e) consisting of three phases:
+Project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a rough project plan consisting of three phases:
 
 **(1) Bootstrapping Phase**  
 Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification, design data models, seed data and build an [initial prototype](https://github.com/open-medicine-initiative/OpenMed/milestones/1.0.0).
@@ -144,14 +146,21 @@ You can also visit our [Facebook page](https://www.facebook.com/open.medicine.in
 
 <a name="thank-you"></a>
 # Thank you!
-We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who have donate their time to build them.
+We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who donate their time to build them. We also received contributions from businesses wanting to support the project.
 
-###github
-Github was chosen as a suitable home for the project because it promotes the idea of collaboration - everybody can fork repositories to contribute code or even start her/his own project with it. Github offers code management and [issue tracking](https://guides.github.com/features/issues/index.html), a wiki and static site hosting - everything is accessible and open source right from the beginning. Thank you github!<br />
+![Github](wiki/images/hallofame/github.png)![Github](wiki/images/hallofame/octocat.jpg)
+We love Github because it promotes the idea of collaboration. Everybody can fork repositories to contribute code or even start her/his own project with it. Everything is accessible and open source right from the beginning. Thank you github!<br />
 
-###Trello
-Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can colloborate. The basic account is free of charge - which is great. Thank you Trello!
+![Trello](wiki/images/hallofame/trello.png)
+Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can collaborate. The basic account is free of charge - which is great. Thank you Trello!
+
+![manitu](wiki/images/hallofame/manitu.gif)
+[Manitu](www.manitu.de) is a professional hosting provider based in Germany. They like to support non-profit projects and take social and ecological responsibility seriously. Manitu has donated a powerful root server to host the projects infrastructure. Thank you manitu!
 
 <a name="license"></a>
 # License
-An appropriate license still needs to be found. It will most likely be a creative commons license that prohibits use in commercial ways but does not restrict use otherwise.
+An appropriate license has not yet been selected. It will most likely be a creative commons license that prohibits use in commercial ways but does not restrict use otherwise ([CC-BY-SA](https://creativecommons.org/licenses/by-sa/3.0/)).
+
+<a name="references"></a>
+# Footnotes
+[1] Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
