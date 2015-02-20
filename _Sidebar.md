@@ -1,8 +1,7 @@
 **[General](Home)**
 * [OpenMed Explained](How-it-works)
+* [Structuring Medical Data](Medical-Data-Model)
 * [Project Plan & Status](Home#project-planning)
-* [Models of Medical Data](Medical-Data-Model)
-* [How OpenMed is different](FAQ#how-we-make-a-difference)
 
 ***
 **[Mission Statement](Mission-Statement)**
