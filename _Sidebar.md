@@ -1,7 +1,8 @@
 **[General](Home)**
 * [OpenMed Explained](How-it-works)
+* [Features](Features)
 * [Personal Medical Profile](Medical-Profiles)
-* [Models of Medical Data](Medical-Data-Model)
+* [Medical Data Model](Medical-Data-Model)
 * [Project Plan & Status](Home#project-planning)
 
 ***
@@ -13,7 +14,7 @@
 
 ***
 **[Challenges](Challenges)**
-* [Crowdsourced data collection](Challenges#data-collection)
+* [Data collection](Challenges#data-collection)
 * [Data verification](Challenges#data-verification)
 * [User Interface](Challenges#ui)
 
