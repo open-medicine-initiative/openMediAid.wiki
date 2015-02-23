@@ -1,5 +1,6 @@
+<a name="data-collection"></a>
 ## Data collection
-Large sets of real patient data is a prerequisite for the machine learning to function properly. The quality of clustered profiles depends on the size of the samples used to generate the profile.
+Large sets of real patient data is a prerequisite for the machine learning to function properly. The quality of clustered profiles depends on the size of the samples used to generate the profile. 
 
 Sources for patient profiles:
 + Patients themselves. Will take a while until patients submit quality data.
@@ -9,8 +10,9 @@ Sources for patient profiles:
   + establishing helpdesks for patients to have their record digitized
 
 Starting without patient profiles:
-Archetype profiles can be defined based on existing literature (books of medical knowledge), (meta-)studies and databases
+Archetype profiles can be defined based on existing literature (books of medical knowledge), (meta-)studies and databases.
 
+<a name="data-quality"></a>
 ## Data quality
 Data quality will be a primary issue in running an open medical information platform where everybody can enter data and as such has an influence on the functions working with that data. To protect against fraud or data corruption it should be ensured that
 * a medical profile belongs to a real person and only one profile per person is available
@@ -29,6 +31,10 @@ Other factors that influence data quality:
 +  Internationalization and handling of synonyms as well as ambiguous terms
 + Striving towards complete profiles
 + Flexible data model that can evolve with growing data and requirements
+
+<a name="ui"></a>
+## User Interface
+Providing excellent guidance during this process is essential for the correct functioning of the profile matching. Flawed descriptions of medical cases can not produce reliable matches with other profiles and can generate misleading information. 
 
 ## Supervision and Evolution
 The available medical knowledge needs to continuously evolve and improve in quality. It is very unlikely that all the models, algorithms and other parts of the system will produce the expected results right from the beginning. Instead of trying to create a perfect system from scratch it is much more promising to build the possibility for evolution into its core. People need to be able to interact with it in order to add new information and adjust existing knowledge. Only if the system can learn from people may it be able to teach them.
