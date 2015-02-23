@@ -1,13 +1,21 @@
 **[General](Home)**
 * [OpenMed Explained](How-it-works)
-* [Structuring Medical Data](Medical-Data-Model)
+* [Personal Medical Profile](Medical-Profiles)
+* [Models of Medical Data](Medical-Data-Model)
 * [Project Plan & Status](Home#project-planning)
 
 ***
 **[Mission Statement](Mission-Statement)**
 * [Better Medical Decisions](Mission-Statement#speed-up-decision-making)
 * [Patient Empowerment](Mission-Statement#patient-empowerment)
-* [Information Transparency](Mission-Statement#open-access-medical-information)
+* [Promote what helps](Mission-Statement#open-access-medical-information)
+* [Transparency](Mission-Statement#open-access-medical-information)
+
+***
+**[Challenges](Challenges)**
+* [Crowdsourced data collection](Challenges#data-collection)
+* [Data verification](Challenges#data-verification)
+* [User Interface](Challenges#ui)
 
 ***
 **[Frequently Asked Questions](FAQ)**
