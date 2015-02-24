@@ -22,10 +22,12 @@ The medical language contains classifiers for human physiology, scales for quant
 <a name="core-model"></a>
 ## The core model
 [![Core model](resources/mdm-core.png)](resources/mdm-core.png)
-|Entity|Description|Examples|
-|:-----|:----------:|------:|
-|Medical Finding|Description of any detectable medical fact about a patient -  a perceived symptom or result of clinical exam, laboratory measurement etc. Anything relevant to describe health situation of a patient. Many facts about the human body can be measured using laboratory tests or clinical examinations. |blood glucose level of X mmol/L <br /> antibody of streptococcus <br /> erythrocite sedimentation rate|
-|Symptom|Many dysfunctions and changes in health are directly perceivable [only] by the patient.|chronic hip pain <br /> severe regular headaches <br /> itching skin rash|
-|Therapeutic Means|Any means to alleviate the symptoms or treat the causes of a disease|herbal medicine <br /> physical exercise <br /> diet <br /> drugs <br /> surgery|
+
+[WIP]
+### Medical Finding
+Description of any detectable medical fact about a patient - a perceived symptom or result of clinical exam, laboratory measurement etc. Anything relevant to describe health situation of a patient. Many facts about the human body can be measured using laboratory tests or clinical examinations. Examples:  
++ blood glucose level of X mmol/L
++ antibody of streptococcus
++ erythrocite sedimentation rate
 
 
