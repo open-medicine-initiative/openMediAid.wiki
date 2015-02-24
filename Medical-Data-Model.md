@@ -2,8 +2,9 @@ Descriptions of medical concepts may very from person to person (even among expe
 
 The medical data model provides this building block for descriptions of medical conditions of patients, epidemiology and pathology of diseases as well as other diagnostic knowledge. It is a formalization of the medical domain containing aspects of human physiology, body functions, symptoms and all the meaningful relations between them. It is used to give structure to patients medical data and is the basis for comparison and classification of different medical profiles.
 
-[![Core model](resources/mdm-core.png)](resources/mdm-core.png)
-> Note: This diagram shows only the core of the data model. The full model can be found at the end of this page.
+[![Full model](resources/mdm-full.png)](resources/mdm-full.png)
+
+> Note: This diagram is a conceptual representation that is neither complete nor following an exact notation or formalism.
 
 <a name="medical-language"></a>
 ##Medical Language
@@ -20,7 +21,7 @@ The medical language contains classifiers for human physiology, scales for quant
 
 <a name="core-model"></a>
 ## The core model
-
+[![Core model](resources/mdm-core.png)](resources/mdm-core.png)
 |Entity|Description|Examples|
 |:-----|:----------:|------:|
 |Medical Finding|Description of any detectable medical fact about a patient -  a perceived symptom or result of clinical exam, laboratory measurement etc. Anything relevant to describe health situation of a patient. Many facts about the human body can be measured using laboratory tests or clinical examinations. |blood glucose level of X mmol/L <br /> antibody of streptococcus <br /> erythrocite sedimentation rate|
@@ -28,4 +29,3 @@ The medical language contains classifiers for human physiology, scales for quant
 |Therapeutic Means|Any means to alleviate the symptoms or treat the causes of a disease|herbal medicine <br /> physical exercise <br /> diet <br /> drugs <br /> surgery|
 
 
-[![Full model](resources/mdm-full.png)](resources/mdm-full.png)
