@@ -1,7 +1,7 @@
 **[General](Home)**
-* [OpenMed Explained](How-it-works)
 * [Features](Features)
-* [Personal Medical Profile](Medical-Profiles)
+* [How it works](How-it-works)
+* [Medical Profiles](Medical-Profiles)
 * [Medical Data Model](Medical-Data-Model)
 * [Project Plan & Status](Home#project-planning)
 
@@ -9,7 +9,7 @@
 **[Mission Statement](Mission-Statement)**
 * [Better Medical Decisions](Mission-Statement#speed-up-decision-making)
 * [Patient Empowerment](Mission-Statement#patient-empowerment)
-* [Promote what helps](Mission-Statement#open-access-medical-information)
+* [Promote what helps](Mission-Statement#following-evidence)
 * [Transparency](Mission-Statement#open-access-medical-information)
 
 ***
