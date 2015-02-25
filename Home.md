@@ -87,7 +87,7 @@ The algorithms also connect patients with similar profiles to form peer groups w
 
 |Read more about...|
 |:---------------:| 
-| [How it works](How-it-works) \| [Mission statement](Mission-Statement) \| [Machine Learning](Machine-Learning) \| [Big data](http://en.wikipedia.org/wiki/Big_data) \| [Recommender system](Recommender-System) \| [eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) |
+| [How it works](How-it-works) \| [Recommender system](Recommender-System) \| [eHealth](http://en.wikipedia.org/wiki/EHealth) \| [Patient Participation](http://en.wikipedia.org/wiki/Patient_participation) |
 
 <a name="project-planning"></a>
 # Project plan & status
