@@ -1,10 +1,10 @@
 <a name="personal-medical-profile"></a>
 ## Personal Medical Profile
-A most fundamental feature offered by OpenMed is the management of medical data in form of [medical profiles](Medical-Profiles). A medical profile is a container for health information that describes a medical case. It can be owned by a real patient or a virtual agent of the system. It can be used in search queries for similar cases or other relevant medical information. 
+A most fundamental feature offered by OpenMed is the management of medical data in form of [medical profiles](Medical-Profiles). A medical profile is a container for health information that **describes a medical case**. It can be owned by a real patient or a virtual agent of the system. It can be used in search queries for similar cases or other relevant medical information. 
 
-For patients a medical profile is similar to a health record: it describes their medical history and current situation in terms of symptoms, clinical findings, diagnosis and other types of medical information.
+For patients a medical profile is similar to a **[personal health record](Glossary#phr)**: it describes their medical history and current situation in terms of symptoms, clinical findings, diagnosis and other types of medical information.
 
-A medical profile can be searched, sorted, rearranged and viewed from different angles. Support with data collection can help to track development of symptoms over time. Data can be visualized in charts to detect correlations and other patterns between symptoms and treatments.
+A medical profile can be searched, sorted, rearranged and viewed from different angles. Smart guidance with data collection can help to track development of symptoms over time. Data can be visualized in charts to detect correlations and other patterns between symptoms and treatments.
  
 Important information can be grouped into clinical fact sheets providing concise overviews over medical conditions. 
 
