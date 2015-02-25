@@ -33,7 +33,7 @@ Medical information in the internet is mostly of average or poor quality. It is 
 
 OpenMed aims to improve this situation with structured data models, expert reviews, community moderators and by providing as much statistical data as possible.
 
-<a name="evidence-based-medicine"></a>
+<a name="following-evidence"></a>
 > **Focus on what helps**
 
 Many areas of public health care are influenced by financial interests of the pharmaceutical / medical industry. Potential for profit may determine which medical areas are primarily researched. This in turn defines which kinds of treatment are backed-up with empirical data, recommended by doctors and covered by health care providers.
