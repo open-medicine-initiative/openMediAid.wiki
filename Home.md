@@ -20,7 +20,7 @@ _Doctors can use OpenMed to:_
 * Collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 ***
-| We need support!  |
+| We need your help!  |
 |:--------------:|
 |_The OpenMed project is still in early planning and prototyping phase_|
 |Read about the **[project status](#project-planning)** and how to **[contribute](#contribute)**.|
@@ -30,21 +30,23 @@ The health care system suffers from various structural deficits for which soluti
 It relies too much on a small group of experts, expensive medical infrastructure and profit-oriented companies to provide medical services to a continuously growing number of people. More specifically:
 
 **Conflict of interest**<br />
-Profit-oriented markets are often unsuitable environments for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.[1](#references) 
+Profit-oriented markets are often unsuitable environments for creating simple and cost efficient medical solutions. From a shareholders point of view it is more attractive to make a patient become a long-term consumer of medical services/products instead of a one-time customer - after all, life-long treatment of symptoms generates constant revenue.
 
-**Lack of transparency**<br />
-For-Profit health service/product providers also tend to have lower interest in the transparency of health care markets because well informed patients are likely to adapt a more defensive consumption strategy. Evaluations of risks & benefits of various treatments, for example, have repeatedly shown their net usefulness to be very low. 
+Financial interests have considerable influence on the quality and outcome of medical research.\[[1](#references)\] 
 
-Furthermore, medical knowledge bases are usually commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information in the internet is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
+For-Profit health service/product providers also tend to have lower interest in the transparency of health care markets \[[2](#references)\] because well informed patients are likely to adapt a more defensive consumption strategy. 
+
+**Lack of information**<br />
+Unfortunately, most of the existing medical knowledge bases are commercial and protected by pay-walls. Too little effort is made to integrate the various sources of information, leading to the typical problems of *information silos*. Publicly available medical information in the internet is mostly unstructured, opinionated, difficult to verify and rarely references empirical data.
 
 **Lack of trust**<br />
 The lack of high quality medical information is intensified by the strict data protection policies that make it difficult for doctors, hospitals and other institutions to share patient's medical data. These policies are a consequence of the growing distrust towards industries and state institutions to use data for the benefit of people instead of money making or surveillance.
 
 **Lack of time**<br />
-Many doctors lament that they do not have sufficient time to spend on a single patient to give the care and attention that they feel would be appropriate. Like most of the patients they recognize the implications resulting from constant time pressure:<br />
-There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously, leave without being well informed, are uncertain about what decision to take or whether to simply follow their doctor's medical advice. Even worse, humans err when under pressure and given medical advice might actually be wrong, misleading or excluding viable alternatives. 
+Many doctors lament that they do not have sufficient time to spend on a single patient and recognize the implications of this constant time pressure:<br />
+There is not enough room for discussions, explanations or cooperative decision making. Patients regularly don't feel taken seriously, leave without being well informed, are uncertain about what decision to take or whether to follow their doctor's medical advice. Even worse, humans err when under pressure and given medical advice might actually be wrong, misleading or excluding viable alternatives. 
  
-**The passive patient**<br />
+**The patient - an underestimated resource**<br />
 Another major problem is that the patient is not recognized as an active agent in her/his recovery. Patients consult doctors, undergo clinical examinations and treatments and research for relevant medical information.<br/>
 Many patients become skilled and knowledgeable about the different aspects of their condition and usually end up with an extensive record of medical data. Their accumulated knowledge and medical records are invaluable sources of information for other people with similar health problems. It may save them time, money and suffering if appropriate diagnosis or treatment can be found more quickly.
 
@@ -163,4 +165,9 @@ An appropriate license has not yet been selected. It will most likely be a creat
 
 <a name="references"></a>
 # Footnotes
-[1] Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm).
+[1] Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm)  
+> [2] [Pharmaceutical industry sponsorship and research outcome and quality: systematic review](http://www.bmj.com/content/326/7400/1167)
+> Conclusion: Systematic bias favours products which are made by the company funding the research [...].
+
+[3] [The scandal of poor medical research](The scandal of poor medical research)
+[4] [Reporting bias of medical research](http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf)
