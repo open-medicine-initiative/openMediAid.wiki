@@ -1,7 +1,7 @@
 > **I not only use all the brains that I have, but all that I can borrow.**<br />
 > \- _Woodrow Wilson_
 
-The creation, maintenance and future development of OpenMed is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. OpenMed is not a project of a single person, not even a few hundred. As the target audience includes millions of people, OpenMed's success will be based on the participation of a large and diverse group of volunteers.
+The creation, maintenance and future development of MediAid is a crowd-sourced process, in other words it is the responsibility of all people who collaborate in the project. MediAid is not a project of a single person, not even a few hundred. As the target audience includes millions of people, MediAid's success will be based on the participation of a large and diverse group of volunteers.
 
 ## But what is crowdsourcing?
 [Crowdsourcing](http://en.wikipedia.org/wiki/Crowdsourcing) is a combination of the words *crowd* and *outsourcing*. 

@@ -26,10 +26,10 @@
 
 ***
 **[Contribute](Home#contribute)**
-* [Code](https://github.com/open-medicine-initiative/OpenMed)
-* [Developer documentation](http://open-medicine-initiative.github.io/OpenMed/)
+* [Code](https://github.com/open-medicine-initiative/openmediaid)
+* [Developer documentation](http://open-medicine-initiative.github.io/openmediaid/)
 
 ***
 **[Contact](Home#contact)**
-* [OpenMed Team](About-us#core-team)
+* [openMediAid Team](About-us#core-team)
 * [Board of advisors](About-us#board-of-advisors)

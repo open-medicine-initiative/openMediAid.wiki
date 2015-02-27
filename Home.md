@@ -3,7 +3,7 @@ openMediAid is a collaborative, __non-profit__, open medicine platform that offe
 MediAid follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open data, machine learning and databases of peer-reviewed medical knowledge.
 
 ***
-_As a patient you can use OpenMed to:_
+_As a patient you can use MediAid to:_
 * Collect, _visualize and search_ all your _medical data_ in one place
 * Find, connect with and _learn from patients_ who are like you
 * _Explore statistics_ on symptoms, diseases and treatments
@@ -13,7 +13,7 @@ _As a patient you can use OpenMed to:_
 * Anonymously share your medical data and knowledge to help others on their way
 
 ***
-_Doctors can use OpenMed to:_
+_Doctors can use MediAid to:_
 * Explore statistics on symptoms and diseases to help with differential diagnosis
 * Evaluate statistics on benefits & risks of treatments for different groups of patients
 * Tap into the expertise of other doctors to get a second opinion on medical cases
@@ -22,7 +22,7 @@ _Doctors can use OpenMed to:_
 ***
 | We need your help!  |
 |:--------------:|
-|_The OpenMed project is still in early planning and prototyping phase_|
+|_The MediAid project is still in early planning and prototyping phase_|
 |Read about the **[project status](#project-planning)** and how to **[contribute](#contribute)**.|
 
 # Missed opportunities in health care
@@ -58,7 +58,7 @@ After all, **medicine is an empirical science** and as such medical decisions sh
 > **...under the right circumstances, groups are remarkably intelligent, and are often smarter than the smartest people in them’... wisdom of crowds is derived not from averaging solutions, but from aggregating them.** <br />
 > \- _Surowiecki, J. (2004) The Wisdom of Crowds_
 
-The idea of OpenMed is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:
+The idea of MediAid is to __[crowdsource](Crowdsourcing)__ the development, operation and evolution of a non-profit, __[Medical Decision Support System](Glossary#mdss)__:
 
 An open medicine platform built on models of expert medical knowledge, open medical data and machine learning. It will be transparent about its data and algorithms, empower patients to be active agents in medical decision making and knowledge building, save research time for both patients and doctors, be trustworthy with a non-profit community that has not conflict of interest.
 
@@ -66,7 +66,7 @@ An open medicine platform built on models of expert medical knowledge, open medi
 **Doctors** share their medical expertise, peer-review data and supervise computer-aided knowledge discovery.<br />
 **Together** they create a software platform able to provide case-specific medical information and advice backed by data. They create community able to help patients to be aware of all the options and pieces of information relevant to their medical condition.
 
-Moreover, OpenMed is powered by **people AND machines**.  
+Moreover, MediAid is powered by **people AND machines**.  
 Supervised learning algorithms work tirelessly to filter, classify and prepare information from the pool of medical profiles. Incoming medical data is continuously incorporated into the case-specific clusters and statistics on symptoms, diseases, treatments and clinical tests.  
 The algorithms also connect patients with similar profiles to form peer groups wherein relevant discoveries of individual patients are automatically distributed to all their peers.
 
@@ -93,11 +93,11 @@ The algorithms also connect patients with similar profiles to form peer groups w
 
 <a name="project-planning"></a>
 # Project plan & status
-The OpenMed project is a vision under active development but still in an early stage - all parts, including this concept, are work in progress (WIP).  
+The MediAid project is a vision under active development but still in an early stage - all parts, including this concept, are work in progress (WIP).  
 Project planning and code development is done in public spaces so that everybody can see what is happening and get involved. There is a rough project plan consisting of three phases:
 
 **(1) Bootstrapping Phase**  
-Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification, design data models, seed data and build an [initial prototype](https://github.com/open-medicine-initiative/OpenMed/milestones/1.0.0).
+Bootstrapping the project means to summon the basic infrastructure (team, community, IT and other resources) and to design a first product specification. We are founding the non-profit [Open Medicine Initiative](http://www.open-medicine-initiative.org) - the official legal entity to coordinate the project. We will [grow our team](#join-the-force) and a community of supporters, build IT infrastructure, campaign for financial support (mainly via crowd-funding), dive into feature specification, design data models, seed data and build an [initial prototype](https://github.com/open-medicine-initiative/MediAid/milestones/1.0.0).
 
 **(2) Platform Development Phase**  
 As soon as we have crowd-funded sufficient financial support we can focus more resources on the development of algorithms and user interface, crowd-source data collection and integration of all parts into a usable online platform. We will work with short development cycles and continuous deployment of our current code base to regularly gather feedback from the community.
@@ -110,7 +110,7 @@ We are managing the different aspects of the project in distinct repositories.
 
 | Repository | Description |
 |:-----|:-----|
-|[Development](https://github.com/open-medicine-initiative/OpenMed/issues)| Code development, features and technology|
+|[Development](https://github.com/open-medicine-initiative/MediAid/issues)| Code development, features and technology|
 |[Medical landscape](https://github.com/open-medicine-initiative/landscapes-of-medicine/issues)|Research on medical data, services, health providers|
 |[Open Medicine Initiative](https://github.com/open-medicine-initiative/org)|Documents, financial statements and other stuff related to the organizations legal entity|
 
@@ -119,7 +119,7 @@ We are managing the different aspects of the project in distinct repositories.
 > **I not only use all the brains that I have, but all that I can borrow.**<br />
 > \- _Woodrow Wilson_
 
-OpenMed is a crowd-sourced project - it is **built with** the support of **a community of volunteers**. 
+MediAid is a crowd-sourced project - it is **built with** the support of **a community of volunteers**. 
 <a name="join-the-force"></a>
 We need people willing to continuously support the project. We are especially looking for expertise in
 * [Diagnosis & Treatment of Disease](https://trello.com/c/hEJSd4Ta)
@@ -133,16 +133,16 @@ _Note: We are planning to crowd-fund salaries for all major positions but until 
 ___
 If you can not offer continuous support but still want to help out, check out our **[list of contributions](https://trello.com/b/I3o3m2Ix).** You can also become a member of our **board of advisors**.
 
-If you are a developer, please check out our [issue list](https://github.com/open-medicine-initiative/OpenMed/labels/help-wanted).
+If you are a developer, please check out our [issue list](https://github.com/open-medicine-initiative/MediAid/labels/help-wanted).
 
-You know a great site that offers medical information or services and would like to see some of its features in OpenMed? Submit a feature request [here](https://github.com/open-medicine-initiative/OpenMed/issues).
+You know a great site that offers medical information or services and would like to see some of its features in MediAid? Submit a feature request [here](https://github.com/open-medicine-initiative/MediAid/issues).
 ___
 
 <a name="contact"></a>
 # Contact
 Currently, the project is based in Berlin - in an amazing, ecosocial co-working space called [Thinkfarm](http://thinkfarm.de/). You can come for a visit almost any time.
 
-If you want to get in touch write an email to `openmed(at)posteo(dot)de`
+If you want to get in touch write an email to `MediAid(at)posteo(dot)de`
 
 You can also visit our [Facebook page](https://www.facebook.com/open.medicine.initiative)
 
