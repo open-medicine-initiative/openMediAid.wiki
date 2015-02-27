@@ -72,17 +72,17 @@ The algorithms also connect patients with similar profiles to form peer groups w
 
 > **We believe in the following core values and principles as the foundation for its success.**
 
-|![Unlocked](wiki/images/crowd.png)|![Gift economy](wiki/images/gift.png)|
+|![Unlocked](images/crowd.png)|![Gift economy](images/gift.png)|
 |:-----------:|:-----------:|
 | **collaboration** | **gift economy** |
 | Medical knowledge building and decision making require analysis and interpretation of complex data. We rely on lots of [collaborating brains](http://en.wikipedia.org/wiki/Wisdom_of_the_crowd) to build databases of medical knowledge and learning algorithms to make use of all documented patient experience. | We want to build free, non-profit medical information services with a community of volunteers. We found the project on trust and a culture of sharing and caring instead of ~~financial revenues~~, ~~customer success~~ and ~~shareholder value~~. |
 
-|![Open Data](wiki/images/unlocked.png)|![OSS](wiki/images/oss.png)|
+|![Open Data](images/unlocked.png)|![OSS](images/oss.png)|
 |:-----------:|:-----------:|
 | **open data** | **open source**|
 | Medical knowledge is meant to help people, its access must therefore be unrestricted. Medical decisions need to be based on evidence generated from patient data. All involved data needs to be freely available for the sake of transparency and to make the best out of all opportunities. | Open source code development allows anybody to contribute ideas and work. Code is designed, discussed, tested and revised by many people. Everybody can see what the code is doing, everybody can propose modifications. |
 
-|![Data cube](wiki/images/datacube.png)|![Feedback loop](wiki/images/loop.png)|
+|![Data cube](images/datacube.png)|![Feedback loop](images/loop.png)|
 |:-----------:|:-----------:|
 | **big-data and cloud technology** | **continuous feedback** |
 | We want to combine powerful data processing technologies (NoSql databases, map reduce, machine learning) with cloud computing to create an open ecosystem for the evolution of medical data and algorithms. | We embrace change and support incremental improvement of collected medical knowledge with an interactive system that learns from its community and incoming data. |
@@ -150,13 +150,13 @@ You can also visit our [Facebook page](https://www.facebook.com/open.medicine.in
 # Thank you!
 We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who donate their time to build them. We also received contributions from businesses wanting to support the project.
 
-![Github](wiki/images/hallofame/github.png)![Github](wiki/images/hallofame/octocat.jpg)  
+![Github](images/hallofame/github.png)![Github](images/hallofame/octocat.jpg)  
 We love Github because it promotes the idea of collaboration. Everybody can fork repositories to contribute code or even start her/his own project with it. Everything is accessible and open source right from the beginning. Thank you github!<br />
 
-![Trello](wiki/images/hallofame/trello.png)  
+![Trello](images/hallofame/trello.png)  
 Trello is a lean and clean solution for managing lists of information items on dashboard like screens. Dashboards can be public and unlimited users can collaborate. The basic account is free of charge - which is great. Thank you Trello!
 
-![manitu](wiki/images/hallofame/manitu.gif)  
+![manitu](images/hallofame/manitu.gif)  
 [manitu](www.manitu.de) is a professional hosting provider based in Germany. They like to support non-profit projects and take social and ecological responsibility seriously. Manitu has donated a powerful root server to host the projects infrastructure. Thank you manitu!
 
 <a name="license"></a>
