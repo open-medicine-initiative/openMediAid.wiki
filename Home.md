@@ -1,4 +1,4 @@
-![Open Data](wiki/images/oma/logo_90.png) is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors with__ an integrated wiki of medical knowledge combined with tools for visualization and __statistical analysis of medical data__. 
+![openmediaid](wiki/images/oma/logo_90.png)   A collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors with__ an integrated wiki of medical knowledge combined with tools for visualization and __statistical analysis of medical data__. 
 
 OpenMed follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open data, machine learning and databases of peer-reviewed medical knowledge.
 
