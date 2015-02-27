@@ -1,4 +1,4 @@
-[![Full model](images/oma/logo_220.png)](Home)
+[![openmediaid](wiki/images/oma/logo_220.png)](Home)
 * [Features](Features)
 * [How it works](How-it-works)
 * [Medical Profiles](Medical-Profiles)
