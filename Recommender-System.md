@@ -10,7 +10,7 @@ A recommender system acts as a a guide for people when they are confronted with 
 > Social information filtering essentially automates the process of "word-of-mouth" recommendations...
 (Shardanand and Maes (1995), Social information filtering.algorithm for automatic word-of-mouth, Proceedings of the conference of Human Factors in Computing Systems)
  
-The MediAid recommender system assumes that what has worked for some will work for others who are in some ways similar. What has explained the condition of one may explain the condition of another.
+The openMediAid recommender system assumes that what has worked for some will work for others who are in some ways similar. What has explained the condition of one may explain the condition of another.
 
 > Recommender systems use the opinions of a community of users to help individuals in that community to more effectively identify content of interest from a potentially overwhelming set of choices.
 (Herlocker et al.(2004), Evaluating collaborative filtering recommender systems)

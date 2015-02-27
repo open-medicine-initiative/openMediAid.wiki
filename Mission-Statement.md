@@ -31,11 +31,11 @@ Information is a key factor in empowering people to self-help.
 
 Medical information in the internet is mostly of average or poor quality. It is often incomplete or opinionated and rarely references empirical data. User forums are a frequent source of information but discussions are many times emotional or off topic. Medical information is mixed with personal opinions and it is very difficult to verify the validity of specific claims.
 
-MediAid aims to improve this situation with structured data models, expert reviews, community moderators and by providing as much statistical data as possible.
+openMediAid aims to improve this situation with structured data models, expert reviews, community moderators and by providing as much statistical data as possible.
 
 <a name="following-evidence"></a>
 > **Focus on what helps**
 
 Many areas of public health care are influenced by financial interests of the pharmaceutical / medical industry. Potential for profit may determine which medical areas are primarily researched. This in turn defines which kinds of treatment are backed-up with empirical data, recommended by doctors and covered by health care providers.
 
-MediAid, in contrast, has no other interest than helping people get better and as such includes and promotes methods that have shown to be working. It embraces the creativity that people have when looking for solutions to their problems.
+openMediAid, in contrast, has no other interest than helping people get better and as such includes and promotes methods that have shown to be working. It embraces the creativity that people have when looking for solutions to their problems.
