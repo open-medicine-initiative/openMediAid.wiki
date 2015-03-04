@@ -1,9 +1,10 @@
-[![openmediaid](images/oma/logo_220.png)](Home)
+[![openmediaid](images/oma/logo_220.png)](Introduction)
 * [Features](Features)
 * [How it works](How-it-works)
 * [Medical Profiles](Medical-Profiles)
 * [Medical Data Model](Medical-Data-Model)
-* [Project Plan & Status](Home#project-planning)
+* [Data Privacy](Data-Privacy)
+* [Project Plan & Status](Introduction#project-planning)
 
 ***
 **[Mission Statement](Mission-Statement)**
@@ -31,5 +32,6 @@
 
 ***
 **[Contact](Home#contact)**
-* [openMediAid Team](About-us#core-team)
+* [Core Team](About-us#core-team)
+* [Support Team](About-us#support-team)
 * [Board of advisors](About-us#board-of-advisors)
