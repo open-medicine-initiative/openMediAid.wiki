@@ -18,7 +18,7 @@ _Andreas Andresen (30)_, is a mathematician, currently working on his doctorate 
 
 _Richard Hopp (24)_, studied a interdisciplinary combination of IT and Design to meet and combine his versatile interests. Did an internship at the sustainable media agency "sinnwerkstatt" in Berlin and thereby worked on an Open Source economic balancing tool. Now he is developing the UI-/UX-Prototype for the OpenMediAid project as his Bachelor thesis.
 
-> 
+> todo
 
 <a name="support-team"></a>
 ##Support Team
