@@ -1,10 +1,10 @@
-[![openmediaid](images/oma/logo_220.png)](Introduction)
+[![openmediaid](images/oma/logo_220.png)](Home)
 * [Features](Features)
 * [How it works](How-it-works)
 * [Medical Profiles](Medical-Profiles)
 * [Medical Data Model](Medical-Data-Model)
 * [Data Privacy](Data-Privacy)
-* [Project Plan & Status](Introduction#project-planning)
+* [Project Plan & Status](Home#project-planning)
 
 ***
 **[Mission Statement](Mission-Statement)**

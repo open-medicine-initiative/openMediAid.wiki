@@ -1,13 +1,13 @@
-openMediAid is meant to be built with a community of volunteers and it will only be successful if many people collaborate. However, any larger project needs some core groups of people to constantly push the project.
+openMediAid is built by a community of volunteers - many people contribute in different roles. Contributions may be one-time submissions of ideas, code or other. Some people commit themselves to contribute regularly. Depending on your level of commitment we would love to see you becoming a member of one of the following teams.
 
 <a name="core-team"></a>
 ##Core Team
+The core team consists of people who feel a strong commitment to the project. They constantly push the project with regular contributions and participate on a daily basis. They usually donate **15+ hours of work per week**.    
+Are you looking for an opportunity to shape and develop the openMediAid platform together with other great people who have their hearts in the right place and their heads filled with ideas? We will be very happy to receive your email at `core-team (at) openmediaid (dot) org` telling us about your skills and motivation.
 
 _Benjamin Diedrichsen (30)_, studied computer science and economics. He works as a software engineer since 2007 - doing mostly server side programming - and is an active committer in various open source projects. Beginning in summer 2009 he spent a year in a rural area of Mexico where he gave computer lessons at a secondary school and managed IT infrastructure of an NGO. In early spring 2012 and after approximately 2 years of persistent health problems, he was diagnosed with a form of rheumatism called Morbus Bechterew.
 
-> After many consultations with different doctors I experienced how little effort was generally spent to include myself into the process of dealing with my illness. I discovered that most of the useful information resulted from internet research, reading of scientific literature and people's recommendations. During my research I hit many pay-walls and was overwhelmed by unstructured and low-quality medical information floating around the internet. As a software developer I know we can do much better. As a patient I know that many people are willing to share their medical data with others in order to give and receive help.
-
-> With openMediAid I want to develop a system that allows people to benefit from the efforts others have made and to give back to the community their individual success stories of finding diagnosis or proper treatment. I believe that health care can benefit immensely from being crowdsourced!
+> After many consultations with different doctors I experienced how little effort was made to include myself into the process of dealing with my illness. I discovered that the most useful information resulted from internet research, scientific literature and recommendations of people I talked to. During my research I hit many pay-walls and was overwhelmed by unstructured and low-quality medical information floating around the internet. As a software developer I know this can be done much better. As a human being I trust in the powers and intelligence of the crowd. As a patient I want to share their my medical data with others in order to give and receive help.
 
 _Andreas Andresen (30)_, is a mathematician, currently working on his doctorate thesis in theoretical statistics at the "Weierstraß Institute for Analysis and Stochastic". During his studies at the Humboldt-University Berlin he was involved in the initiatives "Stipendienkritik" und "Stipendienspenden" which were trying to make the distribution of grants more suited to the actual needs of the receivers. He also has his personal story of persistent health problems as a motivation for his work on openMediAid.
 
@@ -15,8 +15,26 @@ _Andreas Andresen (30)_, is a mathematician, currently working on his doctorate 
 
 > Consultations were repeatedly very superficial and suggested treatments not more elaborate then what one would find in the suggestions of Wikipedia. I sometimes felt like a burden for the consulted doctors and soon lost my motivation to find a cure by consultation of physicians. I want to use my analytical skills and knowledge of mathematical statistics to contribute to the data mining and machine learning algorithms that will make openMediAid a smart promoter of knowledge.
 
+<a name="support-team"></a>
+##Support Team
+The support team provides an important part of the workforce and bring in diversity of skills. They help the core team to get things done and usually donate **4+ hours of work per week**.
+Do you feel like contributing to the project regularly but without the commitment of almost daily participation? Great! Write us an email to `support-team (at) openmediaid (dot) org`  and tell us about yourself.
+
+We are especially looking for
+ * Javascript developers (backend, frontend, fullstack)
+ * Students of medicine
+ * DevOps and/or SysAdmins
+ * People interested in communications and PR
+ * Drupal CMS admin
+
 <a name="board-of-advisors"></a>
 ##Board of advisors
-The board of advisors consists of experts in different areas who are supporting the project as consultants. They provide the project with necessary expertise, fresh ideas and help to find answers to very specific questions.
+The board of advisors consists of experts in different areas who are supporting the project as consultants. They provide the project with their expertise and guidance for specific questions that require very special knowledge.
 
-WANT TO BECOME A MEMBER? Write us an email to `openMediAid(at)posteo(dot)de` and tell us about yourself and how you want to help the project.
+We need more expertise especially in the following areas
+ * Human physiology and medical diagnostic
+ * Fundraising / Crowdfunding
+ * Accounting
+ * Law
+
+WANT TO BECOME A MEMBER? Write us an email to `advisory-board (at) openmediaid (dot) org` and tell us about your expertise.
