@@ -1,8 +1,9 @@
-openMediAid is built by a community of volunteers - many people contribute in different roles. Contributions may be one-time submissions of ideas, code or other. Some people commit themselves to contribute regularly. Depending on your level of commitment we would love to see you becoming a member of one of the following teams.
+openMediAid is built by a community of volunteers - many people contribute in different roles. Contributions may be one-time submissions of ideas, code or other. Some people commit themselves to contribute regularly. Depending on your level of commitment we would love to see you become a member of one of the following teams.
 
 <a name="core-team"></a>
 ##Core Team
-The core team consists of people who feel a strong commitment to the project. They constantly push the project with regular contributions and participate on a daily basis. They usually donate **15+ hours of work per week**.    
+The core team consists of people who feel a strong commitment to the project. They constantly push the project with regular contributions and participate on a daily basis. They usually donate _15+ hours of work per week_.
+
 Are you looking for an opportunity to shape and develop the openMediAid platform together with other great people who have their hearts in the right place and their heads filled with ideas? We will be very happy to receive your email at `core-team (at) openmediaid (dot) org` telling us about your skills and motivation.
 
 _Benjamin Diedrichsen (30)_, studied computer science and economics. He works as a software engineer since 2007 - doing mostly server side programming - and is an active committer in various open source projects. Beginning in summer 2009 he spent a year in a rural area of Mexico where he gave computer lessons at a secondary school and managed IT infrastructure of an NGO. In early spring 2012 and after approximately 2 years of persistent health problems, he was diagnosed with a form of rheumatism called Morbus Bechterew.
@@ -17,7 +18,7 @@ _Andreas Andresen (30)_, is a mathematician, currently working on his doctorate 
 
 <a name="support-team"></a>
 ##Support Team
-The support team provides an important part of the workforce and bring in diversity of skills. They help the core team to get things done and usually donate **4+ hours of work per week**.
+The support team provides an important part of the workforce and bring in diversity of skills. They help the core team to get things done and usually donate _4+ hours of work per week_.
 Do you feel like contributing to the project regularly but without the commitment of almost daily participation? Great! Write us an email to `support-team (at) openmediaid (dot) org`  and tell us about yourself.
 
 We are especially looking for
