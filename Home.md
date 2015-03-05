@@ -4,9 +4,9 @@ openMediAid follows a __crowdsourced and data-driven__ approach to __medical dec
 
 ***
 _Patients use openMediAid to:_
-* Collect, _visualize and search_ all their _medical data_ in one place
-* Find, connect with and _learn from patients_ who are [like you](Features#medical-peer-groups)
-* _Explore statistics_ on symptoms, diseases and treatments
+* Collect, visualize and search all their [medical data](Features#medical-profile) in one place
+* Find, connect with and [learn from patients](Features#medical-peer-groups) who are like them
+* Explore statistics on symptoms, diseases and treatments
 * Learn about all treatment options relevant to their condition(s)
 
 ***
@@ -139,7 +139,7 @@ ___
 # Contact
 Currently, the project is based in Berlin - in an amazing, ecosocial co-working space called [Thinkfarm](http://thinkfarm.de/). You can come for a visit almost any time.
 
-If you want to get in touch write an email to `openMediAid(at)posteo(dot)de`
+If you want to get in touch write an email to `contact (at) openmediaid (dot) org`
 
 You can also visit our [Facebook page](https://www.facebook.com/open.medicine.initiative)
 
@@ -155,3 +155,4 @@ An appropriate license has not yet been selected. It will most likely be a creat
 
 [3] [The scandal of poor medical research](The scandal of poor medical research)
 [4] [Reporting bias of medical research](http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf)
+[5] [Number needed to treat](http://www.wired.com/2014/10/number-needed-to-treat)
