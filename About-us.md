@@ -19,9 +19,10 @@ is a mathematician, currently working on his doctorate thesis in theoretical sta
 > Consultations were repeatedly very superficial and suggested treatments not more elaborate then what one would find in the suggestions of Wikipedia. I sometimes felt like a burden for the consulted doctors and soon lost my motivation to find a cure by consultation of physicians. I want to use my analytical skills and knowledge of mathematical statistics to contribute to the data mining and machine learning algorithms that will make openMediAid a smart promoter of knowledge.
 
 __Richard Hopp (24)__,  
-studied a interdisciplinary combination of IT and Design to meet and combine his versatile interests. He did an internship at the sustainable media agency "sinnwerkstatt" in Berlin and thereby worked on an Open Source economic balancing tool. Now he is developing the UI-/UX-Prototype for the OpenMediAid project as his Bachelor thesis.
+studied a interdisciplinary combination of IT and Design to meet and combine his versatile interests. He did an internship at the sustainable media agency _[sinnwerkstatt](https://www.sinnwerkstatt.com/)_ in Berlin and thereby worked on a open source economic balancing tool for the common good. Now he is developing a UI-/UX-Prototype for the OpenMediAid project as his bachelor thesis.
 
-> todo
+> Since my dad is an homeopath, I have always been interested in medicine, healthcare, alternative practices and the value of a healthy life. I have also always been interested in design which I combined with IT thanks to my studies and one aspect I liked most was to develop user interfaces and the user experience of web-apps.
+This project caught my interest when I met Benjamin during my internship in Berlin and in my opinion it is absolutely worth supporting. Especially because of the key-principles like openess, transparency and non-profit organization, but also to empower patients and doctors to collaborate on finding a cure and making health management as simple and intuitive as possible.
 
 <a name="support-team"></a>
 ##Support Team
