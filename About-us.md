@@ -16,7 +16,7 @@ _Andreas Andresen (30)_, is a mathematician, currently working on his doctorate 
 
 > Consultations were repeatedly very superficial and suggested treatments not more elaborate then what one would find in the suggestions of Wikipedia. I sometimes felt like a burden for the consulted doctors and soon lost my motivation to find a cure by consultation of physicians. I want to use my analytical skills and knowledge of mathematical statistics to contribute to the data mining and machine learning algorithms that will make openMediAid a smart promoter of knowledge.
 
-_Richard Hopp (24)_, studied a interdisciplinary combination of IT and Design to meet and combine his versatile interests. Did an internship at the sustainable media agency "sinnwerkstatt" in Berlin and thereby worked on an Open Source economic balancing tool. Now he is developing the UI-/UX-Prototype for the OpenMediAid project as his Bachelor thesis.
+_Richard Hopp (24)_, studied a interdisciplinary combination of IT and Design to meet and combine his versatile interests. He did an internship at the sustainable media agency "sinnwerkstatt" in Berlin and thereby worked on an Open Source economic balancing tool. Now he is developing the UI-/UX-Prototype for the OpenMediAid project as his Bachelor thesis.
 
 > todo
 
