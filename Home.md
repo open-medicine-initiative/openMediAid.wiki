@@ -2,6 +2,10 @@ openMediAid is a collaborative, __non-profit__, open medicine platform that offe
 
 openMediAid follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open data, machine learning and databases of peer-reviewed medical knowledge.
 
+Intelligent machines under human supervision match patients based on their medical profiles to create support groups, case-specific medical recommendations and lots of statistics.
+
+[![openmediaid](https://github.com/open-medicine-initiative/openMediAid/wiki/resources/profile-matching-process.png)]
+
 ***
 _Patients use openMediAid to:_
 * Collect, visualize and search all their [medical data](Features#medical-profile) in one place
