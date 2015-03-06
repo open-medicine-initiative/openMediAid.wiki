@@ -1,4 +1,4 @@
-[![openmediaid](images/oma/logo_220.png)](Home)
+[![openmediaid](https://github.com/open-medicine-initiative/openMediAid/wiki/images/oma/logo_220.png)](Home)
 * [Features](Features)
 * [How it works](How-it-works)
 * [Medical Profiles](Medical-Profiles)
