@@ -1,10 +1,10 @@
-openMediAid is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is like a __social network for patients and doctors with__ an integrated wiki of medical knowledge combined with tools for visualization and __statistical analysis of medical data__. 
+openMediAid is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is a __social network and forum for patients and doctors with__ an integrated wiki of medical knowledge and tools for visualization and __statistical analysis of medical data__. 
 
-openMediAid follows a __crowdsourced and data-driven__ approach to __medical decision making__ based on open data, machine learning and databases of peer-reviewed medical knowledge.
+openMediAid facilitates a __crowdsourced and data-driven__ approach to __medical decision making__ using open medical data, machine learning and databases of peer-reviewed medical knowledge.
 
 [![openmediaid](https://github.com/open-medicine-initiative/openMediAid/wiki/resources/profile-matching-process.png)](https://github.com/open-medicine-initiative/openMediAid/wiki/resources/profile-matching-process.png)
 
-Intelligent machines under human supervision match patients based on their medical profiles to create support groups, case-specific medical recommendations and lots of statistics.
+Supervised machines match patients based on their medical profiles to create support groups, case-specific medical recommendations and lots of statistics.
 
 ***
 _Patients use openMediAid to:_
@@ -154,9 +154,9 @@ An appropriate license has not yet been selected. It will most likely be a creat
 <a name="references"></a>
 # Footnotes
 [1] Pharma industries, for example, have been publicly criticized for [spending more money on marketing than on R&D](http://www.sciencedaily.com/releases/2008/01/080105140107.htm)  
-> [2] [Pharmaceutical industry sponsorship and research outcome and quality: systematic review](http://www.bmj.com/content/326/7400/1167)
+[2] [Pharmaceutical industry sponsorship and research outcome and quality: systematic review](http://www.bmj.com/content/326/7400/1167)  
 > Conclusion: Systematic bias favours products which are made by the company funding the research [...].
 
-[3] [The scandal of poor medical research](The scandal of poor medical research)
-[4] [Reporting bias of medical research](http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf)
+[3] [The scandal of poor medical research](The scandal of poor medical research)  
+[4] [Reporting bias of medical research](http://www.biomedcentral.com/content/pdf/1745-6215-11-37.pdf)  
 [5] [Number needed to treat](http://www.wired.com/2014/10/number-needed-to-treat)
