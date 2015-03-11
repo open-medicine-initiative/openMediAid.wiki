@@ -1,10 +1,13 @@
-openMediAid is a collaborative, __non-profit__, open medicine platform that offers guidance for patients and doctors in their search for case-specific medical information. It is a __social network and forum for patients and doctors with__ an integrated wiki of medical knowledge and tools for visualization and __statistical analysis of medical data__. 
+OpenMediAid is a crowdsourced, **non-profit**, open medicine platform built to support patients in their search for medical information. It connects patients with similar conditions into support groups wherein each individual can benefit from the experiences and insights of other members.
 
-openMediAid facilitates a __crowdsourced and data-driven__ approach to __medical decision making__ using open medical data, machine learning and databases of peer-reviewed medical knowledge.
+OpenMediAid is built as a **data-driven social network with** databases of medical knowledge and **tools for** visualization and statistical **analysis of medical data**. 
+
+It aims to support a **collaborative** approach to medical decision making based on evidence: 
+Structured **data collection and knowledge transfer** within a large community increases information transparency and **empowers patients** to take qualified medical decisions.
 
 [![openmediaid](https://github.com/open-medicine-initiative/openMediAid/wiki/resources/profile-matching-process.png)](https://github.com/open-medicine-initiative/openMediAid/wiki/resources/profile-matching-process.png)
 
-Supervised machines match patients based on their medical profiles to create support groups, case-specific medical recommendations and lots of statistics.
+Patients manage and share their medical profiles online (1). Supervised machines match patients based on their medical profiles (2) to create support groups (a), case-specific medical reports (b) and lots useful of statistics (c).
 
 ***
 _Patients use openMediAid to:_
@@ -12,13 +15,6 @@ _Patients use openMediAid to:_
 * Find, connect with and [learn from patients](Features#medical-peer-groups) who are like them
 * Explore statistics on symptoms, diseases and treatments
 * Learn about all treatment options relevant to their condition(s)
-
-***
-_Doctors use openMediAid to:_
-* Explore statistics on symptoms and diseases to help with differential diagnosis
-* Evaluate statistics on benefits & risks of treatments for different groups of patients
-* Tap into the expertise of other doctors to get a second opinion on medical cases
-* Collaborate in the peer-review process of medical knowledge to share and learn with the community
 
 ***
 | We need your help!  |
