@@ -1,6 +1,9 @@
+# Hall of fame
+OpenMediAid would not be what it is without all the contributions made by great people and organizations. We want to appreciate their work and by showing the mosaik of contributions where each single piece matters.
+
+
 <a name="thank-you"></a>
-# Thank you!
-We received help and contributions from many people
+## Projects, tools and organizations...
 We are using great, free tools and open source software to accomplish our mission. We want to say thank you to the many people who donate their time to build them. We also received contributions from businesses wanting to support the project.
 
 ![Github](images/hallofame/github.png)![Github](images/hallofame/octocat.jpg)  
