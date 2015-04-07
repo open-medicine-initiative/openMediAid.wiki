@@ -55,15 +55,15 @@ There are several distinct comparisons possible. We exemplify the idea with the 
 
 `mscore_(pain)(pain1, pain2)= (w_pain* score_typeofpain(type1,type2)+ w_location* score_location(location1,location2)+ w_tissue * score_tissue(tissue1,tissue2)+...)`.
 
-Most of these scores could be trivial in the sense that they equal 1 if only if the compared particles are equal. For the location a 2-dimensional map of the body could be used. The score in that could be 
+Most of these particle specific scores could be trivial in the sense that they equal 1 if only if the compared particles are equal. For the location a 2-dimensional map of the body could be used. The score in that case could be 
 
 `score_location(location1,location2)= -d(location1,location2)/(1+d(location1,location2))`
 
-where d(location1,location2) the euclidean distance of the coordinates. Medically more similar types of pains should increase the score. Similarly for the triggers of pain (always there, only when moved, only when strained, always but strain matters, less when moved) it seems reasonable to implement the function such that
+where d(location1,location2) denotes the euclidean distance of the coordinates. Medically more similar types of pains should increase the score. Similarly for the triggers of pain (always there, only when moved, only when strained, always but strain matters, less when moved) it seems reasonable to implement the function such that
 
 `score_trigger(only when moved, only when strained) > score_trigger(only when moved, less when moved)`
 
-The scores for "trigger" and "typ of pain" could be represented by a matrix. 
+The scores for "trigger" and "typ of pain" could be represented by a symmetric matrix, whose entry in row i and column j encodes the particle specific scores if the respective particle equals value_i for one user and value_j for the other. 
 
 What needs to be done:
 1. specify for each type of finding a meaningful comparison, which leads to a numerical quantification of similarity.
