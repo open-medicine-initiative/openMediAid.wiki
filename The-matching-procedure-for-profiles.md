@@ -27,7 +27,7 @@ The resulting three lists of considered candidate-users are [recombined]("recomb
 
 <a name="genscore"/>
 
-**3 The general score **
+**3 The general score**
 
 The general distance function consists of two parts. The first part is a list of [marginal distance functions]("margscore") that allows to compare different types of findings. The second part is a list of [weights]("weights") for the aggregation of the marginal distances to the general distance function. Consider the following example:
 
