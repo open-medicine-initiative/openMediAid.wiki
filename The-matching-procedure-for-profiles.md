@@ -41,7 +41,7 @@ Given the [marginal score functions](#margscore) and the weights the general dis
 
 `gscore(user1,user2)=(waa mscore(a1,a2)+ wab nscore(a1,b2)+wad mscore(a1,d2)+...+wcd mscore(c1,d2)`
 
-mscore(.,.) represents the marginal score of two types of findings. waa, wab, etc. denote the positive [weights](#weights). The appropriate score distance for two types of findings is assumed to be selected by mscore(.,.)`. 
+mscore(.,.) represents the [marginal score](#margscore) of two types of findings. waa, wab, etc. denote the positive [weights](#weights). The appropriate score distance for two types of findings is assumed to be selected by mscore(.,.)`. 
 
 An important challenge to find a distance function that also addresses the [time dynamic of the medical constitutions](47) of users.
 
