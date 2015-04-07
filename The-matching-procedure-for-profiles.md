@@ -26,7 +26,9 @@ c) Given a method to find more [extrem cases]("excas") of the user's condition a
 The resulting three lists of considered candidate-users are [recombined]("recomb") in a way that addresses how well each of the heuristics performed. The obtained ordered list is presented to the user. One way of deciding on the proportion of each heuristics candidate-users is to increase the proportion of users from method (b) if the user can be well-associated two one or two established illnesses. The three heuristics are explained in more detail in the following.
 
 <a name="genscore"/>
+
 **2.1 The general score **
+
 The general distance function consists of two parts. The first part is a list of [marginal distance functions]("margscore") that allows to compare different types of findings. The second part is a list of [weights]("weights") for the aggregation of the marginal distances to the general distance function. Consider the following example:
 
 `set(user1) =(a1,b1,c1)`
@@ -49,7 +51,8 @@ An important challange to find a distance function that also addresses the [time
 
 
 <a name="margscore"/>
-**2.1.2 The marginal scores **
+
+**2.1.2 The marginal scores**
 
 There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](41#pain) from the ticket explaining [the matching procedure](41). Then the marginal distance could look like this
 
