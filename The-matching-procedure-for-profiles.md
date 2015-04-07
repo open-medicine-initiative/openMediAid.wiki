@@ -34,18 +34,15 @@ The general score function consists of two parts. The first part is a list of [m
 `set(user1) =(a1,b1,c1)`
 `et(user2)=(a2,b2,d2)`
 
-Each letter a,b,... corresponds to a type of finding. Note that the profile of user1 contains a type of finding that is not featured by that of user2 and vice versa (c1 and d2). To ease understanding and presentation the following notation seems more adequate
-
-`set(user1) =(a1,b1,c1,{})`
-`set(user2)=(a2,b2,{},d2)`
+Each letter a,b,... corresponds to a type of finding. 
 
 Given the [marginal score functions](#margscore) and the weights the general distance is computed as follows
 
-`gscore(user1,user2)=(waa mscore(a1,a2)+ wab nscore(a1,b2)+ wa{} +wad mscore(a1,d2)+...+(waa+wab+wa{}+wad+...)`
+`gscore(user1,user2)=(waa mscore(a1,a2)+ wab nscore(a1,b2)+wad mscore(a1,d2)+...+wcd mscore(c1,d2)`
 
-mdist(.,.) represents the marginal distances between two types of findings. waa, wab, etc. denote the positive [weights](#weights). Note that the marginal distance between any classifies and an empty classifies {} is always one. The apropriate marginal distance for two types of findings is assumed to be selcted by mdist(.,.). The resulting sum is divided by the sum of the weights to ensure that the scale of general distances remains comparable over different subsets of findings. The maximal value for a marginal distance is 1, such that 1 is also the maximal possible general distance between two users.
+mscore(.,.) represents the marginal score of two types of findings. waa, wab, etc. denote the positive [weights](#weights). The appropriate score distance for two types of findings is assumed to be selected by mscore(.,.)`. 
 
-An important challange to find a distance function that also addresses the [time dynamic of the medical consitiutions](47) of users.
+An important challenge to find a distance function that also addresses the [time dynamic of the medical constitutions](47) of users.
 
 
 
@@ -53,29 +50,33 @@ An important challange to find a distance function that also addresses the [time
 
 **2.1.2 The marginal scores**
 
-There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](#pain). Then the marginal distance could look like this
+There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](#pain). Then the marginal score could look like this
 
-`mdist_(pain)(pain1, pain2)= (w_pain* dist_typeofpain(type1,type2)+ w_location* dist_location(location1,location2)+ w_tissue * dist_tissue(tissue1,tissue2)+...)/(#particles)`
+`mscore_(pain)(pain1, pain2)= (w_pain* score_typeofpain(type1,type2)+ w_location* score_location(location1,location2)+ w_tissue * score_tissue(tissue1,tissue2)+...)`.
 
-Most of these distances could be the trivial metric. For the location a 2-dimensional map of the body could be used, that fits into a ball of radius one. The distance in that case would be the euclidean distance of the coordinates. For the type of pain medically more similar types of pains could have a smaller distance than 1. The triggers of pain (always there, only when moved, only when strained, always but strain matters, less when moved) could also be allocated in a graph with different length of axises. For instance it seems reasonable to implement the function such that
+Most of these scores could be trivial in the sense that they equal 1 if only if the compared particles are equal. For the location a 2-dimensional map of the body could be used. The score in that could be 
 
-`dist_trigger(only when moved, only when strained) < dist_trigger(only when moved, less when moved)`
+`score_location(location1,location2)= -d(location1,location2)/(1+d(location1,location2))`
 
-The metriks for "trigger" and "typ of pain" could be represented by a matrix. 
+where d(location1,location2) the euclidean distance of the coordinates. Medically more similar types of pains should increase the score. Similarly for the triggers of pain (always there, only when moved, only when strained, always but strain matters, less when moved) it seems reasonable to implement the function such that
+
+`score_trigger(only when moved, only when strained) > score_trigger(only when moved, less when moved)`
+
+The scores for "trigger" and "typ of pain" could be represented by a matrix. 
 
 What needs to be done:
-1. specify for each type of finding a meaningful comparison, which leads to a numerical quantification of similarity between 0 and 1.
+1. specify for each type of finding a meaningful comparison, which leads to a numerical quantification of similarity.
 
 <a name="weights"/>
 **2.1.3 The weights of the general score**
 
-The weights used for the aggregation of the marginal distances are a central object of the general distance and decisive for its perfomance. There are several ways of kalibrating them. 
+The weights used for the aggregation of the marginal scores are a central object of the general score and decisive for its performance. There are several ways of calibrating them. 
 
-Ther first is to use medical expertise to asses, which kind of differences are more or less relevant to compare patients' constitutions. 
+The first is to use medical expertise to asses, which kind of differences are more or less relevant to compare patients' constitutions. 
 
-The second is a sanity test based of the "established illnesses". One such test could be to alternatingly perform a k-means cluster analysis - based on the general distance - and to adapt the weights such that the "established illnesses" are reproduced "well enough" as cluster centers. k would be equal to the number of "established illnesses" or slightly larger. 
+The second is a sanity test based of the "established illnesses". One such test could be to alternatingly perform a k-means cluster analysis - based on the topology induced by the [general score](#genscore)  - and to adapt the weights such that the "established illnesses" are reproduced "well enough" as cluster centers. k would be equal to the number of "established illnesses" or slightly larger. 
 
-The third is to regularly adapt the weight such that the general distance between users that declare each other usefull (via a tag and/or via fruitfull interaction) becomes smaller, while the one between "uninteresting" but highly ranked proposed users increases. This could be done weight by wheigt. A weight wab is decreased if the marginal distance between cooperating users user1 and user2 is larger than between say user1 and user3, while user3 is higher ranked in user1's list of proposed users. In the same spirit a weight wab is increased if the marginal distance between cooperating users user1 and user2 is smaller than between user1 and user3. It might be an improvement to monitor this adaptive kalibration by medical experts to improve the quality of such changes.
+The third is to regularly adapt the weights such that the general score users that declare each other useful (via a tag and/or via fruitful interaction) increases, while the one of "uninteresting" but highly ranked proposed users decreases. This could be done weight by weight. A weight ´wab` is decreased if the marginal distance between cooperating users user1 and user2 is larger than between say user1 and user3, while user3 is higher ranked in user1's list of proposed users. In the same spirit a weight wab is increased if the marginal distance between cooperating users user1 and user2 is smaller than between user1 and user3. It might be an improvement to monitor this adaptive kalibration by medical experts to improve the quality of such changes.
 
 What needs to be done:
 1. Find a meanigfull set of initial values for the weights
