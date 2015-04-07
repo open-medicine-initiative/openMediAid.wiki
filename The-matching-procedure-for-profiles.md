@@ -17,19 +17,19 @@ The entries of the array are refered to as "particles" of the finding. After the
 
 Assume for now that the user has such a "profile" of findings. The core mechanism that generates a list of potentially interesting other users for her combines the following three heuristics:
 
-a) Given a tool that associates to each pair of users (to be precise their pair of sets of findings) a numerical value - called [general distance]("genscore") - all users are ordered in ascending order with respect to their general distance to the user. The first m memeber of this list are considered for presentation to the user. 
+a) Given a tool that associates to each pair of users (to be precise their pair of sets of findings) a numerical value - called [general distance](#genscore) - all users are ordered in ascending order with respect to their general distance to the user. The first m memeber of this list are considered for presentation to the user. 
 
-b) Consider a set of "[established illnesses]("estill")", each characterised by a set of findings and equiped with an illness-specific distance function and the list of users, orderd by their illness-specific distance to the respective illness. Based on the user's illness-specific distance to each such "established illness" a certain number of members of the respective illness's list of users - that additionally have small distance to the user in illness-specific and/or general distance - is considered for presentation to the user.
+b) Consider a set of "[established illnesses](#estill)", each characterised by a set of findings and equiped with an illness-specific distance function and the list of users, orderd by their illness-specific distance to the respective illness. Based on the user's illness-specific distance to each such "established illness" a certain number of members of the respective illness's list of users - that additionally have small distance to the user in illness-specific and/or general distance - is considered for presentation to the user.
 
-c) Given a method to find more [extrem cases]("excas") of the user's condition a list of such cases is considered for presentation to the user.
+c) Given a method to find more [extrem cases](#excas) of the user's condition a list of such cases is considered for presentation to the user.
 
-The resulting three lists of considered candidate-users are [recombined]("recomb") in a way that addresses how well each of the heuristics performed. The obtained ordered list is presented to the user. One way of deciding on the proportion of each heuristics candidate-users is to increase the proportion of users from method (b) if the user can be well-associated two one or two established illnesses. The three heuristics are explained in more detail in the following.
+The resulting three lists of considered candidate-users are [recombined](#recomb) in a way that addresses how well each of the heuristics performed. The obtained ordered list is presented to the user. One way of deciding on the proportion of each heuristics candidate-users is to increase the proportion of users from method (b) if the user can be well-associated two one or two established illnesses. The three heuristics are explained in more detail in the following.
 
 <a name="genscore"/>
 
 **2.1 The general score**
 
-The general distance function consists of two parts. The first part is a list of [marginal distance functions]("margscore") that allows to compare different types of findings. The second part is a list of [weights]("weights") for the aggregation of the marginal distances to the general distance function. Consider the following example:
+The general distance function consists of two parts. The first part is a list of [marginal distance functions](#margscore) that allows to compare different types of findings. The second part is a list of [weights](#weights) for the aggregation of the marginal distances to the general distance function. Consider the following example:
 
 `set(user1) =(a1,b1,c1)`
 `et(user2)=(a2,b2,d2)`
@@ -40,11 +40,11 @@ Each letter a,b,... corresponds to a type of finding. Note that the profile of u
 `set(user1) =(a1,b1,c1,{})`
 `set(user2)=(a2,b2,{},d2)`
 
-Given the [marginal distance functions]("margscore") and the weights the general distance is computed as follows
+Given the [marginal distance functions](#margscore) and the weights the general distance is computed as follows
 
 `gdist(user1,user2)=(waa mdist(a1,a2)+ wab ndist(a1,b2)+ wa{} +wad mdist(a1,d2)+...+(waa+wab+wa{}+wad+...)`
 
-mdist(.,.) represents the marginal distances between two types of findings. waa, wab, etc. denote the positive [weights]("weights"). Note that the marginal distance between any classifies and an empty classifies {} is always one. The apropriate marginal distance for two types of findings is assumed to be selcted by mdist(.,.). The resulting sum is divided by the sum of the weights to ensure that the scale of general distances remains comparable over different subsets of findings. The maximal value for a marginal distance is 1, such that 1 is also the maximal possible general distance between two users.
+mdist(.,.) represents the marginal distances between two types of findings. waa, wab, etc. denote the positive [weights](#weights). Note that the marginal distance between any classifies and an empty classifies {} is always one. The apropriate marginal distance for two types of findings is assumed to be selcted by mdist(.,.). The resulting sum is divided by the sum of the weights to ensure that the scale of general distances remains comparable over different subsets of findings. The maximal value for a marginal distance is 1, such that 1 is also the maximal possible general distance between two users.
 
 An important challange to find a distance function that also addresses the [time dynamic of the medical consitiutions](47) of users.
 
@@ -54,7 +54,7 @@ An important challange to find a distance function that also addresses the [time
 
 **2.1.2 The marginal scores**
 
-There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](41#pain) from the ticket explaining [the matching procedure](41). Then the marginal distance could look like this
+There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](#pain). Then the marginal distance could look like this
 
 `mdist_(pain)(pain1, pain2)= (w_pain* dist_typeofpain(type1,type2)+ w_location* dist_location(location1,location2)+ w_tissue * dist_tissue(tissue1,tissue2)+...)/(#particles)`
 
@@ -84,7 +84,7 @@ What needs to be done:
 
 
 <a name="estill"/>
-**2.2 The established illnesses **
+**2.2 The established illnesses**
 
 There is a lot of medical knowledge on illnesses and their symptoms. One store for this knowlegde is the [ICD](30). It is the aim to incorporate at least some of this knowledge into the matching procedure. For this purpose a "complete" list of clearly diagnosable illnesses is translated into a set of profiles that characterise different stereotypical versions of these illnesses. 
 
@@ -102,11 +102,11 @@ What needs to be done:
 
 
 <a name="excas"/>
-** 2.3 The extreme cases **
+**2.3 The extreme cases**
 
 It can be very fruitful for the user to get in contact with people that suffer from potentially the same illness but with a higher degree of intesity. The third heuristic identifies such users. This could be done via using "[established illnesses]("estill")" the user is associated with. Each such "established illness" could also be equiped with a method of identifying users that suffer from a more intense manifestation of the concerned condition. Alternatively some finding could have features that represent intensities and one could design a method that finds users that share the same findings as the user but in a higher intensity.
 
 
 <a name="recomb"/>
-** 2.4 Recombining the heuristics **
+**2.4 Recombining the heuristics**
 A method is needed that integrates the suggested profiles of the three heurisitcs (general distance, established illnesses, archetypes). This method should favor suggestions of either heuristic that worked well. For instance more suggestions based on established illnesses could be included if the respective profile is very similar two one or two of those registered illnesses. For this comparable schemes for the assesment of the accuracy or succes of the used heuristics are needed. They could yield numerical values that determine the respective proportions of suggested profiles.
