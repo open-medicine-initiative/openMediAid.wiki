@@ -76,37 +76,37 @@ The first is to use medical expertise to asses, which kind of differences are mo
 
 The second is a sanity test based of the "established illnesses". One such test could be to alternatingly perform a k-means cluster analysis - based on the topology induced by the [general score](#genscore)  - and to adapt the weights such that the "established illnesses" are reproduced "well enough" as cluster centers. k would be equal to the number of "established illnesses" or slightly larger. 
 
-The third is to regularly adapt the weights such that the general score users that declare each other useful (via a tag and/or via fruitful interaction) increases, while the one of "uninteresting" but highly ranked proposed users decreases. This could be done weight by weight. A weight `wab` is decreased if the marginal distance between cooperating users user1 and user2 is larger than between say user1 and user3, while user3 is higher ranked in user1's list of proposed users. In the same spirit a weight wab is increased if the marginal distance between cooperating users user1 and user2 is smaller than between user1 and user3. It might be an improvement to monitor this adaptive kalibration by medical experts to improve the quality of such changes.
+The third is to regularly adapt the weights such that the general score users that declare each other useful (via a tag and/or via fruitful interaction) increases, while the one of "uninteresting" but highly ranked proposed users decreases. This could be done weight by weight. A weight `wab` is increased if the marginal score of cooperating users user1 and user2 is larger than between say user1 and user3, while user3 is higher ranked in user1's list of proposed users. In the same spirit a weight `wab` is decreased if the marginal score of cooperating users user1 and user2 is smaller than between user1 and user3. It might be an improvement to monitor this adaptive calibration by medical experts to improve the quality of such changes.
 
 What needs to be done:
-1. Find a meanigfull set of initial values for the weights
-2. Implement and cary out one or many of the above kalibrations (using bootstraped versions of the established illnesses)
+1. Find a meaningful set of initial values for the weights
+2. Implement and carry out one or many of the above calibrations (using bootstrapped versions of the established illnesses)
 
 
 <a name="estill"/>
 **2.2 The established illnesses**
 
-There is a lot of medical knowledge on illnesses and their symptoms. One store for this knowlegde is the [ICD](30). It is the aim to incorporate at least some of this knowledge into the matching procedure. For this purpose a "complete" list of clearly diagnosable illnesses is translated into a set of profiles that characterise different stereotypical versions of these illnesses. 
+There is a lot of medical knowledge on illnesses and their symptoms. One store for this knowledge is the [ICD](30). It is the aim to incorporate at least some of this knowledge into the matching procedure. For this purpose a "complete" list of clearly diagnosable illnesses is translated into a set of profiles that characterise different stereotypical versions of these illnesses. 
 <a name="illspecscore"/>
-Each of these sets is combined with a specific numerical comparison, that is designed to quantify how similar a users set is to the "stereotype profiles" of the resepective illness. The stereotypes of an illness could be diverent variants of the symptoms of the same illness or differently treated developments. 
+Each of these sets is combined with a specific numerical comparison, that is designed to quantify how similar a users set is to the "stereotype profiles" of the respective illness. The stereotypes of an illness could be different variants of the symptoms of the same illness or differently treated developments. 
 
-The users's profile is compared with each stereotype profile in terms of the illness-specific distance. If the minimum of the resulting distances is the smallest over all "established illnesses" the user is associated to that illness. 
+The user's profile is compared with each stereotype profile in terms of the illness-specific score. If the maximum of the resulting scores is the largest over all "established illnesses" the user is associated to that illness. 
 
-The illness-specific distances can be more complex than the general distance function as they incorporate what is known about the illness and about how to diagnose it relyably.
+The illness-specific scores can be more complex than the general score function as they incorporate what is known about the illness and about how to diagnose it reliably.
 
 What needs to be done:
 
 1. Translate  [ICD](30) illnesses into lists of stereotypical profiles
-2. Specify illnesspecific functions to compare user profiles with the illnesses
+2. Specify illnes-specific functions to compare user profiles with the illnesses
 
 
 
 <a name="excas"/>
 **2.3 The extreme cases**
 
-It can be very fruitful for the user to get in contact with people that suffer from potentially the same illness but with a higher degree of intesity. The third heuristic identifies such users. This could be done via using "[established illnesses]("estill")" the user is associated with. Each such "established illness" could also be equiped with a method of identifying users that suffer from a more intense manifestation of the concerned condition. Alternatively some finding could have features that represent intensities and one could design a method that finds users that share the same findings as the user but in a higher intensity.
+It can be very fruitful for the user to get in contact with people that suffer from potentially the same illness but with a higher degree of intensity. The third heuristic identifies such users. This could be done via using "[established illnesses]("estill")" the user is associated with. Each such "established illness" could also be equipped with a method of identifying users that suffer from a more intense manifestation of the concerned condition. Alternatively some finding could have features that represent intensities and one could design a method that finds users that share the same findings as the user but in a higher intensity.
 
 
 <a name="recomb"/>
 **2.4 Recombining the heuristics**
-A method is needed that integrates the suggested profiles of the three heurisitcs (general distance, established illnesses, archetypes). This method should favor suggestions of either heuristic that worked well. For instance more suggestions based on established illnesses could be included if the respective profile is very similar two one or two of those registered illnesses. For this comparable schemes for the assesment of the accuracy or succes of the used heuristics are needed. They could yield numerical values that determine the respective proportions of suggested profiles.
+A method is needed that integrates the suggested profiles of the three heuristics (general distance, established illnesses, archetypes). This method should favour suggestions of either heuristic that worked well. For instance more suggestions based on established illnesses could be included if the respective profile is very similar two one or two of those registered illnesses. For this comparable schemes for the assessment of the accuracy or success of the used heuristics are needed. They could yield numerical values that determine the respective proportions of suggested profiles.
