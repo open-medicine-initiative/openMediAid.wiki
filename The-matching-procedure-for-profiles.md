@@ -53,7 +53,7 @@ An important challenge to find a distance function that also addresses the [time
 
 There are several distinct comparisons possible. We exemplify the idea with the [example for "pain"](#pain). Then the marginal score could look like this
 
-`mscore_(pain)(pain1, pain2)= (w_pain* score_typeofpain(type1,type2)+ w_location* score_location(location1,location2)+ w_tissue * score_tissue(tissue1,tissue2)+...)`.
+`mscore_(pain)(pain1, pain2)= (w_tpain* score_typeofpain(type1,type2)+ w_location* score_location(location1,location2)+ w_tissue * score_tissue(tissue1,tissue2)+...)`.
 
 Most of these particle specific scores could be trivial in the sense that they equal 1 if only if the compared particles are equal. For the location a 2-dimensional map of the body could be used. The score in that case could be 
 
@@ -64,6 +64,8 @@ where d(location1,location2) denotes the euclidean distance of the coordinates. 
 `score_trigger(only when moved, only when strained) > score_trigger(only when moved, less when moved)`
 
 The scores for "trigger" and "typ of pain" could be represented by a symmetric matrix, whose entry in row i and column j encodes the particle specific scores if the respective particle equals value_i for one user and value_j for the other. 
+
+The particle specific weights such as `w_tpain` or `w_location` again have to be chosen wisely. This could be guided by medical insight and calibrated in a similar way as done for the [weights](#weights) of the [general score](#genscore).
 
 What needs to be done:
 1. specify for each type of finding a meaningful comparison, which leads to a numerical quantification of similarity.
