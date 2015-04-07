@@ -23,7 +23,7 @@ b) Consider a set of "[established illnesses](#estill)", each characterised by a
 
 c) Given a method to find more [extrem cases](#excas) of the user's condition a list of such cases is considered for presentation to the user.
 
-The resulting three lists of considered candidate-users are [recombined](#recomb) in a way that addresses how well each of the heuristics performed. The obtained ordered list is presented to the user. One way of deciding on the proportion of each heuristics candidate-users is to increase the proportion of users from method (b) if the user can be well-associated two one or two established illnesses. The three heuristics are explained in more detail in the following.
+The resulting three lists of considered candidate-users are [recombined](#recomb) in a way that addresses how well each of the heuristics performed. The obtained ordered list is presented to the user. One way of deciding on the proportion of each heuristics candidate-users is to for example increase the proportion of users from method (b) if the user can be well-associated two one or two established illnesses. The three heuristics are explained in more detail in the following.
 
 <a name="genscore"/>
 
