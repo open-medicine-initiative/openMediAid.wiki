@@ -32,7 +32,8 @@ The resulting three lists of considered candidate-users are [recombined](#recomb
 The general score function consists of two parts. The first part is a list of [marginal score functions](#margscore) that allows to compare different types of findings. The second part is a list of [weights](#weights) for the aggregation of the marginal scores to the general score function. Consider the following example:
 
 `set(user1) =(a1,b1,c1)`
-`et(user2)=(a2,b2,d2)`
+
+`set(user2)=(a2,b2,d2)`
 
 Each letter a,b,... corresponds to a type of finding. 
 
