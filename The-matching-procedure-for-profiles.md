@@ -89,7 +89,7 @@ What needs to be done:
 There is a lot of medical knowledge on illnesses and their symptoms. One store for this knowledge is the [ICD](30). It is the aim to incorporate at least some of this knowledge into the matching procedure. For this purpose a "complete" list of clearly diagnosable illnesses is translated into a set of profiles that characterise different stereotypical versions of these illnesses. 
 
 <a name="illspecscore"/>
-Each of these sets is combined with a specific numerical comparison, that is designed to quantify how similar a users set is to the "stereotype profiles" of the respective illness. The stereotypes of an illness could be different variants of the symptoms of the same illness or differently treated developments. 
+Each of these sets is combined with a specific numerical comparison, that is designed to quantify how similar a user's set is to the "stereotype profiles" of the respective illness. The stereotypes of an illness could be different variants of the symptoms of the same illness or differently treated developments. 
 
 The user's profile is compared with each stereotype profile in terms of the illness-specific score. If the maximum of the resulting scores is the largest over all "established illnesses" the user is associated to that illness. 
 
